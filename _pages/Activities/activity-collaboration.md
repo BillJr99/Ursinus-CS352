@@ -9,7 +9,7 @@ info:
     - To design activities engage students in partnerships in healthy and equitible ways
   additional_reading:
     - title: "Cockburn, et al: The Costs and Benefits of Pair Programming"
-      link: "https://collaboration.csc.ncsu.edu/laurie/Papers/XPSardinia.PDF"    
+      link: "https://web.archive.org/web/20241111155004/https://collaboration.csc.ncsu.edu/laurie/Papers/XPSardinia.PDF"    
     - title: "Think-pair-share in a large CS1 class: Does learning really happen?"
       link: "https://www.researchgate.net/publication/266656934_Think-pair-share_in_a_large_CS1_class_Does_learning_really_happen"
   guidingquestions:

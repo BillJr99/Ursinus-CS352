@@ -10,8 +10,7 @@ info:
     - To use K-12 data exploration tools such as CODAP and Tuva to prototype a data investigation
     - To evaluate data science curricula for pedagogical fit across grade bands and disciplines
   additional_reading:
-    - title: "Data Moves (Harding)"
-      link: "https://github.com/mahmoudharding/datamoves"
+    - title: "Data Moves (Harding) (link no longer available)"
     - title: "Data Science Teaching Materials"
       link: "https://drive.google.com/drive/folders/1Y525XUtXPWd_bKSGTkjj2VP4d4Khy20t?_hsmi=369932214"
     - title: "Project Based R and Python for Data Science (Stokes)"
@@ -73,7 +72,7 @@ Each resource below includes a note on what it is, when a teacher would reach fo
 
 * **[Tuva (and Tuva Jr)](https://tuvalabs.com/)**: a K-12 data literacy platform with hundreds of curated real-world datasets, built-in visualization tools, and lesson supports; Tuva Jr targets elementary learners with simplified plots and prompts.  *When to use it*: when you want vetted, standards-aligned datasets with teacher supports rather than sourcing your own; Tuva Jr is one of the few options appropriate for K-5.  *Usage idea*: for your service learning project, pick one Tuva dataset and design a three-act lesson (notice/wonder, investigate, claim) differentiated for two grade bands.
 
-* **[Data Moves (Harding)](https://github.com/mahmoudharding/datamoves)**: an open GitHub repository of notebooks and materials organized around "data moves" - the concrete actions (filter, group, summarize, calculate, merge) that analysts perform on data.  *When to use it*: when planning the skills progression of a data unit; naming the moves gives you assessable, Bloom-friendly verbs for your objectives.  *Usage idea*: audit a data lesson you have drafted and label every step with its data move; any move you never taught but expect students to perform is a scaffolding gap.
+* **Data Moves (Harding)** (link no longer available): an open GitHub repository of notebooks and materials organized around "data moves" - the concrete actions (filter, group, summarize, calculate, merge) that analysts perform on data.  *When to use it*: when planning the skills progression of a data unit; naming the moves gives you assessable, Bloom-friendly verbs for your objectives.  *Usage idea*: audit a data lesson you have drafted and label every step with its data move; any move you never taught but expect students to perform is a scaffolding gap.
 
 * **[Project Based R and Python for Data Science](https://djstokes02.github.io/IntroRPython4DS/)**: a free, project-based online text introducing data science in both R and Python side by side.  *When to use it*: for high-school students (or your own upskilling!) ready to move from tool-based exploration in CODAP/Tuva to code-based analysis; the parallel R/Python presentation is itself a nice example of multiple means of representation.  *Usage idea*: have advanced students reproduce, in code, an investigation they first performed in CODAP - a concrete "low floor to high ceiling" pathway within one unit.
 

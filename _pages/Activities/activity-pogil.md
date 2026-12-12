@@ -22,7 +22,7 @@ info:
         <div align="center">
         Refer to this class activity called <a href="https://www.billmongan.com/Ursinus-CS173/DrawingCanvas">Pixel Pandemonium</a>, developed by Jeffrey L. Popyack and William M. Mongan.  Assign role cards to each member of your group to discuss and answer the following questions, and prepare to share them with the class.
         <br>
-        <iframe src="https://pogil.org/uploads/attachments/cj54ar2v7005flbx4u5cngrsm-pogillaminatedrolecards-final.pdf" width="100%" height="500px"></iframe>
+        <iframe src="https://web.archive.org/web/20240813015155/https://www.pogil.org/uploads/attachments/cj54ar2v7005flbx4u5cngrsm-pogillaminatedrolecards-final.pdf" width="100%" height="500px"></iframe>
         </div>
       title: Exploring Compression via Pixel Pandemonium
       questions:

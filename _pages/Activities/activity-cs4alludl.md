@@ -67,7 +67,7 @@ info:
     - title: "CAST (2018). Universal Design for Learning Guidelines version 2.2. Retrieved from http://udlguidelines.cast.org"
       link: "http://udlguidelines.cast.org"
     - title: "Project TACTIC - Teaching All Computational Thinking through Inclusion and Collaboration"
-      link: "https://ctrl.education.ufl.edu/projects/tactic/"
+      link: "https://web.archive.org/web/20260114000340/https://ctrl.education.ufl.edu/projects/tactic/"
     - title: "Inclusive CS Teaching"
       link: "https://sites.google.com/view/inclusivecsteaching/home?authuser=0&pli=1"
       

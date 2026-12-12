@@ -20,8 +20,7 @@ info:
       link: "https://d3btwko586hcvj.cloudfront.net/uploads/pdf/file/522/ISTEGM_AIGuides_Elementary_EN-1706651202.pdf"
     - title: "AI for Kids Slide Deck"
       link: "https://docs.google.com/presentation/d/1AJ5sfkMVzl_JNnnVeTOnEZD__fe8b7LN_2sPTpFLH44/mobilepresent#slide=id.g2e0877b7850_0_356"
-    - title: "AI for Literacy"
-      link: "https://drive.google.com/file/d/1dCL7Aj_c-XqLqBwrZRmx3qpJafafI3ss/view"
+    - title: "AI for Literacy (link no longer available)"
     - title: "Image Compression Activity Materials"
       link: "https://drive.google.com/drive/folders/1KhJsf9mWc-33scob4hzFV_9pUQ7EW2G-"
   guidingquestions:
@@ -32,7 +31,7 @@ info:
   models:
     - model: |
         <div align="center">
-        <iframe title="AI4K12 Five Big Ideas in AI poster (PDF)" src="https://ai4k12.org/wp-content/uploads/2020/12/AI4K12_Five_Big_Ideas_Poster.pdf" width="100%" height="500px"></iframe>
+        <iframe title="AI4K12 Five Big Ideas in AI poster (PDF)" src="https://ai4k12.org/wp-content/uploads/AI4K12_Five_Big_Ideas_Poster_v2.pdf" width="100%" height="500px"></iframe>
         <br>
         The AI4K12 initiative organizes all of K-12 AI education around Five Big Ideas: (1) Perception, (2) Representation and Reasoning, (3) Learning, (4) Natural Interaction, and (5) Societal Impact.
         </div>
@@ -115,7 +114,7 @@ Each of the following is a ready-made resource you can borrow from, adapt, or te
 
 * **[AI for Kids slide deck](https://docs.google.com/presentation/d/1AJ5sfkMVzl_JNnnVeTOnEZD__fe8b7LN_2sPTpFLH44/mobilepresent#slide=id.g2e0877b7850_0_356)**: a classroom-ready introductory presentation on AI concepts for young learners.  *When to use it*: as the "multiple means of representation" component of a first AI lesson, paired with an unplugged or hands-on activity so the lesson is not lecture-only.  *Usage idea*: critique and remix - have your students (or you, for your service learning project) evaluate which slides work for their target grade band and rebuild the rest.
 
-* **[AI for Literacy](https://drive.google.com/file/d/1dCL7Aj_c-XqLqBwrZRmx3qpJafafI3ss/view)**: materials connecting AI to reading and language literacy, a bridge for teaching AI *outside* the CS classroom.  *When to use it*: for cross-disciplinary co-teaching with an ELA colleague, or in a school without a standalone CS course.  *Usage idea*: pair it with a Machine Learning for Kids text classifier, and have students investigate how word choice in their training data changes the model, making vocabulary and connotation suddenly computational.
+* **AI for Literacy** (link no longer available): materials connecting AI to reading and language literacy, a bridge for teaching AI *outside* the CS classroom.  *When to use it*: for cross-disciplinary co-teaching with an ELA colleague, or in a school without a standalone CS course.  *Usage idea*: pair it with a Machine Learning for Kids text classifier, and have students investigate how word choice in their training data changes the model, making vocabulary and connotation suddenly computational.
 
 ### AI in Educator Preparation ("AI for CEP")
 

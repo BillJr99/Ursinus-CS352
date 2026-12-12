@@ -48,7 +48,7 @@ Computer Science (CS) is a rapidly growing and increasingly influential discipli
 
 We will delve into the key concepts of Computer Science and explore why CS education is crucial for students. We will draw upon the following references to provide an in-depth analysis of the topic:
 
-1. [CSTA Standards for CS Teachers](https://www.csteachers.org/page/standards-for-cs-teachers) by CSTA
+1. [CSTA Standards for CS Teachers](https://web.archive.org/web/20230610065530/https://csteachers.org/page/standards-for-cs-teachers) by CSTA
 2. [Seven Big Ideas of Computer Science](https://w3.cs.jmu.edu/cs101/big-ideas.pdf) from the AP CS Principles Curriculum Framework
 3. [CS Principles with code.org](https://code.org/educate/facilitator-landing/CSP) by code.org
 
@@ -126,7 +126,7 @@ Furthermore, the College Board's data indicates that students who take college-l
 In conclusion, Computer Science is a dynamic field that influences various aspects of our lives. CS education is crucial in preparing students with the necessary skills and knowledge to adapt to the ever-changing technological landscape. Understanding the fundamental concepts of CS, such as computational thinking, programming, and the societal impact of technology, empowers students to become active participants in the digital age.
 
 References:
-- CSTA Standards for CS Teachers. URL: [https://www.csteachers.org/page/standards-for-cs-teachers](https://www.csteachers.org/page/standards-for-cs-teachers)
+- CSTA Standards for CS Teachers. URL: [https://web.archive.org/web/20230610065530/https://csteachers.org/page/standards-for-cs-teachers](https://web.archive.org/web/20230610065530/https://csteachers.org/page/standards-for-cs-teachers)
 - Seven Big Ideas of Computer Science from the AP CS Principles Curriculum Framework. URL: [https://w3.cs.jmu.edu/cs101/big-ideas.pdf](https://w3.cs.jmu.edu/cs101/big-ideas.pdf)
 - CS Principles with code.org. URL: [https://code.org/educate/facilitator-landing/CSP](https://code.org/educate/facilitator-landing/CSP)
 - Barr, V., & Stephenson, C. (2011). Bringing computational thinking to K-12: What is involved and what is the role of the computer science education community? ACM Inroads, 2(1), 48-54. DOI: [10.1145/1929887.1929905](https://doi.org/10.1145/1929887.1929905)

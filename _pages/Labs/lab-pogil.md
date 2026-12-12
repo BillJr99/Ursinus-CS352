@@ -40,7 +40,7 @@ info:
     proficient: Facilitator's guide is complete and insightful, and reflection is deep, thoughtful, and well-connected to POGIL principles.  One of the 12 principles of computing pedagogy is incorporated and discussed in the lesson.
     
   readings:
-    - rlink: "https://cspogil.org/Computer+Science+1"
+    - rlink: "https://web.archive.org/web/20260215234439/http://www.cspogil.org/Computer%20Science%201"
       rtitle: "CS POGIL: Examples and Resources"
     - rlink: "https://teachcomputing.org/pedagogy"
       rtitle: "Promoting Effective Computing Pedagogy"
