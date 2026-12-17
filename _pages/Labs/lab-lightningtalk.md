@@ -44,7 +44,7 @@ info:
     preemerging: No take-home question.
     beginning: A question that does not relate to the activity or can be answered yes or no.
     progressing: A relevant take-home question, with a weak tie to the big ideas.
-    proficient: One take-home question about the activity that the class can answer and that shows the big ideas.
+    proficient: 'One take-home question about the activity that the class can answer and that connects to the big ideas.'
   - weight: 7
     description: Plan for checking that students understood
     preemerging: No plan.
@@ -72,32 +72,32 @@ info:
   - weight: 4
     description: Submission logistics
     preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
-    beginning: 'Several problems: the work arrived in pieces or more than one submission, the file type is not the one requested, or links need a permission change before they open.'
+    beginning: 'Several problems: the work came in pieces or in more than one submission, the file type is not the one requested, or links need a permission change before they open.'
     progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
     proficient: Submitted once, in the place and method this page asks for (Canvas, as your individual write-up (outline, time budget, big ideas and take-home question) and any presentation materials). Every file opens and every link works, and group members are named.
   - weight: 4
     description: Documentation
-    preemerging: 'Little or no documentation. Most of these are missing: a title with your name and your group members'' names, the outline, the time budget, the take-home question, and any outside resources cited.'
-    beginning: 'Documentation is thin. Two or three of these are missing or only partly there: a title with your name and your group members'' names, the outline, the time budget, the take-home question, and any outside resources cited.'
-    progressing: 'Documentation is mostly there. One of these is missing or unclear: a title with your name and your group members'' names, the outline, the time budget, the take-home question, and any outside resources cited.'
-    proficient: 'Includes all of these, so a reader can follow the work without asking you anything: a title with your name and your group members'' names, the outline, the time budget, the take-home question, and any outside resources cited.'
+    preemerging: 'Most of these are missing: a title with your name and your group members'' names, the outline, the time budget, the take-home question, and any outside resources cited.'
+    beginning: 'Two or three of these are missing or incomplete: a title with your name and your group members'' names, the outline, the time budget, the take-home question, and any outside resources cited.'
+    progressing: 'One of these is missing or unclear: a title with your name and your group members'' names, the outline, the time budget, the take-home question, and any outside resources cited.'
+    proficient: 'All of these are present, so a reader can follow your work without asking you anything: a title with your name and your group members'' names, the outline, the time budget, the take-home question, and any outside resources cited.'
   - weight: 4
     description: All required files included
-    preemerging: 'Most of the required items are missing. Only one of them is present: your individual write-up (outline with times, take-home question) and the presentation materials.'
-    beginning: 'One main item is missing, empty or only a placeholder. The required items are: your individual write-up (outline with times, take-home question) and the presentation materials.'
-    progressing: 'All main items are present. One minor item is missing, such as a supplemental file or a reference list. The required items are: your individual write-up (outline with times, take-home question) and the presentation materials.'
+    preemerging: 'Most required items are missing, and at most one is present: your individual write-up (outline with times, take-home question) and the presentation materials.'
+    beginning: 'One main item is missing, empty or a placeholder. Required items: your individual write-up (outline with times, take-home question) and the presentation materials.'
+    progressing: 'All main items are present, but one minor item is missing, such as a supplemental file or a reference list. Required items: your individual write-up (outline with times, take-home question) and the presentation materials.'
     proficient: 'Every required item is present and opens: your individual write-up (outline with times, take-home question) and the presentation materials.'
   - weight: 3
     description: Nothing extraneous
     preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (a second group member''s write-up, drafts of old talks, copies of outside slides you did not use, or system files).'
-    beginning: 'Several extra files, or an old draft submitted next to the final version. Problems to avoid: a second group member''s write-up, drafts of old talks, copies of outside slides you did not use, or system files.'
-    progressing: 'One extra file or one leftover, such as a duplicate copy or a temporary file. Problems to avoid: a second group member''s write-up, drafts of old talks, copies of outside slides you did not use, or system files.'
+    beginning: 'Several extra files, or an old draft submitted next to the final version.'
+    progressing: 'One extra file or leftover, such as a duplicate copy or a temporary file.'
     proficient: 'Only the required work is submitted. None of these appear: a second group member''s write-up, drafts of old talks, copies of outside slides you did not use, or system files.'
   - weight: 4
     description: Organization
-    preemerging: 'No clear order. The reader cannot tell where one part ends and the next begins. Expected: goals first, then the outline with times, then the take-home question, in a short document with headings.'
-    beginning: 'Some structure, but parts are out of order or inconsistently formatted. Expected: goals first, then the outline with times, then the take-home question, in a short document with headings.'
-    progressing: 'Clearly organized with a few lapses in order or formatting. Expected: goals first, then the outline with times, then the take-home question, in a short document with headings.'
+    preemerging: 'No clear order, so the reader cannot tell where one part ends and the next begins.'
+    beginning: 'Some structure, but parts are out of order or formatted inconsistently.'
+    progressing: 'Clearly organized, with a few lapses in order or formatting.'
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: goals first, then the outline with times, then the take-home question, in a short document with headings.'
   - weight: 3
     description: Naming
@@ -134,9 +134,9 @@ Each student submits an individual write-up, even though your group builds one u
 1. Your individual write-up as one PDF or Word file. It holds your title, your name and your group members' names, the couple of big ideas you want the class to take away, your outline with the time budget in minutes, and your take-home question.
 2. Your presentation materials, such as the slides, and any outside resources you cite listed in the write-up. One group member may upload the shared slides, and every member names the slides in the write-up.
 
-Answers to the questions your peers raise do not go in this lab. You include them in the reflection that follows this lab.
+Do not answer your peers' questions here. Those answers go in the reflection that follows this lab.
 
-Do not submit earlier drafts, temporary files or large files that you do not need.
+Leave out earlier drafts, temporary files and large files you do not need.
 
 Name your files clearly and use the same convention throughout.
 

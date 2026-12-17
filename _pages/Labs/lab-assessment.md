@@ -64,32 +64,32 @@ info:
   - weight: 4
     description: Submission logistics
     preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
-    beginning: 'Several problems: the work arrived in pieces or more than one submission, the file type is not the one requested, or links need a permission change before they open.'
+    beginning: 'Several problems: the work came in pieces or in more than one submission, the file type is not the one requested, or links need a permission change before they open.'
     progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
     proficient: Submitted once, in the place and method this page asks for (Canvas, as one report document that holds your entire assessment plan). Every file opens and every link works.
   - weight: 4
     description: Documentation
-    preemerging: 'Little or no documentation. Most of these are missing: a title with your name, the lesson topic and objectives at the top, labeled sections for each assessment, and a note on how each rubric or contract maps to objectives.'
-    beginning: 'Documentation is thin. Two or three of these are missing or only partly there: a title with your name, the lesson topic and objectives at the top, labeled sections for each assessment, and a note on how each rubric or contract maps to objectives.'
-    progressing: 'Documentation is mostly there. One of these is missing or unclear: a title with your name, the lesson topic and objectives at the top, labeled sections for each assessment, and a note on how each rubric or contract maps to objectives.'
-    proficient: 'Includes all of these, so a reader can follow the work without asking you anything: a title with your name, the lesson topic and objectives at the top, labeled sections for each assessment, and a note on how each rubric or contract maps to objectives.'
+    preemerging: 'Most of these are missing: a title with your name, the lesson topic and objectives at the top, labeled sections for each assessment, and a note on how each rubric or contract maps to objectives.'
+    beginning: 'Two or three of these are missing or incomplete: a title with your name, the lesson topic and objectives at the top, labeled sections for each assessment, and a note on how each rubric or contract maps to objectives.'
+    progressing: 'One of these is missing or unclear: a title with your name, the lesson topic and objectives at the top, labeled sections for each assessment, and a note on how each rubric or contract maps to objectives.'
+    proficient: 'All of these are present, so a reader can follow your work without asking you anything: a title with your name, the lesson topic and objectives at the top, labeled sections for each assessment, and a note on how each rubric or contract maps to objectives.'
   - weight: 4
     description: All required files included
-    preemerging: 'Most of the required items are missing. Only one of them is present: one report with the objectives, formative assessments, summative assessment plan, at least one rubric and at least one contract grading specification.'
-    beginning: 'One main item is missing, empty or only a placeholder. The required items are: one report with the objectives, formative assessments, summative assessment plan, at least one rubric and at least one contract grading specification.'
-    progressing: 'All main items are present. One minor item is missing, such as a supplemental file or a reference list. The required items are: one report with the objectives, formative assessments, summative assessment plan, at least one rubric and at least one contract grading specification.'
+    preemerging: 'Most required items are missing, and at most one is present: one report with the objectives, formative assessments, summative assessment plan, at least one rubric and at least one contract grading specification.'
+    beginning: 'One main item is missing, empty or a placeholder. Required items: one report with the objectives, formative assessments, summative assessment plan, at least one rubric and at least one contract grading specification.'
+    progressing: 'All main items are present, but one minor item is missing, such as a supplemental file or a reference list. Required items: one report with the objectives, formative assessments, summative assessment plan, at least one rubric and at least one contract grading specification.'
     proficient: 'Every required item is present and opens: one report with the objectives, formative assessments, summative assessment plan, at least one rubric and at least one contract grading specification.'
   - weight: 3
     description: Nothing extraneous
     preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (a second report, separate rubric files that are not in the report, template text left in, or system files).'
-    beginning: 'Several extra files, or an old draft submitted next to the final version. Problems to avoid: a second report, separate rubric files that are not in the report, template text left in, or system files.'
-    progressing: 'One extra file or one leftover, such as a duplicate copy or a temporary file. Problems to avoid: a second report, separate rubric files that are not in the report, template text left in, or system files.'
+    beginning: 'Several extra files, or an old draft submitted next to the final version.'
+    progressing: 'One extra file or leftover, such as a duplicate copy or a temporary file.'
     proficient: 'Only the required work is submitted. None of these appear: a second report, separate rubric files that are not in the report, template text left in, or system files.'
   - weight: 4
     description: Organization
-    preemerging: 'No clear order. The reader cannot tell where one part ends and the next begins. Expected: objectives first, then formative assessments, then the summative plan, then the rubrics and the contract specifications, each under its own heading.'
-    beginning: 'Some structure, but parts are out of order or inconsistently formatted. Expected: objectives first, then formative assessments, then the summative plan, then the rubrics and the contract specifications, each under its own heading.'
-    progressing: 'Clearly organized with a few lapses in order or formatting. Expected: objectives first, then formative assessments, then the summative plan, then the rubrics and the contract specifications, each under its own heading.'
+    preemerging: 'No clear order, so the reader cannot tell where one part ends and the next begins.'
+    beginning: 'Some structure, but parts are out of order or formatted inconsistently.'
+    progressing: 'Clearly organized, with a few lapses in order or formatting.'
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: objectives first, then formative assessments, then the summative plan, then the rubrics and the contract specifications, each under its own heading.'
   - weight: 3
     description: Naming
@@ -130,8 +130,6 @@ Submit your entire assessment plan as a single report document.
 3. Include the formative assessments, the summative assessment plan, at least one rubric and at least one contract grading specification, each under its own heading.
 4. Add a short note on how each rubric or contract maps to your objectives.
 
-Do not submit separate files for the pieces or earlier drafts.
-
-Submit your entire assessment plan as a single report document.
+Leave out separate files for the pieces and earlier drafts.
 
 Name your files clearly and use the same convention throughout.

@@ -40,7 +40,7 @@ info:
     preemerging: No essential questions.
     beginning: Questions are listed but are closed, or no understandings are given.
     progressing: Essential questions that invite inquiry, with understandings that match them.
-    proficient: Provocative essential questions that frame the lesson and can be answered if the goals are met, plus matching understandings.
+    proficient: 'Open essential questions that frame the lesson and can be answered if the goals are met, plus matching understandings.'
   - weight: 8
     description: 'Stage 1: key knowledge and skills'
     preemerging: Knowledge and skills are not identified.
@@ -86,32 +86,32 @@ info:
   - weight: 4
     description: Submission logistics
     preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
-    beginning: 'Several problems: the work arrived in pieces or more than one submission, the file type is not the one requested, or links need a permission change before they open.'
+    beginning: 'Several problems: the work came in pieces or in more than one submission, the file type is not the one requested, or links need a permission change before they open.'
     progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
     proficient: Submitted once, in the place and method this page asks for (Canvas, as one document for the UbD structured activity, with an optional ZIP of supplemental materials). Every file opens and every link works.
   - weight: 4
     description: Documentation
-    preemerging: 'Little or no documentation. Most of these are missing: the UbD template filled in for all three stages, any sources named, and a note on how each supplemental file is used.'
-    beginning: 'Documentation is thin. Two or three of these are missing or only partly there: the UbD template filled in for all three stages, any sources named, and a note on how each supplemental file is used.'
-    progressing: 'Documentation is mostly there. One of these is missing or unclear: the UbD template filled in for all three stages, any sources named, and a note on how each supplemental file is used.'
-    proficient: 'Includes all of these, so a reader can follow the work without asking you anything: the UbD template filled in for all three stages, any sources named, and a note on how each supplemental file is used.'
+    preemerging: 'Most of these are missing: the UbD template filled in for all three stages, any sources named, and a note on how each supplemental file is used.'
+    beginning: 'Two or three of these are missing or incomplete: the UbD template filled in for all three stages, any sources named, and a note on how each supplemental file is used.'
+    progressing: 'One of these is missing or unclear: the UbD template filled in for all three stages, any sources named, and a note on how each supplemental file is used.'
+    proficient: 'All of these are present, so a reader can follow your work without asking you anything: the UbD template filled in for all three stages, any sources named, and a note on how each supplemental file is used.'
   - weight: 4
     description: All required files included
-    preemerging: 'Most of the required items are missing. Only one of them is present: the completed UbD lesson plan document (Stage 1, Stage 2 and Stage 3), plus any supplemental materials in a ZIP.'
-    beginning: 'One main item is missing, empty or only a placeholder. The required items are: the completed UbD lesson plan document (Stage 1, Stage 2 and Stage 3), plus any supplemental materials in a ZIP.'
-    progressing: 'All main items are present. One minor item is missing, such as a supplemental file or a reference list. The required items are: the completed UbD lesson plan document (Stage 1, Stage 2 and Stage 3), plus any supplemental materials in a ZIP.'
+    preemerging: 'Most required items are missing, and at most one is present: the completed UbD lesson plan document (Stage 1, Stage 2 and Stage 3), plus any supplemental materials in a ZIP.'
+    beginning: 'One main item is missing, empty or a placeholder. Required items: the completed UbD lesson plan document (Stage 1, Stage 2 and Stage 3), plus any supplemental materials in a ZIP.'
+    progressing: 'All main items are present, but one minor item is missing, such as a supplemental file or a reference list. Required items: the completed UbD lesson plan document (Stage 1, Stage 2 and Stage 3), plus any supplemental materials in a ZIP.'
     proficient: 'Every required item is present and opens: the completed UbD lesson plan document (Stage 1, Stage 2 and Stage 3), plus any supplemental materials in a ZIP.'
   - weight: 3
     description: Nothing extraneous
     preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (the blank template text left in, a copy of the Vanderbilt guide, unrelated lesson files, or system files).'
-    beginning: 'Several extra files, or an old draft submitted next to the final version. Problems to avoid: the blank template text left in, a copy of the Vanderbilt guide, unrelated lesson files, or system files.'
-    progressing: 'One extra file or one leftover, such as a duplicate copy or a temporary file. Problems to avoid: the blank template text left in, a copy of the Vanderbilt guide, unrelated lesson files, or system files.'
+    beginning: 'Several extra files, or an old draft submitted next to the final version.'
+    progressing: 'One extra file or leftover, such as a duplicate copy or a temporary file.'
     proficient: 'Only the required work is submitted. None of these appear: the blank template text left in, a copy of the Vanderbilt guide, unrelated lesson files, or system files.'
   - weight: 4
     description: Organization
-    preemerging: 'No clear order. The reader cannot tell where one part ends and the next begins. Expected: the template''s stages in order (Desired Results, Evidence and Assessment, Learning Plan), with every box filled in or marked not applicable.'
-    beginning: 'Some structure, but parts are out of order or inconsistently formatted. Expected: the template''s stages in order (Desired Results, Evidence and Assessment, Learning Plan), with every box filled in or marked not applicable.'
-    progressing: 'Clearly organized with a few lapses in order or formatting. Expected: the template''s stages in order (Desired Results, Evidence and Assessment, Learning Plan), with every box filled in or marked not applicable.'
+    preemerging: 'No clear order, so the reader cannot tell where one part ends and the next begins.'
+    beginning: 'Some structure, but parts are out of order or formatted inconsistently.'
+    progressing: 'Clearly organized, with a few lapses in order or formatting.'
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: the template''s stages in order (Desired Results, Evidence and Assessment, Learning Plan), with every box filled in or marked not applicable.'
   - weight: 3
     description: Naming
@@ -160,9 +160,7 @@ Submit your completed UbD lesson plan in Canvas.
 1. One document, as a PDF or Word file. It holds the Understanding by Design template filled in for Stage 1, Stage 2 and Stage 3, with the lesson title in the template and any sources named.
 2. Optional: one ZIP with supplemental materials, and a note in the plan that says how each file is used.
 
-Do not submit earlier drafts or system files.
-Submit your completed UbD lesson plan.
-
+Leave out earlier drafts and system files.
 Name your files clearly and use the same convention throughout.
 
 ## Understanding by Design Lesson / Unit Template

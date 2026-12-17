@@ -58,13 +58,13 @@ info:
       two: Submitted by the due date but in several pieces or a second try.
       three: Submitted once, by the due date and time.
     - description: Documentation and sources
-      one: 'No sources, or sources named with no way to find them: a title with every member''s name, a reference list, and a list of the standards you plan to use.'
-      two: 'Some sources are listed in a consistent style, but at least one is incomplete or missing: a title with every member''s name, a reference list, and a list of the standards you plan to use.'
-      three: 'Every source is cited in one consistent style, and the draft includes: a title with every member''s name, a reference list, and a list of the standards you plan to use.'
+      one: 'Sources are missing, or named with no way to find them. The draft needs: a title with every member''s name, a reference list, and a list of the standards you plan to use.'
+      two: 'Some sources are cited in one consistent style, but at least one is incomplete or missing. The draft needs: a title with every member''s name, a reference list, and a list of the standards you plan to use.'
+      three: 'Every source is cited in one consistent style, and the draft has: a title with every member''s name, a reference list, and a list of the standards you plan to use.'
     - description: Files, organization and naming
-      one: A file is missing or will not open, parts are out of order, or the file name does not identify you and the assignment.
-      two: All the files open and the parts are in a workable order, with one lapse in layout or in the file name.
-      three: One clearly named file (or the files requested), no extra or old copies, headings in a logical order.
+      one: 'A file is missing or will not open, the parts are out of order, or the file names follow no consistent convention.'
+      two: 'All files open and the parts are in a workable order, with one lapse in layout or in the file names.'
+      three: 'One file (or the files requested) with names that follow the assignment or one consistent convention, no extra or old copies, and headings in a logical order.'
   rubric:
   - weight: 6
     description: Proposal emailed and approved before the project began
@@ -77,13 +77,13 @@ info:
     preemerging: The team does not match the approved group, or one member did no work.
     beginning: The team matches the approval but the work is uneven and not documented.
     progressing: The team matches the approval and each member's contribution is described.
-    proficient: The team matches the approved group, and the report states each member's meaningful contribution.
+    proficient: 'The team matches the approved group, and the report states what each member contributed.'
   - weight: 7
     description: Project goals, rationale and development approach
     preemerging: No discussion of goals or rationale.
     beginning: Goals are stated with no rationale or approach.
     progressing: Goals, rationale and approach are discussed, with one thin.
-    proficient: A substantial discussion of the goals, the rationale and the development (design thinking) approach.
+    proficient: 'A full discussion of the goals, the rationale and the development (design thinking) approach.'
   - weight: 7
     description: Unit of at least 3 lessons discussing several of the 12 pedagogical principles
     preemerging: Fewer than 2 lessons, and no principles named.
@@ -125,7 +125,7 @@ info:
     preemerging: No results are discussed.
     beginning: Results are stated with no data.
     progressing: Results of the classroom lesson are discussed, with thin evidence.
-    proficient: A substantial discussion of the final results, with evidence from the classroom and teacher feedback.
+    proficient: 'A full discussion of the final results, with evidence from the classroom and teacher feedback.'
   - weight: 5
     description: Guided design-thinking questions answered
     preemerging: Fewer than 2 of the 5 questions are answered.
@@ -159,32 +159,32 @@ info:
   - weight: 3
     description: Submission logistics
     preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
-    beginning: 'Several problems: the work arrived in pieces or more than one submission, the file type is not the one requested, or links need a permission change before they open.'
+    beginning: 'Several problems: the work came in pieces or in more than one submission, the file type is not the one requested, or links need a permission change before they open.'
     progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
     proficient: Submitted once, in the place and method this page asks for (Canvas, as one ZIP of documents containing the project and the write-up). Every file opens and every link works, and team members are listed.
   - weight: 4
     description: Documentation
-    preemerging: 'Little or no documentation. Most of these are missing: a README or cover page with team names, a table of contents, citations for sources and standards, and an explanation for use and extension by others.'
-    beginning: 'Documentation is thin. Two or three of these are missing or only partly there: a README or cover page with team names, a table of contents, citations for sources and standards, and an explanation for use and extension by others.'
-    progressing: 'Documentation is mostly there. One of these is missing or unclear: a README or cover page with team names, a table of contents, citations for sources and standards, and an explanation for use and extension by others.'
-    proficient: 'Includes all of these, so a reader can follow the work without asking you anything: a README or cover page with team names, a table of contents, citations for sources and standards, and an explanation for use and extension by others.'
+    preemerging: 'Most of these are missing: a README or cover page with team names, a table of contents, citations for sources and standards, and an explanation for use and extension by others.'
+    beginning: 'Two or three of these are missing or incomplete: a README or cover page with team names, a table of contents, citations for sources and standards, and an explanation for use and extension by others.'
+    progressing: 'One of these is missing or unclear: a README or cover page with team names, a table of contents, citations for sources and standards, and an explanation for use and extension by others.'
+    proficient: 'All of these are present, so a reader can follow your work without asking you anything: a README or cover page with team names, a table of contents, citations for sources and standards, and an explanation for use and extension by others.'
   - weight: 3
     description: All required files included
-    preemerging: 'Most of the required items are missing. Only one of them is present: the final report (second draft or beyond), the full unit and lesson activities, the assessments, the proposal, each member''s individual reflection, the class presentation, and the public link.'
-    beginning: 'One main item is missing, empty or only a placeholder. The required items are: the final report (second draft or beyond), the full unit and lesson activities, the assessments, the proposal, each member''s individual reflection, the class presentation, and the public link.'
-    progressing: 'All main items are present. One minor item is missing, such as a supplemental file or a reference list. The required items are: the final report (second draft or beyond), the full unit and lesson activities, the assessments, the proposal, each member''s individual reflection, the class presentation, and the public link.'
+    preemerging: 'Most required items are missing, and at most one is present: the final report (second draft or beyond), the full unit and lesson activities, the assessments, the proposal, each member''s individual reflection, the class presentation, and the public link.'
+    beginning: 'One main item is missing, empty or a placeholder. Required items: the final report (second draft or beyond), the full unit and lesson activities, the assessments, the proposal, each member''s individual reflection, the class presentation, and the public link.'
+    progressing: 'All main items are present, but one minor item is missing, such as a supplemental file or a reference list. Required items: the final report (second draft or beyond), the full unit and lesson activities, the assessments, the proposal, each member''s individual reflection, the class presentation, and the public link.'
     proficient: 'Every required item is present and opens: the final report (second draft or beyond), the full unit and lesson activities, the assessments, the proposal, each member''s individual reflection, the class presentation, and the public link.'
   - weight: 3
     description: Nothing extraneous
     preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (K-12 student photos or names, clearance papers, drafts of old versions, large video files, or system files).'
-    beginning: 'Several extra files, or an old draft submitted next to the final version. Problems to avoid: K-12 student photos or names, clearance papers, drafts of old versions, large video files, or system files.'
-    progressing: 'One extra file or one leftover, such as a duplicate copy or a temporary file. Problems to avoid: K-12 student photos or names, clearance papers, drafts of old versions, large video files, or system files.'
+    beginning: 'Several extra files, or an old draft submitted next to the final version.'
+    progressing: 'One extra file or leftover, such as a duplicate copy or a temporary file.'
     proficient: 'Only the required work is submitted. None of these appear: K-12 student photos or names, clearance papers, drafts of old versions, large video files, or system files.'
   - weight: 3
     description: Organization
-    preemerging: 'No clear order. The reader cannot tell where one part ends and the next begins. Expected: a top level with the report, then folders for the lessons, assessments and reflections, in the order the report discusses them.'
-    beginning: 'Some structure, but parts are out of order or inconsistently formatted. Expected: a top level with the report, then folders for the lessons, assessments and reflections, in the order the report discusses them.'
-    progressing: 'Clearly organized with a few lapses in order or formatting. Expected: a top level with the report, then folders for the lessons, assessments and reflections, in the order the report discusses them.'
+    preemerging: 'No clear order, so the reader cannot tell where one part ends and the next begins.'
+    beginning: 'Some structure, but parts are out of order or formatted inconsistently.'
+    progressing: 'Clearly organized, with a few lapses in order or formatting.'
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: a top level with the report, then folders for the lessons, assessments and reflections, in the order the report discusses them.'
   - weight: 3
     description: Naming
@@ -256,14 +256,14 @@ Your final report will include the complete unit and lesson activities you devel
 
 Submit one ZIP of documents in Canvas. The first draft and the final version go to the same Canvas assignment on their own due dates, so say in your README which stage you are submitting.
 
-1. One ZIP. One member of the team uploads it for the group.
+1. One ZIP, which one member of the team uploads for the group.
 2. A `README` or cover page with the names of every team member, a table of contents, and the explanation that lets someone outside your group use or extend the unit.
 3. The final report (the second draft or beyond for the final submission), the full unit and lesson activities (at least 3 lessons, numbered in order), and the assessments.
-4. The approved proposal, and each member's individual reflection, named by author.
+4. The approved proposal, and each member's individual reflection, labeled with its author.
 5. The class presentation, and the public link if you published your materials.
 6. Citations for your sources and standards.
 
-Do not include earlier drafts next to the final version, or system files and temporary files. If you also keep your work in a repository, add a `.gitignore` so build output and editor files stay out of what you submit.
+Leave out earlier drafts, system files and temporary files. If you also keep your work in a repository, add a `.gitignore` so build output and editor files stay out of what you submit.
 
 Name your files clearly and use the same convention throughout.
 

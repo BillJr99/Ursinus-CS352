@@ -82,13 +82,13 @@ info:
     preemerging: No evidence of planning or sharing of work.
     beginning: Some planning, with uneven contributions.
     progressing: A plan and notes on who did what, with some gaps.
-    proficient: Evidence of planning, milestones and meaningful contributions from each member.
+    proficient: 'Evidence of planning, milestones and what each member contributed.'
   - weight: 5
     description: Goals, rationale and development approach discussed
     preemerging: Not discussed.
     beginning: Goals only.
     progressing: Goals and rationale, with the approach thin.
-    proficient: A substantial discussion of the goals, rationale and development approach.
+    proficient: 'A full discussion of the goals, rationale and development approach.'
   - weight: 6
     description: Explanation for use and extension by others
     preemerging: No explanation.
@@ -116,32 +116,32 @@ info:
   - weight: 4
     description: Submission logistics
     preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
-    beginning: 'Several problems: the work arrived in pieces or more than one submission, the file type is not the one requested, or links need a permission change before they open.'
+    beginning: 'Several problems: the work came in pieces or in more than one submission, the file type is not the one requested, or links need a permission change before they open.'
     progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
     proficient: Submitted once, in the place and method this page asks for (Canvas, as the implementation, presentation and report named on the assignment page (confirm the exact file list on Canvas, because this page names no format)). Every file opens and every link works, and team members are listed.
   - weight: 4
     description: Documentation
-    preemerging: 'Little or no documentation. Most of these are missing: a README that gives setup, how to build and run the project, parts and wiring or install steps, and credits for outside resources.'
-    beginning: 'Documentation is thin. Two or three of these are missing or only partly there: a README that gives setup, how to build and run the project, parts and wiring or install steps, and credits for outside resources.'
-    progressing: 'Documentation is mostly there. One of these is missing or unclear: a README that gives setup, how to build and run the project, parts and wiring or install steps, and credits for outside resources.'
-    proficient: 'Includes all of these, so a reader can follow the work without asking you anything: a README that gives setup, how to build and run the project, parts and wiring or install steps, and credits for outside resources.'
+    preemerging: 'Most of these are missing: a README that gives setup, how to build and run the project, parts and wiring or install steps, and credits for outside resources.'
+    beginning: 'Two or three of these are missing or incomplete: a README that gives setup, how to build and run the project, parts and wiring or install steps, and credits for outside resources.'
+    progressing: 'One of these is missing or unclear: a README that gives setup, how to build and run the project, parts and wiring or install steps, and credits for outside resources.'
+    proficient: 'All of these are present, so a reader can follow your work without asking you anything: a README that gives setup, how to build and run the project, parts and wiring or install steps, and credits for outside resources.'
   - weight: 4
     description: All required files included
-    preemerging: 'Most of the required items are missing. Only one of them is present: the implementation (code, wiring or data), the presentation, the report with the proposal and reflection, and the link to where you shared the project.'
-    beginning: 'One main item is missing, empty or only a placeholder. The required items are: the implementation (code, wiring or data), the presentation, the report with the proposal and reflection, and the link to where you shared the project.'
-    progressing: 'All main items are present. One minor item is missing, such as a supplemental file or a reference list. The required items are: the implementation (code, wiring or data), the presentation, the report with the proposal and reflection, and the link to where you shared the project.'
+    preemerging: 'Most required items are missing, and at most one is present: the implementation (code, wiring or data), the presentation, the report with the proposal and reflection, and the link to where you shared the project.'
+    beginning: 'One main item is missing, empty or a placeholder. Required items: the implementation (code, wiring or data), the presentation, the report with the proposal and reflection, and the link to where you shared the project.'
+    progressing: 'All main items are present, but one minor item is missing, such as a supplemental file or a reference list. Required items: the implementation (code, wiring or data), the presentation, the report with the proposal and reflection, and the link to where you shared the project.'
     proficient: 'Every required item is present and opens: the implementation (code, wiring or data), the presentation, the report with the proposal and reflection, and the link to where you shared the project.'
   - weight: 3
     description: Nothing extraneous
     preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (build output, compiled files, IDE or OS files, large data or video not needed, virtual environments, and keys or passwords).'
-    beginning: 'Several extra files, or an old draft submitted next to the final version. Problems to avoid: build output, compiled files, IDE or OS files, large data or video not needed, virtual environments, and keys or passwords.'
-    progressing: 'One extra file or one leftover, such as a duplicate copy or a temporary file. Problems to avoid: build output, compiled files, IDE or OS files, large data or video not needed, virtual environments, and keys or passwords.'
+    beginning: 'Several extra files, or an old draft submitted next to the final version.'
+    progressing: 'One extra file or leftover, such as a duplicate copy or a temporary file.'
     proficient: 'Only the required work is submitted. None of these appear: build output, compiled files, IDE or OS files, large data or video not needed, virtual environments, and keys or passwords.'
   - weight: 4
     description: Organization
-    preemerging: 'No clear order. The reader cannot tell where one part ends and the next begins. Expected: a top-level README, then folders for the code, the presentation and the report, with sections in the order the presentation teaches them.'
-    beginning: 'Some structure, but parts are out of order or inconsistently formatted. Expected: a top-level README, then folders for the code, the presentation and the report, with sections in the order the presentation teaches them.'
-    progressing: 'Clearly organized with a few lapses in order or formatting. Expected: a top-level README, then folders for the code, the presentation and the report, with sections in the order the presentation teaches them.'
+    preemerging: 'No clear order, so the reader cannot tell where one part ends and the next begins.'
+    beginning: 'Some structure, but parts are out of order or formatted inconsistently.'
+    progressing: 'Clearly organized, with a few lapses in order or formatting.'
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: a top-level README, then folders for the code, the presentation and the report, with sections in the order the presentation teaches them.'
   - weight: 3
     description: Naming
@@ -186,11 +186,11 @@ Submit your project in Canvas. Your team submits one project, and one team membe
 1. One ZIP with a folder of the same name inside it.
 2. The implementation: your code, wiring diagrams or data.
 3. A README that gives the setup, how to build and run the project, the parts and wiring or install steps, and credits for outside resources.
-4. The presentation you used to teach the project, named with the same project name.
-5. A report with your approved proposal and each member's individual reflection, named by author.
+4. The presentation you used to teach the project.
+5. A report with your approved proposal and each member's individual reflection, labeled with its author.
 6. The link to the public place where you shared the project, such as a website or a GitHub repository.
 
-Do not include build output, compiled files, editor or system files, virtual environments, large data or video you do not need, or keys and passwords. If your project lives in a repository, add a `.gitignore` for those files.
+Leave out build output, compiled files, editor or system files, virtual environments, large data or video you do not need, or keys and passwords. If your project lives in a repository, add a `.gitignore` for those files.
 
 Name your files clearly and use the same convention throughout.
 

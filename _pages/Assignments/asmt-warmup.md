@@ -16,26 +16,26 @@ info:
   rubric:
   - weight: 14
     description: Personal survey, questions 1 to 9 answered
-    preemerging: Fewer than half of the nine survey questions are answered, or the answers are one word with no detail.
-    beginning: Five to seven of the nine questions are answered, several with no detail.
-    progressing: All nine are answered, with one or two thin answers (for example no reason given for taking the course).
-    proficient: All nine are answered honestly and with enough detail that the instructor learns something useful about you (name and pronouns, reason for taking the course, major, plans, experience, excitement, worry, fun fact, anything else).
+    preemerging: 'You answer fewer than half of the nine survey questions, or your answers are one word with no detail.'
+    beginning: 'You answer five to seven of the nine questions, several with no detail.'
+    progressing: 'You answer all nine, with one or two thin answers (for example no reason given for taking the course).'
+    proficient: 'You answer all nine honestly and in enough detail that the instructor learns something useful about you (name and pronouns, reason for taking the course, major, plans, experience, excitement, worry, fun fact, anything else).'
   - weight: 6
     description: Headshot attached (question 10)
-    preemerging: No picture is attached.
-    beginning: A picture is attached but the face cannot be seen or it is not usable for learning names.
-    progressing: A picture is attached and usable, but it is a poor file (very small, sideways or cropped).
-    proficient: A clear headshot is attached to the Canvas submission, usable for learning names and arranging groups.
+    preemerging: 'You did not attach a picture.'
+    beginning: 'You attached a picture, but the face cannot be seen, so the instructor cannot use it to learn names.'
+    progressing: 'Your picture is usable, but the file is poor (very small, sideways or cropped).'
+    proficient: 'You attached a clear headshot to the Canvas submission that the instructor can use to learn names and arrange groups.'
   - weight: 8
     description: Introductions forum post (question 11)
-    preemerging: No post on the Canvas Introductions discussion forum.
-    beginning: A post exists but it is only a greeting with nothing about you.
-    progressing: A short introduction and hello are posted, but it is brief or generic.
-    proficient: A short introduction and a hello to the class are posted on the Introductions forum, with something specific about you.
+    preemerging: 'You did not post on the Canvas Introductions discussion forum.'
+    beginning: 'Your post is only a greeting with nothing about you.'
+    progressing: 'You posted a short introduction and hello, but it is brief or generic.'
+    proficient: 'You posted a short introduction and a hello to the class on the Introductions forum, with something specific about you.'
   - weight: 3
     description: Pseudonym preference (question 12)
-    preemerging: Question 12 is not addressed.
-    beginning: The answer is unclear about whether you want a pseudonym.
+    preemerging: 'You did not answer question 12.'
+    beginning: 'Your answer does not say clearly whether you want a pseudonym.'
     progressing: You say whether you want a pseudonym, but you do not give the name you will use.
     proficient: You say clearly whether you want a pseudonym on shared work and, if so, give the name you will use.
   - weight: 12
@@ -52,10 +52,10 @@ info:
     proficient: 'All five are correct: the help room location, the office hours time and place, the tutoring sign-up link, the late reduction per day, and how the flexible submission policy works.'
   - weight: 18
     description: Syllabus Quiz completed in Canvas
-    preemerging: The quiz was not taken, or it was started and left blank.
-    beginning: The quiz was taken and fewer than half of the four questions are correct.
-    progressing: The quiz was taken and two or three of the four questions are correct.
-    proficient: The quiz was taken in Canvas and all four questions (late penalty per day, when a deliverable closes, the On-Time Submissions category, and finals week) are correct.
+    preemerging: 'You did not take the quiz, or you left it blank.'
+    beginning: 'You took the quiz and got fewer than half of the four questions right.'
+    progressing: 'You took the quiz and got two or three of the four questions right.'
+    proficient: 'You took the quiz in Canvas and got all four questions right (late penalty per day, when a deliverable closes, the On-Time Submissions category, and finals week).'
   - weight: 5
     description: Submitted on time
     preemerging: Submitted 6 to 10 days late, or only part of the work was in by then. Canvas closes the item 10 days after the due date (or on the last class day), and nothing is accepted in finals week.
@@ -65,32 +65,32 @@ info:
   - weight: 4
     description: Submission logistics
     preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
-    beginning: 'Several problems: the work arrived in pieces or more than one submission, the file type is not the one requested, or links need a permission change before they open.'
+    beginning: 'Several problems: the work came in pieces or in more than one submission, the file type is not the one requested, or links need a permission change before they open.'
     progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
     proficient: Submitted once, in the place and method this page asks for (one Canvas submission with your survey and syllabus answers and the headshot, plus the Syllabus Quiz taken in Canvas). Every file opens and every link works.
   - weight: 4
     description: Documentation
-    preemerging: 'Little or no documentation. Most of these are missing: each answer numbered to match its question, with the survey answers and the syllabus answers in two labeled sections (no separate write-up is needed).'
-    beginning: 'Documentation is thin. Two or three of these are missing or only partly there: each answer numbered to match its question, with the survey answers and the syllabus answers in two labeled sections (no separate write-up is needed).'
-    progressing: 'Documentation is mostly there. One of these is missing or unclear: each answer numbered to match its question, with the survey answers and the syllabus answers in two labeled sections (no separate write-up is needed).'
-    proficient: 'Includes all of these, so a reader can follow the work without asking you anything: each answer numbered to match its question, with the survey answers and the syllabus answers in two labeled sections (no separate write-up is needed).'
+    preemerging: 'Most of these are missing: each answer numbered to match its question, with the survey answers and the syllabus answers in two labeled sections (no separate write-up is needed).'
+    beginning: 'Two or three of these are missing or incomplete: each answer numbered to match its question, with the survey answers and the syllabus answers in two labeled sections (no separate write-up is needed).'
+    progressing: 'One of these is missing or unclear: each answer numbered to match its question, with the survey answers and the syllabus answers in two labeled sections (no separate write-up is needed).'
+    proficient: 'All of these are present, so a reader can follow your work without asking you anything: each answer numbered to match its question, with the survey answers and the syllabus answers in two labeled sections (no separate write-up is needed).'
   - weight: 4
     description: All required files included
-    preemerging: 'Most of the required items are missing. Only one of them is present: survey answers 1 to 12, the headshot image, syllabus answers 1 to 10, the completed Syllabus Quiz, and the Introductions forum post.'
-    beginning: 'One main item is missing, empty or only a placeholder. The required items are: survey answers 1 to 12, the headshot image, syllabus answers 1 to 10, the completed Syllabus Quiz, and the Introductions forum post.'
-    progressing: 'All main items are present. One minor item is missing, such as a supplemental file or a reference list. The required items are: survey answers 1 to 12, the headshot image, syllabus answers 1 to 10, the completed Syllabus Quiz, and the Introductions forum post.'
+    preemerging: 'Most required items are missing, and at most one is present: survey answers 1 to 12, the headshot image, syllabus answers 1 to 10, the completed Syllabus Quiz, and the Introductions forum post.'
+    beginning: 'One main item is missing, empty or a placeholder. Required items: survey answers 1 to 12, the headshot image, syllabus answers 1 to 10, the completed Syllabus Quiz, and the Introductions forum post.'
+    progressing: 'All main items are present, but one minor item is missing, such as a supplemental file or a reference list. Required items: survey answers 1 to 12, the headshot image, syllabus answers 1 to 10, the completed Syllabus Quiz, and the Introductions forum post.'
     proficient: 'Every required item is present and opens: survey answers 1 to 12, the headshot image, syllabus answers 1 to 10, the completed Syllabus Quiz, and the Introductions forum post.'
   - weight: 3
     description: Nothing extraneous
     preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (an unrelated attachment, a second headshot, or personal information that no question asked for).'
-    beginning: 'Several extra files, or an old draft submitted next to the final version. Problems to avoid: an unrelated attachment, a second headshot, or personal information that no question asked for.'
-    progressing: 'One extra file or one leftover, such as a duplicate copy or a temporary file. Problems to avoid: an unrelated attachment, a second headshot, or personal information that no question asked for.'
+    beginning: 'Several extra files, or an old draft submitted next to the final version.'
+    progressing: 'One extra file or leftover, such as a duplicate copy or a temporary file.'
     proficient: 'Only the required work is submitted. None of these appear: an unrelated attachment, a second headshot, or personal information that no question asked for.'
   - weight: 4
     description: Organization
-    preemerging: 'No clear order. The reader cannot tell where one part ends and the next begins. Expected: survey section first, then the syllabus section, answers in question order, one answer per numbered line.'
-    beginning: 'Some structure, but parts are out of order or inconsistently formatted. Expected: survey section first, then the syllabus section, answers in question order, one answer per numbered line.'
-    progressing: 'Clearly organized with a few lapses in order or formatting. Expected: survey section first, then the syllabus section, answers in question order, one answer per numbered line.'
+    preemerging: 'No clear order, so the reader cannot tell where one part ends and the next begins.'
+    beginning: 'Some structure, but parts are out of order or formatted inconsistently.'
+    progressing: 'Clearly organized, with a few lapses in order or formatting.'
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: survey section first, then the syllabus section, answers in question order, one answer per numbered line.'
   - weight: 3
     description: Naming
@@ -184,8 +184,8 @@ Submit everything in one Canvas submission for this assignment, and take the Syl
 2. Your headshot as an image file attached to the submission, with a clear file name rather than a default camera name.
 3. Your syllabus answers, numbered 1 to 10, in a second section labeled "Syllabus".
 4. Your completed Syllabus Quiz in Canvas.
-5. Your introduction post on the Canvas Introductions discussion forum. You post this in the forum; you do not attach it.
+5. Your introduction post on the Canvas Introductions discussion forum. Post it in the forum; do not attach it.
 
-The office hours poll is not graded and is not part of the submission. Do not attach other files, a second headshot, or personal information that no question asked for.
+The office hours poll is not graded and is not part of the submission. Leave out other files, a second headshot, and personal information that no question asked for.
 
 Name your files clearly and use the same convention throughout.

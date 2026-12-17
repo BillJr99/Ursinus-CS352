@@ -84,32 +84,32 @@ info:
   - weight: 4
     description: Submission logistics
     preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
-    beginning: 'Several problems: the work arrived in pieces or more than one submission, the file type is not the one requested, or links need a permission change before they open.'
+    beginning: 'Several problems: the work came in pieces or in more than one submission, the file type is not the one requested, or links need a permission change before they open.'
     progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
     proficient: Submitted once, in the place and method this page asks for (Canvas, as documents for your lesson plan and activity, with an optional ZIP of supplemental materials). Every file opens and every link works.
   - weight: 4
     description: Documentation
-    preemerging: 'Little or no documentation. Most of these are missing: a title with your name, objectives, step-by-step instructions, the standards explanation, and sources cited for any outside activity you adapted.'
-    beginning: 'Documentation is thin. Two or three of these are missing or only partly there: a title with your name, objectives, step-by-step instructions, the standards explanation, and sources cited for any outside activity you adapted.'
-    progressing: 'Documentation is mostly there. One of these is missing or unclear: a title with your name, objectives, step-by-step instructions, the standards explanation, and sources cited for any outside activity you adapted.'
-    proficient: 'Includes all of these, so a reader can follow the work without asking you anything: a title with your name, objectives, step-by-step instructions, the standards explanation, and sources cited for any outside activity you adapted.'
+    preemerging: 'Most of these are missing: a title with your name, objectives, step-by-step instructions, the standards explanation, and sources cited for any outside activity you adapted.'
+    beginning: 'Two or three of these are missing or incomplete: a title with your name, objectives, step-by-step instructions, the standards explanation, and sources cited for any outside activity you adapted.'
+    progressing: 'One of these is missing or unclear: a title with your name, objectives, step-by-step instructions, the standards explanation, and sources cited for any outside activity you adapted.'
+    proficient: 'All of these are present, so a reader can follow your work without asking you anything: a title with your name, objectives, step-by-step instructions, the standards explanation, and sources cited for any outside activity you adapted.'
   - weight: 4
     description: All required files included
-    preemerging: 'Most of the required items are missing. Only one of them is present: the lesson plan, the activity description (and any printable materials) and the reflection, plus any supplemental materials in a ZIP.'
-    beginning: 'One main item is missing, empty or only a placeholder. The required items are: the lesson plan, the activity description (and any printable materials) and the reflection, plus any supplemental materials in a ZIP.'
-    progressing: 'All main items are present. One minor item is missing, such as a supplemental file or a reference list. The required items are: the lesson plan, the activity description (and any printable materials) and the reflection, plus any supplemental materials in a ZIP.'
+    preemerging: 'Most required items are missing, and at most one is present: the lesson plan, the activity description (and any printable materials) and the reflection, plus any supplemental materials in a ZIP.'
+    beginning: 'One main item is missing, empty or a placeholder. Required items: the lesson plan, the activity description (and any printable materials) and the reflection, plus any supplemental materials in a ZIP.'
+    progressing: 'All main items are present, but one minor item is missing, such as a supplemental file or a reference list. Required items: the lesson plan, the activity description (and any printable materials) and the reflection, plus any supplemental materials in a ZIP.'
     proficient: 'Every required item is present and opens: the lesson plan, the activity description (and any printable materials) and the reflection, plus any supplemental materials in a ZIP.'
   - weight: 3
     description: Nothing extraneous
     preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (a copy of a CS Unplugged lesson you did not change, drafts, or system files).'
-    beginning: 'Several extra files, or an old draft submitted next to the final version. Problems to avoid: a copy of a CS Unplugged lesson you did not change, drafts, or system files.'
-    progressing: 'One extra file or one leftover, such as a duplicate copy or a temporary file. Problems to avoid: a copy of a CS Unplugged lesson you did not change, drafts, or system files.'
+    beginning: 'Several extra files, or an old draft submitted next to the final version.'
+    progressing: 'One extra file or leftover, such as a duplicate copy or a temporary file.'
     proficient: 'Only the required work is submitted. None of these appear: a copy of a CS Unplugged lesson you did not change, drafts, or system files.'
   - weight: 4
     description: Organization
-    preemerging: 'No clear order. The reader cannot tell where one part ends and the next begins. Expected: lesson plan sections in the order this page lists them (objectives, prerequisites, materials, steps, accessibility, assessment, standards), then the reflection.'
-    beginning: 'Some structure, but parts are out of order or inconsistently formatted. Expected: lesson plan sections in the order this page lists them (objectives, prerequisites, materials, steps, accessibility, assessment, standards), then the reflection.'
-    progressing: 'Clearly organized with a few lapses in order or formatting. Expected: lesson plan sections in the order this page lists them (objectives, prerequisites, materials, steps, accessibility, assessment, standards), then the reflection.'
+    preemerging: 'No clear order, so the reader cannot tell where one part ends and the next begins.'
+    beginning: 'Some structure, but parts are out of order or formatted inconsistently.'
+    progressing: 'Clearly organized, with a few lapses in order or formatting.'
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: lesson plan sections in the order this page lists them (objectives, prerequisites, materials, steps, accessibility, assessment, standards), then the reflection.'
   - weight: 3
     description: Naming
@@ -156,6 +156,6 @@ Submit your lesson plan and activity in Canvas, each as a PDF or Word file:
 3. Cite the sources of any outside activity you adapted.
 4. Optional: one ZIP with supplemental materials.
 
-Use the same title for the activity in every document. Do not submit earlier drafts or system files.
+Use the same title for the activity in every document. Leave out earlier drafts and system files.
 
 Name your files clearly and use the same convention throughout.

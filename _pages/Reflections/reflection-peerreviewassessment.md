@@ -58,32 +58,32 @@ info:
   - weight: 4
     description: Submission logistics
     preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
-    beginning: 'Several problems: the work arrived in pieces or more than one submission, the file type is not the one requested, or links need a permission change before they open.'
+    beginning: 'Several problems: the work came in pieces or in more than one submission, the file type is not the one requested, or links need a permission change before they open.'
     progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
     proficient: Submitted once, in the place and method this page asks for (Canvas, as documents containing your reviews). Every file opens and every link works.
   - weight: 4
     description: Documentation
-    preemerging: 'Little or no documentation. Most of these are missing: a title with your name, which plan each review covers, and the rubric criteria you used for each score.'
-    beginning: 'Documentation is thin. Two or three of these are missing or only partly there: a title with your name, which plan each review covers, and the rubric criteria you used for each score.'
-    progressing: 'Documentation is mostly there. One of these is missing or unclear: a title with your name, which plan each review covers, and the rubric criteria you used for each score.'
-    proficient: 'Includes all of these, so a reader can follow the work without asking you anything: a title with your name, which plan each review covers, and the rubric criteria you used for each score.'
+    preemerging: 'Most of these are missing: a title with your name, which plan each review covers, and the rubric criteria you used for each score.'
+    beginning: 'Two or three of these are missing or incomplete: a title with your name, which plan each review covers, and the rubric criteria you used for each score.'
+    progressing: 'One of these is missing or unclear: a title with your name, which plan each review covers, and the rubric criteria you used for each score.'
+    proficient: 'All of these are present, so a reader can follow your work without asking you anything: a title with your name, which plan each review covers, and the rubric criteria you used for each score.'
   - weight: 4
     description: All required files included
-    preemerging: 'Most of the required items are missing. Only one of them is present: one review document for each assigned lesson plan, and the reflection.'
-    beginning: 'One main item is missing, empty or only a placeholder. The required items are: one review document for each assigned lesson plan, and the reflection.'
-    progressing: 'All main items are present. One minor item is missing, such as a supplemental file or a reference list. The required items are: one review document for each assigned lesson plan, and the reflection.'
+    preemerging: 'Most required items are missing, and at most one is present: one review document for each assigned lesson plan, and the reflection.'
+    beginning: 'One main item is missing, empty or a placeholder. Required items: one review document for each assigned lesson plan, and the reflection.'
+    progressing: 'All main items are present, but one minor item is missing, such as a supplemental file or a reference list. Required items: one review document for each assigned lesson plan, and the reflection.'
     proficient: 'Every required item is present and opens: one review document for each assigned lesson plan, and the reflection.'
   - weight: 3
     description: Nothing extraneous
     preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (a copy of the lesson plan you reviewed, notes, your name inside text that is shared anonymously, or system files).'
-    beginning: 'Several extra files, or an old draft submitted next to the final version. Problems to avoid: a copy of the lesson plan you reviewed, notes, your name inside text that is shared anonymously, or system files.'
-    progressing: 'One extra file or one leftover, such as a duplicate copy or a temporary file. Problems to avoid: a copy of the lesson plan you reviewed, notes, your name inside text that is shared anonymously, or system files.'
+    beginning: 'Several extra files, or an old draft submitted next to the final version.'
+    progressing: 'One extra file or leftover, such as a duplicate copy or a temporary file.'
     proficient: 'Only the required work is submitted. None of these appear: a copy of the lesson plan you reviewed, notes, your name inside text that is shared anonymously, or system files.'
   - weight: 4
     description: Organization
-    preemerging: 'No clear order. The reader cannot tell where one part ends and the next begins. Expected: for each plan: rubric scores, strengths, areas to improve, then the reflection at the end.'
-    beginning: 'Some structure, but parts are out of order or inconsistently formatted. Expected: for each plan: rubric scores, strengths, areas to improve, then the reflection at the end.'
-    progressing: 'Clearly organized with a few lapses in order or formatting. Expected: for each plan: rubric scores, strengths, areas to improve, then the reflection at the end.'
+    preemerging: 'No clear order, so the reader cannot tell where one part ends and the next begins.'
+    beginning: 'Some structure, but parts are out of order or formatted inconsistently.'
+    progressing: 'Clearly organized, with a few lapses in order or formatting.'
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: for each plan: rubric scores, strengths, areas to improve, then the reflection at the end.'
   - weight: 3
     description: Naming
@@ -121,7 +121,7 @@ Submit your reviews in Canvas.
 2. Each review says which plan it covers, answers the questions on this page, and shows the criteria from the class rubric that you used for each score.
 3. Your reflection on the peer review process, as a section at the end of your last review or as its own document.
 
-Do not submit earlier drafts or the plans you reviewed.
+Leave out earlier drafts and the plans you reviewed.
 
 Name your files clearly and use the same convention throughout.
 

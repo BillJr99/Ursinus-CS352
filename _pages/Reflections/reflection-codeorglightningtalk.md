@@ -56,32 +56,32 @@ info:
   - weight: 4
     description: Submission logistics
     preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
-    beginning: 'Several problems: the work arrived in pieces or more than one submission, the file type is not the one requested, or links need a permission change before they open.'
+    beginning: 'Several problems: the work came in pieces or in more than one submission, the file type is not the one requested, or links need a permission change before they open.'
     progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
     proficient: Submitted once, in the place and method this page asks for (Canvas, as a document with your feedback on each talk and your answers to the groups' questions). Every file opens and every link works.
   - weight: 4
     description: Documentation
-    preemerging: 'Little or no documentation. Most of these are missing: a title with your name, the names of the students presenting on each talk, and your answers to each group''s question labeled by group.'
-    beginning: 'Documentation is thin. Two or three of these are missing or only partly there: a title with your name, the names of the students presenting on each talk, and your answers to each group''s question labeled by group.'
-    progressing: 'Documentation is mostly there. One of these is missing or unclear: a title with your name, the names of the students presenting on each talk, and your answers to each group''s question labeled by group.'
-    proficient: 'Includes all of these, so a reader can follow the work without asking you anything: a title with your name, the names of the students presenting on each talk, and your answers to each group''s question labeled by group.'
+    preemerging: 'Most of these are missing: a title with your name, the names of the students presenting on each talk, and your answers to each group''s question labeled by group.'
+    beginning: 'Two or three of these are missing or incomplete: a title with your name, the names of the students presenting on each talk, and your answers to each group''s question labeled by group.'
+    progressing: 'One of these is missing or unclear: a title with your name, the names of the students presenting on each talk, and your answers to each group''s question labeled by group.'
+    proficient: 'All of these are present, so a reader can follow your work without asking you anything: a title with your name, the names of the students presenting on each talk, and your answers to each group''s question labeled by group.'
   - weight: 4
     description: All required files included
-    preemerging: 'Most of the required items are missing. Only one of them is present: one feedback document per assigned talk (with presenters'' names) and your answers to the groups'' questions.'
-    beginning: 'One main item is missing, empty or only a placeholder. The required items are: one feedback document per assigned talk (with presenters'' names) and your answers to the groups'' questions.'
-    progressing: 'All main items are present. One minor item is missing, such as a supplemental file or a reference list. The required items are: one feedback document per assigned talk (with presenters'' names) and your answers to the groups'' questions.'
+    preemerging: 'Most required items are missing, and at most one is present: one feedback document per assigned talk (with presenters'' names) and your answers to the groups'' questions.'
+    beginning: 'One main item is missing, empty or a placeholder. Required items: one feedback document per assigned talk (with presenters'' names) and your answers to the groups'' questions.'
+    progressing: 'All main items are present, but one minor item is missing, such as a supplemental file or a reference list. Required items: one feedback document per assigned talk (with presenters'' names) and your answers to the groups'' questions.'
     proficient: 'Every required item is present and opens: one feedback document per assigned talk (with presenters'' names) and your answers to the groups'' questions.'
   - weight: 3
     description: Nothing extraneous
     preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (notes you took in class, your name inside text that will be shared anonymously, or system files).'
-    beginning: 'Several extra files, or an old draft submitted next to the final version. Problems to avoid: notes you took in class, your name inside text that will be shared anonymously, or system files.'
-    progressing: 'One extra file or one leftover, such as a duplicate copy or a temporary file. Problems to avoid: notes you took in class, your name inside text that will be shared anonymously, or system files.'
+    beginning: 'Several extra files, or an old draft submitted next to the final version.'
+    progressing: 'One extra file or leftover, such as a duplicate copy or a temporary file.'
     proficient: 'Only the required work is submitted. None of these appear: notes you took in class, your name inside text that will be shared anonymously, or system files.'
   - weight: 4
     description: Organization
-    preemerging: 'No clear order. The reader cannot tell where one part ends and the next begins. Expected: for each talk: what the group did well, what you learned or found inspiring, and how to revise, in that order, then the answers to the questions.'
-    beginning: 'Some structure, but parts are out of order or inconsistently formatted. Expected: for each talk: what the group did well, what you learned or found inspiring, and how to revise, in that order, then the answers to the questions.'
-    progressing: 'Clearly organized with a few lapses in order or formatting. Expected: for each talk: what the group did well, what you learned or found inspiring, and how to revise, in that order, then the answers to the questions.'
+    preemerging: 'No clear order, so the reader cannot tell where one part ends and the next begins.'
+    beginning: 'Some structure, but parts are out of order or formatted inconsistently.'
+    progressing: 'Clearly organized, with a few lapses in order or formatting.'
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: for each talk: what the group did well, what you learned or found inspiring, and how to revise, in that order, then the answers to the questions.'
   - weight: 3
     description: Naming
@@ -114,6 +114,6 @@ Submit one document in Canvas, as a PDF or Word file.
 1. Your feedback on each talk assigned to you, about one page in all, with the names of the students presenting on each talk.
 2. Your answers to the questions the groups raised, labeled by group. These answers go in this reflection.
 
-Do not submit separate files for each part or earlier drafts.
+Leave out separate files for each part and earlier drafts.
 
 Name your files clearly and use the same convention throughout.

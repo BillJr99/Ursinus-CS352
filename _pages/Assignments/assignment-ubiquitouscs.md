@@ -35,18 +35,18 @@ info:
       two: Submitted by the due date but in several pieces or a second try.
       three: Submitted once, by the due date and time.
     - description: Documentation and sources
-      one: 'No sources, or sources named with no way to find them: a title with your name and the date, and a reference list with the sources you have read so far, including Pollock.'
-      two: 'Some sources are listed in a consistent style, but at least one is incomplete or missing: a title with your name and the date, and a reference list with the sources you have read so far, including Pollock.'
-      three: 'Every source is cited in one consistent style, and the draft includes: a title with your name and the date, and a reference list with the sources you have read so far, including Pollock.'
+      one: 'Sources are missing, or named with no way to find them. The draft needs: a title with your name and the date, and a reference list with the sources you have read so far, including Pollock.'
+      two: 'Some sources are cited in one consistent style, but at least one is incomplete or missing. The draft needs: a title with your name and the date, and a reference list with the sources you have read so far, including Pollock.'
+      three: 'Every source is cited in one consistent style, and the draft has: a title with your name and the date, and a reference list with the sources you have read so far, including Pollock.'
     - description: Files, organization and naming
-      one: A file is missing or will not open, parts are out of order, or the file name does not identify you and the assignment.
-      two: All the files open and the parts are in a workable order, with one lapse in layout or in the file name.
-      three: One clearly named file (or the files requested), no extra or old copies, headings in a logical order.
+      one: 'A file is missing or will not open, the parts are out of order, or the file names follow no consistent convention.'
+      two: 'All files open and the parts are in a workable order, with one lapse in layout or in the file names.'
+      three: 'One file (or the files requested) with names that follow the assignment or one consistent convention, no extra or old copies, and headings in a logical order.'
   rubric:
   - weight: 11
     description: Research question about CS in non-CS classrooms
     preemerging: No research question, or a statement of opinion that research cannot answer.
-    beginning: A question is posed in a one-sided way, so the answer is trivially yes or no.
+    beginning: 'The question is one-sided, so the answer is obviously yes or no.'
     progressing: A reasonable, answerable research question about teaching and learning CS across the disciplines.
     proficient: A question that covers using CS material in non-CS classrooms, inclusive pedagogy, and the risks and opportunities.
   - weight: 7
@@ -70,7 +70,7 @@ info:
   - weight: 9
     description: Synthesis across sources
     preemerging: Papers are treated one at a time, with no conclusions.
-    beginning: Connections between papers are made in the form of a survey.
+    beginning: 'You connect the papers only by listing them one after another.'
     progressing: Literature is combined by common themes in support of the question and thesis.
     proficient: The whole body of literature supports well-considered opportunities, risks and mitigations, with creativity in envisioning what is possible.
   - weight: 9
@@ -82,7 +82,7 @@ info:
   - weight: 11
     description: References and citation format
     preemerging: References are not appropriate or are not cited in the paper.
-    beginning: Appropriate references need rewriting to give proper citations.
+    beginning: 'The references are appropriate, but the citations are incomplete or in the wrong form.'
     progressing: References are relevant and there are few errors in one citation standard.
     proficient: References are relevant and enough to support the theme, with one citation standard (such as APA or MLA) used the whole way.
   - weight: 4
@@ -94,32 +94,32 @@ info:
   - weight: 3
     description: Submission logistics
     preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
-    beginning: 'Several problems: the work arrived in pieces or more than one submission, the file type is not the one requested, or links need a permission change before they open.'
+    beginning: 'Several problems: the work came in pieces or in more than one submission, the file type is not the one requested, or links need a permission change before they open.'
     progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
     proficient: Submitted once, in the place and method this page asks for (Canvas, as a single PDF document). Every file opens and every link works.
   - weight: 4
     description: Documentation
-    preemerging: 'Little or no documentation. Most of these are missing: an abstract, an introduction, a conclusion, in-text citations and a reference list in one standard (such as APA or MLA).'
-    beginning: 'Documentation is thin. Two or three of these are missing or only partly there: an abstract, an introduction, a conclusion, in-text citations and a reference list in one standard (such as APA or MLA).'
-    progressing: 'Documentation is mostly there. One of these is missing or unclear: an abstract, an introduction, a conclusion, in-text citations and a reference list in one standard (such as APA or MLA).'
-    proficient: 'Includes all of these, so a reader can follow the work without asking you anything: an abstract, an introduction, a conclusion, in-text citations and a reference list in one standard (such as APA or MLA).'
+    preemerging: 'Most of these are missing: an abstract, an introduction, a conclusion, in-text citations and a reference list in one standard (such as APA or MLA).'
+    beginning: 'Two or three of these are missing or incomplete: an abstract, an introduction, a conclusion, in-text citations and a reference list in one standard (such as APA or MLA).'
+    progressing: 'One of these is missing or unclear: an abstract, an introduction, a conclusion, in-text citations and a reference list in one standard (such as APA or MLA).'
+    proficient: 'All of these are present, so a reader can follow your work without asking you anything: an abstract, an introduction, a conclusion, in-text citations and a reference list in one standard (such as APA or MLA).'
   - weight: 3
     description: All required files included
-    preemerging: 'Most of the required items are missing. Only one of them is present: one PDF article (abstract, body and references).'
-    beginning: 'One main item is missing, empty or only a placeholder. The required items are: one PDF article (abstract, body and references).'
-    progressing: 'All main items are present. One minor item is missing, such as a supplemental file or a reference list. The required items are: one PDF article (abstract, body and references).'
+    preemerging: 'Most required items are missing, and at most one is present: one PDF article (abstract, body and references).'
+    beginning: 'One main item is missing, empty or a placeholder. Required items: one PDF article (abstract, body and references).'
+    progressing: 'All main items are present, but one minor item is missing, such as a supplemental file or a reference list. Required items: one PDF article (abstract, body and references).'
     proficient: 'Every required item is present and opens: one PDF article (abstract, body and references).'
   - weight: 3
     description: Nothing extraneous
     preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (a Word or draft copy next to the PDF, copies of the sources, or system files).'
-    beginning: 'Several extra files, or an old draft submitted next to the final version. Problems to avoid: a Word or draft copy next to the PDF, copies of the sources, or system files.'
-    progressing: 'One extra file or one leftover, such as a duplicate copy or a temporary file. Problems to avoid: a Word or draft copy next to the PDF, copies of the sources, or system files.'
+    beginning: 'Several extra files, or an old draft submitted next to the final version.'
+    progressing: 'One extra file or leftover, such as a duplicate copy or a temporary file.'
     proficient: 'Only the required work is submitted. None of these appear: a Word or draft copy next to the PDF, copies of the sources, or system files.'
   - weight: 3
     description: Organization
-    preemerging: 'No clear order. The reader cannot tell where one part ends and the next begins. Expected: an abstract, an introduction, body sections for opportunities, risks and mitigation, and a conclusion, in that order, with headings and numbered pages.'
-    beginning: 'Some structure, but parts are out of order or inconsistently formatted. Expected: an abstract, an introduction, body sections for opportunities, risks and mitigation, and a conclusion, in that order, with headings and numbered pages.'
-    progressing: 'Clearly organized with a few lapses in order or formatting. Expected: an abstract, an introduction, body sections for opportunities, risks and mitigation, and a conclusion, in that order, with headings and numbered pages.'
+    preemerging: 'No clear order, so the reader cannot tell where one part ends and the next begins.'
+    beginning: 'Some structure, but parts are out of order or formatted inconsistently.'
+    progressing: 'Clearly organized, with a few lapses in order or formatting.'
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: an abstract, an introduction, body sections for opportunities, risks and mitigation, and a conclusion, in that order, with headings and numbered pages.'
   - weight: 3
     description: Naming
@@ -153,9 +153,8 @@ Cite your sources using a consistent citation standard format (such as APA, MLA,
 
 Submit one PDF article in Canvas. The first draft and the final version go to the same Canvas assignment on their own due dates.
 
-1. One PDF.
-2. The PDF holds the whole article: a title that states your question, an abstract, an introduction, the body, a conclusion, and a reference list in one citation style (such as APA or MLA), with in-text citations.
+1. One PDF that holds the whole article: a title that states your question, an abstract, an introduction, the body, a conclusion, and a reference list in one citation style (such as APA or MLA), with in-text citations.
 
-Do not submit separate files for the references or earlier drafts.
+Leave out separate reference files and earlier drafts.
 
 Name your files clearly and use the same convention throughout.

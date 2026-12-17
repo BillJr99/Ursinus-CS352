@@ -48,13 +48,13 @@ info:
       two: Submitted by the due date but in several pieces or a second try.
       three: Submitted once, by the due date and time.
     - description: Documentation and sources
-      one: 'No sources, or sources named with no way to find them: a title with your name and the date and a reference list with the sources you have so far.'
-      two: 'Some sources are listed in a consistent style, but at least one is incomplete or missing: a title with your name and the date and a reference list with the sources you have so far.'
-      three: 'Every source is cited in one consistent style, and the draft includes: a title with your name and the date and a reference list with the sources you have so far.'
+      one: 'Sources are missing, or named with no way to find them. The draft needs: a title with your name and the date and a reference list with the sources you have so far.'
+      two: 'Some sources are cited in one consistent style, but at least one is incomplete or missing. The draft needs: a title with your name and the date and a reference list with the sources you have so far.'
+      three: 'Every source is cited in one consistent style, and the draft has: a title with your name and the date and a reference list with the sources you have so far.'
     - description: Files, organization and naming
-      one: A file is missing or will not open, parts are out of order, or the file name does not identify you and the assignment.
-      two: All the files open and the parts are in a workable order, with one lapse in layout or in the file name.
-      three: One clearly named file (or the files requested), no extra or old copies, headings in a logical order.
+      one: 'A file is missing or will not open, the parts are out of order, or the file names follow no consistent convention.'
+      two: 'All files open and the parts are in a workable order, with one lapse in layout or in the file names.'
+      three: 'One file (or the files requested) with names that follow the assignment or one consistent convention, no extra or old copies, and headings in a logical order.'
   rubric:
   - weight: 11
     description: Summary of UDL principles and how they enhance accessibility and engagement
@@ -101,32 +101,32 @@ info:
   - weight: 3
     description: Submission logistics
     preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
-    beginning: 'Several problems: the work arrived in pieces or more than one submission, the file type is not the one requested, or links need a permission change before they open.'
+    beginning: 'Several problems: the work came in pieces or in more than one submission, the file type is not the one requested, or links need a permission change before they open.'
     progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
     proficient: Submitted once, in the place and method this page asks for (Canvas, following the instructions on this page, as one written report). Every file opens and every link works.
   - weight: 4
     description: Documentation
-    preemerging: 'Little or no documentation. Most of these are missing: a title with your name and date, an introduction that states your thesis, headings for each required section, in-text citations, and a reference list.'
-    beginning: 'Documentation is thin. Two or three of these are missing or only partly there: a title with your name and date, an introduction that states your thesis, headings for each required section, in-text citations, and a reference list.'
-    progressing: 'Documentation is mostly there. One of these is missing or unclear: a title with your name and date, an introduction that states your thesis, headings for each required section, in-text citations, and a reference list.'
-    proficient: 'Includes all of these, so a reader can follow the work without asking you anything: a title with your name and date, an introduction that states your thesis, headings for each required section, in-text citations, and a reference list.'
+    preemerging: 'Most of these are missing: a title with your name and date, an introduction that states your thesis, headings for each required section, in-text citations, and a reference list.'
+    beginning: 'Two or three of these are missing or incomplete: a title with your name and date, an introduction that states your thesis, headings for each required section, in-text citations, and a reference list.'
+    progressing: 'One of these is missing or unclear: a title with your name and date, an introduction that states your thesis, headings for each required section, in-text citations, and a reference list.'
+    proficient: 'All of these are present, so a reader can follow your work without asking you anything: a title with your name and date, an introduction that states your thesis, headings for each required section, in-text citations, and a reference list.'
   - weight: 3
     description: All required files included
-    preemerging: 'Most of the required items are missing. Only one of them is present: the written report with at least 5 cited sources.'
-    beginning: 'One main item is missing, empty or only a placeholder. The required items are: the written report with at least 5 cited sources.'
-    progressing: 'All main items are present. One minor item is missing, such as a supplemental file or a reference list. The required items are: the written report with at least 5 cited sources.'
+    preemerging: 'Most required items are missing, and at most one is present: the written report with at least 5 cited sources.'
+    beginning: 'One main item is missing, empty or a placeholder. Required items: the written report with at least 5 cited sources.'
+    progressing: 'All main items are present, but one minor item is missing, such as a supplemental file or a reference list. Required items: the written report with at least 5 cited sources.'
     proficient: 'Every required item is present and opens: the written report with at least 5 cited sources.'
   - weight: 3
     description: Nothing extraneous
     preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (a draft copy, a copy of the readings, a PDF you did not write, or system files).'
-    beginning: 'Several extra files, or an old draft submitted next to the final version. Problems to avoid: a draft copy, a copy of the readings, a PDF you did not write, or system files.'
-    progressing: 'One extra file or one leftover, such as a duplicate copy or a temporary file. Problems to avoid: a draft copy, a copy of the readings, a PDF you did not write, or system files.'
+    beginning: 'Several extra files, or an old draft submitted next to the final version.'
+    progressing: 'One extra file or leftover, such as a duplicate copy or a temporary file.'
     proficient: 'Only the required work is submitted. None of these appear: a draft copy, a copy of the readings, a PDF you did not write, or system files.'
   - weight: 3
     description: Organization
-    preemerging: 'No clear order. The reader cannot tell where one part ends and the next begins. Expected: an introduction and thesis, the UDL summary, the CS4All summary, the integration discussion, and a conclusion, each under its own heading.'
-    beginning: 'Some structure, but parts are out of order or inconsistently formatted. Expected: an introduction and thesis, the UDL summary, the CS4All summary, the integration discussion, and a conclusion, each under its own heading.'
-    progressing: 'Clearly organized with a few lapses in order or formatting. Expected: an introduction and thesis, the UDL summary, the CS4All summary, the integration discussion, and a conclusion, each under its own heading.'
+    preemerging: 'No clear order, so the reader cannot tell where one part ends and the next begins.'
+    beginning: 'Some structure, but parts are out of order or formatted inconsistently.'
+    progressing: 'Clearly organized, with a few lapses in order or formatting.'
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: an introduction and thesis, the UDL summary, the CS4All summary, the integration discussion, and a conclusion, each under its own heading.'
   - weight: 3
     description: Naming
@@ -175,6 +175,6 @@ Submit your work in Canvas. The first draft and the final version go to the same
 1. One written report as a single PDF.
 2. Your name and the date at the top, headings for each part listed under Instructions, in-text citations, and a reference list with at least 5 sources.
 
-Do not submit notes, earlier drafts next to the final version, or temporary files.
+Leave out notes, earlier drafts and temporary files.
 
 Name your files clearly and use the same convention throughout.

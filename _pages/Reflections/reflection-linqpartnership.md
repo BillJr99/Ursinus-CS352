@@ -18,7 +18,7 @@ info:
     preemerging: No partner names or dates.
     beginning: Names are given but no dates, or the other way round.
     progressing: Names and dates are given, but one is incomplete.
-    proficient: The name(s) of your EDUC-350W partner(s) and the date(s) of any joint sessions or observations you refer to are included.
+    proficient: 'You include the name(s) of your EDUC-350W partner(s) and the date(s) of any joint sessions or observations you refer to.'
   - weight: 22
     description: At least four guided prompts answered, each grounded in a specific moment
     preemerging: Fewer than two prompts are answered.
@@ -58,32 +58,32 @@ info:
   - weight: 4
     description: Submission logistics
     preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
-    beginning: 'Several problems: the work arrived in pieces or more than one submission, the file type is not the one requested, or links need a permission change before they open.'
+    beginning: 'Several problems: the work came in pieces or in more than one submission, the file type is not the one requested, or links need a permission change before they open.'
     progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
     proficient: Submitted once, in the place and method this page asks for (Canvas, as one written reflection document of about 2 pages). Every file opens and every link works.
   - weight: 4
     description: Documentation
-    preemerging: 'Little or no documentation. Most of these are missing: your name, your partner names, the session dates, the prompt numbers you answer, and the shared paragraph with all contributors.'
-    beginning: 'Documentation is thin. Two or three of these are missing or only partly there: your name, your partner names, the session dates, the prompt numbers you answer, and the shared paragraph with all contributors.'
-    progressing: 'Documentation is mostly there. One of these is missing or unclear: your name, your partner names, the session dates, the prompt numbers you answer, and the shared paragraph with all contributors.'
-    proficient: 'Includes all of these, so a reader can follow the work without asking you anything: your name, your partner names, the session dates, the prompt numbers you answer, and the shared paragraph with all contributors.'
+    preemerging: 'Most of these are missing: your name, your partner names, the session dates, the prompt numbers you answer, and the shared paragraph with all contributors.'
+    beginning: 'Two or three of these are missing or incomplete: your name, your partner names, the session dates, the prompt numbers you answer, and the shared paragraph with all contributors.'
+    progressing: 'One of these is missing or unclear: your name, your partner names, the session dates, the prompt numbers you answer, and the shared paragraph with all contributors.'
+    proficient: 'All of these are present, so a reader can follow your work without asking you anything: your name, your partner names, the session dates, the prompt numbers you answer, and the shared paragraph with all contributors.'
   - weight: 4
     description: All required files included
-    preemerging: 'Most of the required items are missing. Only one of them is present: the reflection document, which includes the joint paragraph.'
-    beginning: 'One main item is missing, empty or only a placeholder. The required items are: the reflection document, which includes the joint paragraph.'
-    progressing: 'All main items are present. One minor item is missing, such as a supplemental file or a reference list. The required items are: the reflection document, which includes the joint paragraph.'
+    preemerging: 'Most required items are missing, and at most one is present: the reflection document, which includes the joint paragraph.'
+    beginning: 'One main item is missing, empty or a placeholder. Required items: the reflection document, which includes the joint paragraph.'
+    progressing: 'All main items are present, but one minor item is missing, such as a supplemental file or a reference list. Required items: the reflection document, which includes the joint paragraph.'
     proficient: 'Every required item is present and opens: the reflection document, which includes the joint paragraph.'
   - weight: 3
     description: Nothing extraneous
     preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (a draft, a copy of your partner''s reflection, photos or private details about K-12 students, or system files).'
-    beginning: 'Several extra files, or an old draft submitted next to the final version. Problems to avoid: a draft, a copy of your partner''s reflection, photos or private details about K-12 students, or system files.'
-    progressing: 'One extra file or one leftover, such as a duplicate copy or a temporary file. Problems to avoid: a draft, a copy of your partner''s reflection, photos or private details about K-12 students, or system files.'
+    beginning: 'Several extra files, or an old draft submitted next to the final version.'
+    progressing: 'One extra file or leftover, such as a duplicate copy or a temporary file.'
     proficient: 'Only the required work is submitted. None of these appear: a draft, a copy of your partner''s reflection, photos or private details about K-12 students, or system files.'
   - weight: 4
     description: Organization
-    preemerging: 'No clear order. The reader cannot tell where one part ends and the next begins. Expected: the prompt responses in numbered order, then the joint paragraph, then the closing commitment.'
-    beginning: 'Some structure, but parts are out of order or inconsistently formatted. Expected: the prompt responses in numbered order, then the joint paragraph, then the closing commitment.'
-    progressing: 'Clearly organized with a few lapses in order or formatting. Expected: the prompt responses in numbered order, then the joint paragraph, then the closing commitment.'
+    preemerging: 'No clear order, so the reader cannot tell where one part ends and the next begins.'
+    beginning: 'Some structure, but parts are out of order or formatted inconsistently.'
+    progressing: 'Clearly organized, with a few lapses in order or formatting.'
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: the prompt responses in numbered order, then the joint paragraph, then the closing commitment.'
   - weight: 3
     description: Naming
@@ -133,6 +133,6 @@ Submit one written reflection of about 2 pages in Canvas, as a PDF or Word file.
 3. The joint paragraph, identical in each partner's submission, with all contributors named.
 4. Your closing commitment from Looking Ahead.
 
-Each partner submits their own copy. Do not submit separate files for each part.
+Each partner submits their own copy. Leave out separate files for each part.
 
 Name your files clearly and use the same convention throughout.

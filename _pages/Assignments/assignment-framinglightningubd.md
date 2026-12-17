@@ -42,13 +42,13 @@ info:
       two: Submitted by the due date but in several pieces or a second try.
       three: Submitted once, by the due date and time.
     - description: Documentation and sources
-      one: 'No sources, or sources named with no way to find them: a title with your name and the date, and a citation for each source you used.'
-      two: 'Some sources are listed in a consistent style, but at least one is incomplete or missing: a title with your name and the date, and a citation for each source you used.'
-      three: 'Every source is cited in one consistent style, and the draft includes: a title with your name and the date, and a citation for each source you used.'
+      one: 'Sources are missing, or named with no way to find them. The draft needs: a title with your name and the date, and a citation for each source you used.'
+      two: 'Some sources are cited in one consistent style, but at least one is incomplete or missing. The draft needs: a title with your name and the date, and a citation for each source you used.'
+      three: 'Every source is cited in one consistent style, and the draft has: a title with your name and the date, and a citation for each source you used.'
     - description: Files, organization and naming
-      one: A file is missing or will not open, parts are out of order, or the file name does not identify you and the assignment.
-      two: All the files open and the parts are in a workable order, with one lapse in layout or in the file name.
-      three: One clearly named file (or the files requested), no extra or old copies, headings in a logical order.
+      one: 'A file is missing or will not open, the parts are out of order, or the file names follow no consistent convention.'
+      two: 'All files open and the parts are in a workable order, with one lapse in layout or in the file names.'
+      three: 'One file (or the files requested) with names that follow the assignment or one consistent convention, no extra or old copies, and headings in a logical order.'
   rubric:
   - weight: 10
     description: Key UbD principles enumerated
@@ -59,21 +59,21 @@ info:
   - weight: 12
     description: Application of UbD principles to the lightning talk
     preemerging: The principles are not applied to the lightning talk.
-    beginning: An attempt is made to apply some principles, but the ideas do not line up with the framework.
+    beginning: 'You try to apply some principles, but the ideas do not match the framework.'
     progressing: At least some principles are applied to the lightning talk, with a clear alignment to the end goal and some evidence of competency.
     proficient: Principles are applied throughout the lightning talk, with a clear alignment to the end goal and evidence of competency at each step.
   - weight: 8
     description: Explicit end goal and evidence of competency
-    preemerging: The talk has no stated end goal, and none is added.
+    preemerging: 'The report states no end goal for the talk and adds none.'
     beginning: An end goal is stated but the take-home problem is not connected to it.
-    progressing: An end goal is crafted and the take-home problem is connected to evidence of competency, but the link is loosely argued.
+    progressing: 'You write an end goal and connect the take-home problem to evidence of competency, but the link is loosely argued.'
     proficient: The report states the end goal (or goals) explicitly and shows how the take-home problem gives evidence of competency toward it.
   - weight: 9
     description: Reflection on the Wiggins video
     preemerging: Little or no reflection on the Grant Wiggins video (Part 1 and Part 2).
     beginning: A basic summary of the video, with no link to your own learning experience.
     progressing: A reflection that connects the video to your own learning experience or teaching ideals, with some gaps in depth.
-    proficient: A deep reflection that names specific ideas from the video, ties them to a teacher you remember (or would have wanted), and states what they mean for computer science education.
+    proficient: 'A reflection that names specific ideas from the video, ties them to a teacher you remember (or would have wanted), and states what they mean for computer science education.'
   - weight: 10
     description: Revision of the lightning talk and description of the change
     preemerging: No revision of the talk, and the report does not describe one.
@@ -101,32 +101,32 @@ info:
   - weight: 3
     description: Submission logistics
     preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
-    beginning: 'Several problems: the work arrived in pieces or more than one submission, the file type is not the one requested, or links need a permission change before they open.'
+    beginning: 'Several problems: the work came in pieces or in more than one submission, the file type is not the one requested, or links need a permission change before they open.'
     progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
     proficient: Submitted once, in the place and method this page asks for (Canvas, as one ZIP file of the materials this page lists). Every file opens and every link works.
   - weight: 4
     description: Documentation
-    preemerging: 'Little or no documentation. Most of these are missing: a title with your name and date, the written report, a citation list in one style, and a short note on how to open each file in the ZIP.'
-    beginning: 'Documentation is thin. Two or three of these are missing or only partly there: a title with your name and date, the written report, a citation list in one style, and a short note on how to open each file in the ZIP.'
-    progressing: 'Documentation is mostly there. One of these is missing or unclear: a title with your name and date, the written report, a citation list in one style, and a short note on how to open each file in the ZIP.'
-    proficient: 'Includes all of these, so a reader can follow the work without asking you anything: a title with your name and date, the written report, a citation list in one style, and a short note on how to open each file in the ZIP.'
+    preemerging: 'Most of these are missing: a title with your name and date, the written report, a citation list in one style, and a short note on how to open each file in the ZIP.'
+    beginning: 'Two or three of these are missing or incomplete: a title with your name and date, the written report, a citation list in one style, and a short note on how to open each file in the ZIP.'
+    progressing: 'One of these is missing or unclear: a title with your name and date, the written report, a citation list in one style, and a short note on how to open each file in the ZIP.'
+    proficient: 'All of these are present, so a reader can follow your work without asking you anything: a title with your name and date, the written report, a citation list in one style, and a short note on how to open each file in the ZIP.'
   - weight: 3
     description: All required files included
-    preemerging: 'Most of the required items are missing. Only one of them is present: the written report and the revised lightning talk materials.'
-    beginning: 'One main item is missing, empty or only a placeholder. The required items are: the written report and the revised lightning talk materials.'
-    progressing: 'All main items are present. One minor item is missing, such as a supplemental file or a reference list. The required items are: the written report and the revised lightning talk materials.'
+    preemerging: 'Most required items are missing, and at most one is present: the written report and the revised lightning talk materials.'
+    beginning: 'One main item is missing, empty or a placeholder. Required items: the written report and the revised lightning talk materials.'
+    progressing: 'All main items are present, but one minor item is missing, such as a supplemental file or a reference list. Required items: the written report and the revised lightning talk materials.'
     proficient: 'Every required item is present and opens: the written report and the revised lightning talk materials.'
   - weight: 3
     description: Nothing extraneous
     preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (an old version of the lightning talk, a duplicate of the report, notes, video downloads, or system files such as .DS_Store).'
-    beginning: 'Several extra files, or an old draft submitted next to the final version. Problems to avoid: an old version of the lightning talk, a duplicate of the report, notes, video downloads, or system files such as .DS_Store.'
-    progressing: 'One extra file or one leftover, such as a duplicate copy or a temporary file. Problems to avoid: an old version of the lightning talk, a duplicate of the report, notes, video downloads, or system files such as .DS_Store.'
+    beginning: 'Several extra files, or an old draft submitted next to the final version.'
+    progressing: 'One extra file or leftover, such as a duplicate copy or a temporary file.'
     proficient: 'Only the required work is submitted. None of these appear: an old version of the lightning talk, a duplicate of the report, notes, video downloads, or system files such as .DS_Store.'
   - weight: 3
     description: Organization
-    preemerging: 'No clear order. The reader cannot tell where one part ends and the next begins. Expected: report sections in a logical order (UbD principles, application, video reflection, revision), the report and the talk materials in clearly labeled places in the ZIP.'
-    beginning: 'Some structure, but parts are out of order or inconsistently formatted. Expected: report sections in a logical order (UbD principles, application, video reflection, revision), the report and the talk materials in clearly labeled places in the ZIP.'
-    progressing: 'Clearly organized with a few lapses in order or formatting. Expected: report sections in a logical order (UbD principles, application, video reflection, revision), the report and the talk materials in clearly labeled places in the ZIP.'
+    preemerging: 'No clear order, so the reader cannot tell where one part ends and the next begins.'
+    beginning: 'Some structure, but parts are out of order or formatted inconsistently.'
+    progressing: 'Clearly organized, with a few lapses in order or formatting.'
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: report sections in a logical order (UbD principles, application, video reflection, revision), the report and the talk materials in clearly labeled places in the ZIP.'
   - weight: 3
     description: Naming
@@ -172,9 +172,9 @@ You will give your revised lightning talk, but in this report, you will describe
 Submit one ZIP file in Canvas. The first draft and the final version go to the same Canvas assignment on their own due dates.
 
 1. The written report as a PDF, with a title, your name and the date, and your citations in one style.
-2. Your revised lightning talk materials (for example the slides and your outline), with file names that include `framing-ubd` and your last name.
+2. Your revised lightning talk materials, such as the slides and your outline.
 3. A short note (a `README.txt` or a paragraph in the report) that says how to open each file in the ZIP.
 
-Do not include earlier drafts next to the final version, or temporary or system files.
+Leave out earlier drafts, temporary files and system files.
 
 Name your files clearly and use the same convention throughout.

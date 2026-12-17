@@ -26,15 +26,15 @@ info:
   - weight: 13
     description: Integration of SEL into the lesson
     preemerging: SEL is not part of the lesson.
-    beginning: SEL is mentioned but feels added on or forced.
+    beginning: 'SEL is mentioned but is not connected to the activities.'
     progressing: SEL is built into several parts of the lesson, with some parts only labeled.
     proficient: SEL is built naturally into the lesson, with named SEL skills at the points where they are practiced.
   - weight: 13
     description: Activities that build collaboration, empathy and self-awareness
     preemerging: No activities, or they do not relate to SEL or ASCII.
     beginning: Activities relate to one of SEL or ASCII but not both.
-    progressing: Engaging activities build at least two SEL skills, with weak ties to ASCII for some of them.
-    proficient: Engaging activities, such as paired encoding, an empathy exercise on limited character sets and a self-awareness reflection, each tie an SEL skill to the ASCII content.
+    progressing: 'Activities build at least two SEL skills, with weak ties to ASCII for some of them.'
+    proficient: 'Activities, such as paired encoding, an empathy exercise on limited character sets and a self-awareness reflection, each tie an SEL skill to the ASCII content.'
   - weight: 11
     description: Assessment of both SEL and ASCII understanding
     preemerging: No assessment.
@@ -62,32 +62,32 @@ info:
   - weight: 4
     description: Submission logistics
     preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
-    beginning: 'Several problems: the work arrived in pieces or more than one submission, the file type is not the one requested, or links need a permission change before they open.'
+    beginning: 'Several problems: the work came in pieces or in more than one submission, the file type is not the one requested, or links need a permission change before they open.'
     progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
     proficient: Submitted once, in the place and method this page asks for (Canvas, as one document for your lesson plan, with an optional ZIP of supplemental materials). Every file opens and every link works.
   - weight: 4
     description: Documentation
-    preemerging: 'Little or no documentation. Most of these are missing: the lesson plan with objectives, activities, assessment and reflection under labeled headings, with sources and resources linked.'
-    beginning: 'Documentation is thin. Two or three of these are missing or only partly there: the lesson plan with objectives, activities, assessment and reflection under labeled headings, with sources and resources linked.'
-    progressing: 'Documentation is mostly there. One of these is missing or unclear: the lesson plan with objectives, activities, assessment and reflection under labeled headings, with sources and resources linked.'
-    proficient: 'Includes all of these, so a reader can follow the work without asking you anything: the lesson plan with objectives, activities, assessment and reflection under labeled headings, with sources and resources linked.'
+    preemerging: 'Most of these are missing: the lesson plan with objectives, activities, assessment and reflection under labeled headings, with sources and resources linked.'
+    beginning: 'Two or three of these are missing or incomplete: the lesson plan with objectives, activities, assessment and reflection under labeled headings, with sources and resources linked.'
+    progressing: 'One of these is missing or unclear: the lesson plan with objectives, activities, assessment and reflection under labeled headings, with sources and resources linked.'
+    proficient: 'All of these are present, so a reader can follow your work without asking you anything: the lesson plan with objectives, activities, assessment and reflection under labeled headings, with sources and resources linked.'
   - weight: 4
     description: All required files included
-    preemerging: 'Most of the required items are missing. Only one of them is present: the lesson plan document (including the assessment and reflection), plus any supplemental materials in a ZIP.'
-    beginning: 'One main item is missing, empty or only a placeholder. The required items are: the lesson plan document (including the assessment and reflection), plus any supplemental materials in a ZIP.'
-    progressing: 'All main items are present. One minor item is missing, such as a supplemental file or a reference list. The required items are: the lesson plan document (including the assessment and reflection), plus any supplemental materials in a ZIP.'
+    preemerging: 'Most required items are missing, and at most one is present: the lesson plan document (including the assessment and reflection), plus any supplemental materials in a ZIP.'
+    beginning: 'One main item is missing, empty or a placeholder. Required items: the lesson plan document (including the assessment and reflection), plus any supplemental materials in a ZIP.'
+    progressing: 'All main items are present, but one minor item is missing, such as a supplemental file or a reference list. Required items: the lesson plan document (including the assessment and reflection), plus any supplemental materials in a ZIP.'
     proficient: 'Every required item is present and opens: the lesson plan document (including the assessment and reflection), plus any supplemental materials in a ZIP.'
   - weight: 3
     description: Nothing extraneous
     preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (a copy of the example topics from this page, unrelated lesson files, or system files).'
-    beginning: 'Several extra files, or an old draft submitted next to the final version. Problems to avoid: a copy of the example topics from this page, unrelated lesson files, or system files.'
-    progressing: 'One extra file or one leftover, such as a duplicate copy or a temporary file. Problems to avoid: a copy of the example topics from this page, unrelated lesson files, or system files.'
+    beginning: 'Several extra files, or an old draft submitted next to the final version.'
+    progressing: 'One extra file or leftover, such as a duplicate copy or a temporary file.'
     proficient: 'Only the required work is submitted. None of these appear: a copy of the example topics from this page, unrelated lesson files, or system files.'
   - weight: 4
     description: Organization
-    preemerging: 'No clear order. The reader cannot tell where one part ends and the next begins. Expected: lesson objectives, activities, assessment, resources, then reflection, in that order, under headings.'
-    beginning: 'Some structure, but parts are out of order or inconsistently formatted. Expected: lesson objectives, activities, assessment, resources, then reflection, in that order, under headings.'
-    progressing: 'Clearly organized with a few lapses in order or formatting. Expected: lesson objectives, activities, assessment, resources, then reflection, in that order, under headings.'
+    preemerging: 'No clear order, so the reader cannot tell where one part ends and the next begins.'
+    beginning: 'Some structure, but parts are out of order or formatted inconsistently.'
+    progressing: 'Clearly organized, with a few lapses in order or formatting.'
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: lesson objectives, activities, assessment, resources, then reflection, in that order, under headings.'
   - weight: 3
     description: Naming
@@ -124,7 +124,7 @@ Submit one document for your lesson plan, and any supplemental materials, in Can
 1. One lesson plan as a PDF or Word file. It holds the objectives, the activities, the assessment and your reflection under labeled headings, with your sources and resources linked.
 2. Optional: one ZIP with supplemental materials such as an ASCII table or handouts.
 
-Do not submit earlier drafts or system files.
+Leave out earlier drafts and system files.
 
 Name your files clearly and use the same convention throughout.
 

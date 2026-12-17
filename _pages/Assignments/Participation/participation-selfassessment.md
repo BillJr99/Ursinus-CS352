@@ -48,32 +48,32 @@ info:
   - weight: 4
     description: Submission logistics
     preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
-    beginning: 'Several problems: the work arrived in pieces or more than one submission, the file type is not the one requested, or links need a permission change before they open.'
+    beginning: 'Several problems: the work came in pieces or in more than one submission, the file type is not the one requested, or links need a permission change before they open.'
     progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
     proficient: Submitted once, in the place and method this page asks for (Canvas, as one document that discusses the items on this page, with the grade out of the points given). Every file opens and every link works.
   - weight: 4
     description: Documentation
-    preemerging: 'Little or no documentation. Most of these are missing: your name, the date, the grade and its total, headings for each pre-assessment area, and evidence for each claim.'
-    beginning: 'Documentation is thin. Two or three of these are missing or only partly there: your name, the date, the grade and its total, headings for each pre-assessment area, and evidence for each claim.'
-    progressing: 'Documentation is mostly there. One of these is missing or unclear: your name, the date, the grade and its total, headings for each pre-assessment area, and evidence for each claim.'
-    proficient: 'Includes all of these, so a reader can follow the work without asking you anything: your name, the date, the grade and its total, headings for each pre-assessment area, and evidence for each claim.'
+    preemerging: 'Most of these are missing: your name, the date, the grade and its total, headings for each pre-assessment area, and evidence for each claim.'
+    beginning: 'Two or three of these are missing or incomplete: your name, the date, the grade and its total, headings for each pre-assessment area, and evidence for each claim.'
+    progressing: 'One of these is missing or unclear: your name, the date, the grade and its total, headings for each pre-assessment area, and evidence for each claim.'
+    proficient: 'All of these are present, so a reader can follow your work without asking you anything: your name, the date, the grade and its total, headings for each pre-assessment area, and evidence for each claim.'
   - weight: 4
     description: All required files included
-    preemerging: 'Most of the required items are missing. Only one of them is present: one document with the grade, the evaluation against the pre-assessment areas, and the evidence.'
-    beginning: 'One main item is missing, empty or only a placeholder. The required items are: one document with the grade, the evaluation against the pre-assessment areas, and the evidence.'
-    progressing: 'All main items are present. One minor item is missing, such as a supplemental file or a reference list. The required items are: one document with the grade, the evaluation against the pre-assessment areas, and the evidence.'
+    preemerging: 'Most required items are missing, and at most one is present: one document with the grade, the evaluation against the pre-assessment areas, and the evidence.'
+    beginning: 'One main item is missing, empty or a placeholder. Required items: one document with the grade, the evaluation against the pre-assessment areas, and the evidence.'
+    progressing: 'All main items are present, but one minor item is missing, such as a supplemental file or a reference list. Required items: one document with the grade, the evaluation against the pre-assessment areas, and the evidence.'
     proficient: 'Every required item is present and opens: one document with the grade, the evaluation against the pre-assessment areas, and the evidence.'
   - weight: 3
     description: Nothing extraneous
     preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (a copy of the pre-assessment, a copy of this page, or system files).'
-    beginning: 'Several extra files, or an old draft submitted next to the final version. Problems to avoid: a copy of the pre-assessment, a copy of this page, or system files.'
-    progressing: 'One extra file or one leftover, such as a duplicate copy or a temporary file. Problems to avoid: a copy of the pre-assessment, a copy of this page, or system files.'
+    beginning: 'Several extra files, or an old draft submitted next to the final version.'
+    progressing: 'One extra file or leftover, such as a duplicate copy or a temporary file.'
     proficient: 'Only the required work is submitted. None of these appear: a copy of the pre-assessment, a copy of this page, or system files.'
   - weight: 4
     description: Organization
-    preemerging: 'No clear order. The reader cannot tell where one part ends and the next begins. Expected: grade first, then each pre-assessment area in order, then the other considerations.'
-    beginning: 'Some structure, but parts are out of order or inconsistently formatted. Expected: grade first, then each pre-assessment area in order, then the other considerations.'
-    progressing: 'Clearly organized with a few lapses in order or formatting. Expected: grade first, then each pre-assessment area in order, then the other considerations.'
+    preemerging: 'No clear order, so the reader cannot tell where one part ends and the next begins.'
+    beginning: 'Some structure, but parts are out of order or formatted inconsistently.'
+    progressing: 'Clearly organized, with a few lapses in order or formatting.'
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: grade first, then each pre-assessment area in order, then the other considerations.'
   - weight: 3
     description: Naming
@@ -111,7 +111,7 @@ Submit one document in Canvas, as a PDF or Word file.
 2. A grade for your performance, out of the points given on this page, and the total.
 3. A heading for each area you named in your pre-assessment, with your evidence for each claim.
 
-Do not attach other files.
+Leave out other files.
 
 Name your files clearly and use the same convention throughout.
 
