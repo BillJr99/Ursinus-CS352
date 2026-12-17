@@ -8,6 +8,5 @@
 - [ ] Consider proficiency-based grading standards (for example, standards- or specifications-based grading) that reward on-time submissions and consistent, sustained effort across the term. (added 2026-10-29)
 
 - [ ] Consider this textbook: Hazzan, O., Ragonis, N., & Lapidot, T. (2020). *Guide to teaching computer science: An activity-based approach* (3rd ed.). Springer. https://doi.org/10.1007/978-3-030-39360-1
-- [ ] Consider making the number of on-time submissions and attendance graded Gradebook elements (for example, Canvas assignment groups or columns that count toward the final grade), and update the syllabus grading section and the code/ scripts that build the Gradebook to match.
 
 - [ ] Assignments: add a first-draft due date before each final due date. Grade the first draft all-or-nothing on submission, with heavy written feedback. Grade the final draft partly on how well the student incorporated that feedback and reflected on it, including a short reflection on the changes.
