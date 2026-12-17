@@ -94,10 +94,10 @@ info:
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: survey section first, then the syllabus section, answers in question order, one answer per numbered line.'
   - weight: 3
     description: Naming
-    preemerging: 'Names do not identify the work or its author. Expected: a headshot file named with your name or pseudonym (for example firstname_lastname.jpg) and no default camera names.'
-    beginning: 'Names are vague or inconsistent (for example final2 or untitled). Expected: a headshot file named with your name or pseudonym (for example firstname_lastname.jpg) and no default camera names.'
-    progressing: 'Names are mostly clear with one or two lapses. Expected: a headshot file named with your name or pseudonym (for example firstname_lastname.jpg) and no default camera names.'
-    proficient: 'Names are clear and consistent, as expected: a headshot file named with your name or pseudonym (for example firstname_lastname.jpg) and no default camera names.'
+    preemerging: Names do not identify the work or its author, or ignore the names this assignment specifies.
+    beginning: Names are vague or inconsistent (for example final2 or untitled), or only some follow the names this assignment specifies.
+    progressing: Names are mostly clear and follow the assignment, with one or two lapses in the convention.
+    proficient: Files follow the names this assignment specifies, or else a reasonable naming convention of your choosing, applied consistently. No particular convention is required.
 
 tags:
   - introduction
@@ -181,9 +181,11 @@ Take the Syllabus Quiz in Canvas.  It is built from this course's syllabus, so r
 Submit everything in one Canvas submission for this assignment, and take the Syllabus Quiz in Canvas.
 
 1. Your survey answers, numbered 1 to 12 to match the questions, in a section labeled "Survey".
-2. Your headshot as an image file attached to the submission, named with your name or pseudonym (for example `firstname_lastname.jpg`), not a default camera name.
+2. Your headshot as an image file attached to the submission, with a clear file name rather than a default camera name.
 3. Your syllabus answers, numbered 1 to 10, in a second section labeled "Syllabus".
 4. Your completed Syllabus Quiz in Canvas.
 5. Your introduction post on the Canvas Introductions discussion forum. You post this in the forum; you do not attach it.
 
 The office hours poll is not graded and is not part of the submission. Do not attach other files, a second headshot, or personal information that no question asked for.
+
+Name your files clearly and use the same convention throughout.

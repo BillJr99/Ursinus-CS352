@@ -87,10 +87,10 @@ info:
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: for each plan: rubric scores, strengths, areas to improve, then the reflection at the end.'
   - weight: 3
     description: Naming
-    preemerging: 'Names do not identify the work or its author. Expected: a review file for each plan named with the assignment and the plan''s author or number, and your name or pseudonym in the file name only.'
-    beginning: 'Names are vague or inconsistent (for example final2 or untitled). Expected: a review file for each plan named with the assignment and the plan''s author or number, and your name or pseudonym in the file name only.'
-    progressing: 'Names are mostly clear with one or two lapses. Expected: a review file for each plan named with the assignment and the plan''s author or number, and your name or pseudonym in the file name only.'
-    proficient: 'Names are clear and consistent, as expected: a review file for each plan named with the assignment and the plan''s author or number, and your name or pseudonym in the file name only.'
+    preemerging: Names do not identify the work or its author, or ignore the names this assignment specifies.
+    beginning: Names are vague or inconsistent (for example final2 or untitled), or only some follow the names this assignment specifies.
+    progressing: Names are mostly clear and follow the assignment, with one or two lapses in the convention.
+    proficient: Files follow the names this assignment specifies, or else a reasonable naming convention of your choosing, applied consistently. No particular convention is required.
 
 tags:
   - peerreview
@@ -117,11 +117,13 @@ In this assignment, you will engage in a peer review process to assess a fellow 
 
 Submit your reviews in Canvas.
 
-1. One review document for each lesson plan assigned to you (about three), as a PDF or Word file named `peer-review-<plan author or number>-<lastname>.pdf` (or `.docx`). Your name goes in the file name only, because the review is shared anonymously.
+1. One review document for each lesson plan assigned to you (about three), as a PDF or Word file. Your review is shared anonymously, so keep your name out of the review text.
 2. Each review says which plan it covers, answers the questions on this page, and shows the criteria from the class rubric that you used for each score.
-3. Your reflection on the peer review process, as a section at the end of your last review or as its own document named `peer-review-reflection-<lastname>`.
+3. Your reflection on the peer review process, as a section at the end of your last review or as its own document.
 
 Do not submit earlier drafts or the plans you reviewed.
+
+Name your files clearly and use the same convention throughout.
 
 ## Evaluation
 Your review will be shared anonymously with your paired student.  Each student will review approximately three lesson plans.  Your review will be evaluated based on the quality of your analysis, the depth of your insights, and the constructiveness of your feedback. Please refer to the rubric for specific criteria.

@@ -91,10 +91,10 @@ info:
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: lesson objectives, activities, assessment, resources, then reflection, in that order, under headings.'
   - weight: 3
     description: Naming
-    preemerging: 'Names do not identify the work or its author. Expected: a document name with the assignment name and your name or pseudonym (for example lastname_sel_lesson.docx) and SEL skills named the same way each time they appear.'
-    beginning: 'Names are vague or inconsistent (for example final2 or untitled). Expected: a document name with the assignment name and your name or pseudonym (for example lastname_sel_lesson.docx) and SEL skills named the same way each time they appear.'
-    progressing: 'Names are mostly clear with one or two lapses. Expected: a document name with the assignment name and your name or pseudonym (for example lastname_sel_lesson.docx) and SEL skills named the same way each time they appear.'
-    proficient: 'Names are clear and consistent, as expected: a document name with the assignment name and your name or pseudonym (for example lastname_sel_lesson.docx) and SEL skills named the same way each time they appear.'
+    preemerging: Names do not identify the work or its author, or ignore the names this assignment specifies.
+    beginning: Names are vague or inconsistent (for example final2 or untitled), or only some follow the names this assignment specifies.
+    progressing: Names are mostly clear and follow the assignment, with one or two lapses in the convention.
+    proficient: Files follow the names this assignment specifies, or else a reasonable naming convention of your choosing, applied consistently. No particular convention is required.
 
 tags:
   - sel
@@ -121,10 +121,12 @@ In this assignment, you will develop a lesson plan that integrates social emotio
 
 Submit one document for your lesson plan, and any supplemental materials, in Canvas.
 
-1. One lesson plan as a PDF or Word file named `sel-lesson-<lastname>.pdf` (or `.docx`). Use your pseudonym in place of your last name if you chose one. It holds the objectives, the activities, the assessment and your reflection under labeled headings, with your sources and resources linked.
-2. Optional: one ZIP named `sel-supplemental-<lastname>.zip` with supplemental materials such as an ASCII table or handouts.
+1. One lesson plan as a PDF or Word file. It holds the objectives, the activities, the assessment and your reflection under labeled headings, with your sources and resources linked.
+2. Optional: one ZIP with supplemental materials such as an ASCII table or handouts.
 
 Do not submit earlier drafts or system files.
+
+Name your files clearly and use the same convention throughout.
 
 ## Examples
 The following are a few examples of how SEL might be incorporated into various computing topics:

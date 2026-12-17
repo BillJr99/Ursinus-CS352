@@ -93,10 +93,10 @@ info:
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: objectives first, then formative assessments, then the summative plan, then the rubrics and the contract specifications, each under its own heading.'
   - weight: 3
     description: Naming
-    preemerging: 'Names do not identify the work or its author. Expected: a file name with the assignment name and your name or pseudonym (for example lastname_assessment_plan.pdf) and objectives numbered the same way each time they are mentioned.'
-    beginning: 'Names are vague or inconsistent (for example final2 or untitled). Expected: a file name with the assignment name and your name or pseudonym (for example lastname_assessment_plan.pdf) and objectives numbered the same way each time they are mentioned.'
-    progressing: 'Names are mostly clear with one or two lapses. Expected: a file name with the assignment name and your name or pseudonym (for example lastname_assessment_plan.pdf) and objectives numbered the same way each time they are mentioned.'
-    proficient: 'Names are clear and consistent, as expected: a file name with the assignment name and your name or pseudonym (for example lastname_assessment_plan.pdf) and objectives numbered the same way each time they are mentioned.'
+    preemerging: Names do not identify the work or its author, or ignore the names this assignment specifies.
+    beginning: Names are vague or inconsistent (for example final2 or untitled), or only some follow the names this assignment specifies.
+    progressing: Names are mostly clear and follow the assignment, with one or two lapses in the convention.
+    proficient: Files follow the names this assignment specifies, or else a reasonable naming convention of your choosing, applied consistently. No particular convention is required.
 
 tags:
   - assessment
@@ -125,7 +125,7 @@ You should have at least one rubric or contract grading specification for each a
 
 Submit your entire assessment plan as a single report document.
 
-1. Upload it to Canvas as one PDF or Word file named `assessment-plan-<lastname>.pdf` (or `.docx`). Use your pseudonym in place of your last name if you chose one.
+1. Upload it to Canvas as one PDF or Word file.
 2. Put your name, the lesson topic and the numbered learning objectives at the top. Number the objectives the same way each time you mention them.
 3. Include the formative assessments, the summative assessment plan, at least one rubric and at least one contract grading specification, each under its own heading.
 4. Add a short note on how each rubric or contract maps to your objectives.
@@ -133,3 +133,5 @@ Submit your entire assessment plan as a single report document.
 Do not submit separate files for the pieces or earlier drafts.
 
 Submit your entire assessment plan as a single report document.
+
+Name your files clearly and use the same convention throughout.

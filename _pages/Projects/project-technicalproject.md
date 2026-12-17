@@ -145,10 +145,10 @@ info:
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: a top-level README, then folders for the code, the presentation and the report, with sections in the order the presentation teaches them.'
   - weight: 3
     description: Naming
-    preemerging: 'Names do not identify the work or its author. Expected: a project name used for the ZIP, folder, README and slides (for example teamname_projectname), source files and functions named for what they do.'
-    beginning: 'Names are vague or inconsistent (for example final2 or untitled). Expected: a project name used for the ZIP, folder, README and slides (for example teamname_projectname), source files and functions named for what they do.'
-    progressing: 'Names are mostly clear with one or two lapses. Expected: a project name used for the ZIP, folder, README and slides (for example teamname_projectname), source files and functions named for what they do.'
-    proficient: 'Names are clear and consistent, as expected: a project name used for the ZIP, folder, README and slides (for example teamname_projectname), source files and functions named for what they do.'
+    preemerging: Names do not identify the work or its author, or ignore the names this assignment specifies.
+    beginning: Names are vague or inconsistent (for example final2 or untitled), or only some follow the names this assignment specifies.
+    progressing: Names are mostly clear and follow the assignment, with one or two lapses in the convention.
+    proficient: Files follow the names this assignment specifies, or else a reasonable naming convention of your choosing, applied consistently. No particular convention is required.
 
 tags:
   - project
@@ -183,7 +183,7 @@ In this assignment, you will propose and complete a computing hackathon project 
 
 Submit your project in Canvas. Your team submits one project, and one team member uploads it for the team with every member named.
 
-1. One ZIP named `<teamname>_<projectname>.zip` with a folder of the same name inside it.
+1. One ZIP with a folder of the same name inside it.
 2. The implementation: your code, wiring diagrams or data.
 3. A README that gives the setup, how to build and run the project, the parts and wiring or install steps, and credits for outside resources.
 4. The presentation you used to teach the project, named with the same project name.
@@ -191,6 +191,8 @@ Submit your project in Canvas. Your team submits one project, and one team membe
 6. The link to the public place where you shared the project, such as a website or a GitHub repository.
 
 Do not include build output, compiled files, editor or system files, virtual environments, large data or video you do not need, or keys and passwords. If your project lives in a repository, add a `.gitignore` for those files.
+
+Name your files clearly and use the same convention throughout.
 
 ## Evaluation
 Your project and presentation will be evaluated based on the design, implementation, educational value, teamwork, and project management. Please refer to the rubric for specific criteria.

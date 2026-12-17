@@ -77,10 +77,10 @@ info:
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: grade first, then each pre-assessment area in order, then the other considerations.'
   - weight: 3
     description: Naming
-    preemerging: 'Names do not identify the work or its author. Expected: a file name with the assignment name and your name or pseudonym (for example lastname_participation_self.pdf).'
-    beginning: 'Names are vague or inconsistent (for example final2 or untitled). Expected: a file name with the assignment name and your name or pseudonym (for example lastname_participation_self.pdf).'
-    progressing: 'Names are mostly clear with one or two lapses. Expected: a file name with the assignment name and your name or pseudonym (for example lastname_participation_self.pdf).'
-    proficient: 'Names are clear and consistent, as expected: a file name with the assignment name and your name or pseudonym (for example lastname_participation_self.pdf).'
+    preemerging: Names do not identify the work or its author, or ignore the names this assignment specifies.
+    beginning: Names are vague or inconsistent (for example final2 or untitled), or only some follow the names this assignment specifies.
+    progressing: Names are mostly clear and follow the assignment, with one or two lapses in the convention.
+    proficient: Files follow the names this assignment specifies, or else a reasonable naming convention of your choosing, applied consistently. No particular convention is required.
 
 tags:
   - participation
@@ -105,12 +105,14 @@ The grade you assign should be based on your ability to speak to the considerati
 
 ## What to Turn In
 
-Submit one document in Canvas, as a PDF or Word file, named `participation-self-<lastname>.pdf` (or `.docx`). Use your pseudonym in place of your last name if you chose one.
+Submit one document in Canvas, as a PDF or Word file.
 
 1. Your name and the date at the top.
 2. A grade for your performance, out of the points given on this page, and the total.
 3. A heading for each area you named in your pre-assessment, with your evidence for each claim.
 
 Do not attach other files.
+
+Name your files clearly and use the same convention throughout.
 
 [^1]: This evaluation is adapted heavily from materials provided courtesy of Dr. Abby Kluchin

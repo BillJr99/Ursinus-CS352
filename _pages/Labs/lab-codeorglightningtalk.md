@@ -101,10 +101,10 @@ info:
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: the widget and goals first, then the outline with times for introduce, explore and discuss, then the take-home question.'
   - weight: 3
     description: Naming
-    preemerging: 'Names do not identify the work or its author. Expected: a document and slide file named with the assignment and your name or pseudonym (for example lastname_codeorg_talk.pdf), and the widget named the same way each time.'
-    beginning: 'Names are vague or inconsistent (for example final2 or untitled). Expected: a document and slide file named with the assignment and your name or pseudonym (for example lastname_codeorg_talk.pdf), and the widget named the same way each time.'
-    progressing: 'Names are mostly clear with one or two lapses. Expected: a document and slide file named with the assignment and your name or pseudonym (for example lastname_codeorg_talk.pdf), and the widget named the same way each time.'
-    proficient: 'Names are clear and consistent, as expected: a document and slide file named with the assignment and your name or pseudonym (for example lastname_codeorg_talk.pdf), and the widget named the same way each time.'
+    preemerging: Names do not identify the work or its author, or ignore the names this assignment specifies.
+    beginning: Names are vague or inconsistent (for example final2 or untitled), or only some follow the names this assignment specifies.
+    progressing: Names are mostly clear and follow the assignment, with one or two lapses in the convention.
+    proficient: Files follow the names this assignment specifies, or else a reasonable naming convention of your choosing, applied consistently. No particular convention is required.
 
 tags:
   - lightningtalk
@@ -131,12 +131,14 @@ Here are a few recommendations to help you plan your presentation:
 
 Each student submits an individual write-up, even though your group builds one unified plan and presents together. Upload to Canvas:
 
-1. Your individual write-up as one PDF or Word file named `codeorg-talk-<lastname>.pdf` (or `.docx`). It holds your title, your name and your group members' names, the name of the Code.org widget you chose, the link to it, your outline with the time budget in minutes, and your take-home question.
-2. Your presentation materials, such as the slides, named `codeorg-talk-slides-<group name or lastname>`, and any outside resources you cite listed in the write-up. One group member may upload the shared slides, and every member names the slides in the write-up.
+1. Your individual write-up as one PDF or Word file. It holds your title, your name and your group members' names, the name of the Code.org widget you chose, the link to it, your outline with the time budget in minutes, and your take-home question.
+2. Your presentation materials, such as the slides, and any outside resources you cite listed in the write-up. One group member may upload the shared slides, and every member names the slides in the write-up.
 
 Answers to the questions your peers raise do not go in this lab. You include them in the reflection that follows this lab.
 
 Do not submit earlier drafts, temporary files or large files that you do not need.
+
+Name your files clearly and use the same convention throughout.
 
 ## Looking Ahead
 

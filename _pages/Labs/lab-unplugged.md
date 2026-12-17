@@ -113,10 +113,10 @@ info:
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: lesson plan sections in the order this page lists them (objectives, prerequisites, materials, steps, accessibility, assessment, standards), then the reflection.'
   - weight: 3
     description: Naming
-    preemerging: 'Names do not identify the work or its author. Expected: file names with the assignment name and your name or pseudonym (for example lastname_unplugged_plan.pdf) and the activity titled the same way in each document.'
-    beginning: 'Names are vague or inconsistent (for example final2 or untitled). Expected: file names with the assignment name and your name or pseudonym (for example lastname_unplugged_plan.pdf) and the activity titled the same way in each document.'
-    progressing: 'Names are mostly clear with one or two lapses. Expected: file names with the assignment name and your name or pseudonym (for example lastname_unplugged_plan.pdf) and the activity titled the same way in each document.'
-    proficient: 'Names are clear and consistent, as expected: file names with the assignment name and your name or pseudonym (for example lastname_unplugged_plan.pdf) and the activity titled the same way in each document.'
+    preemerging: Names do not identify the work or its author, or ignore the names this assignment specifies.
+    beginning: Names are vague or inconsistent (for example final2 or untitled), or only some follow the names this assignment specifies.
+    progressing: Names are mostly clear and follow the assignment, with one or two lapses in the convention.
+    proficient: Files follow the names this assignment specifies, or else a reasonable naming convention of your choosing, applied consistently. No particular convention is required.
 
 tags:
   - csunplugged
@@ -149,11 +149,13 @@ For this assignment, you will design an unplugged or kinesthetic activity to tea
 
 ## What to Turn In
 
-Submit your lesson plan and activity in Canvas, each as a PDF or Word file, with your name or pseudonym in the file name:
+Submit your lesson plan and activity in Canvas, each as a PDF or Word file:
 
-1. The lesson plan, named `unplugged-plan-<lastname>`, with the objectives, the step-by-step instructions and the standards explanation.
-2. The activity description with any printable materials, named `unplugged-activity-<lastname>`, and your reflection (in the plan or as `unplugged-reflection-<lastname>`).
+1. The lesson plan, with the objectives, the step-by-step instructions and the standards explanation.
+2. The activity description with any printable materials, and your reflection (in the plan or as its own document).
 3. Cite the sources of any outside activity you adapted.
-4. Optional: one ZIP named `unplugged-supplemental-<lastname>.zip` with supplemental materials.
+4. Optional: one ZIP with supplemental materials.
 
 Use the same title for the activity in every document. Do not submit earlier drafts or system files.
+
+Name your files clearly and use the same convention throughout.

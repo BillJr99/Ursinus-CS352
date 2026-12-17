@@ -188,10 +188,10 @@ info:
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: a top level with the report, then folders for the lessons, assessments and reflections, in the order the report discusses them.'
   - weight: 3
     description: Naming
-    preemerging: 'Names do not identify the work or its author. Expected: a ZIP and files named with the project title and team names (for example lastname_servicelearning.zip), lessons numbered in order, reflections named by author.'
-    beginning: 'Names are vague or inconsistent (for example final2 or untitled). Expected: a ZIP and files named with the project title and team names (for example lastname_servicelearning.zip), lessons numbered in order, reflections named by author.'
-    progressing: 'Names are mostly clear with one or two lapses. Expected: a ZIP and files named with the project title and team names (for example lastname_servicelearning.zip), lessons numbered in order, reflections named by author.'
-    proficient: 'Names are clear and consistent, as expected: a ZIP and files named with the project title and team names (for example lastname_servicelearning.zip), lessons numbered in order, reflections named by author.'
+    preemerging: Names do not identify the work or its author, or ignore the names this assignment specifies.
+    beginning: Names are vague or inconsistent (for example final2 or untitled), or only some follow the names this assignment specifies.
+    progressing: Names are mostly clear and follow the assignment, with one or two lapses in the convention.
+    proficient: Files follow the names this assignment specifies, or else a reasonable naming convention of your choosing, applied consistently. No particular convention is required.
   - weight: 10
     description: Use of first-draft feedback
     preemerging: No sign that the first-draft feedback was read, and the revision does not mention it.
@@ -256,7 +256,7 @@ Your final report will include the complete unit and lesson activities you devel
 
 Submit one ZIP of documents in Canvas. The first draft and the final version go to the same Canvas assignment on their own due dates, so say in your README which stage you are submitting.
 
-1. One ZIP named `servicelearning-<project title>-<team members' last names>.zip`. One member of the team uploads it for the group.
+1. One ZIP. One member of the team uploads it for the group.
 2. A `README` or cover page with the names of every team member, a table of contents, and the explanation that lets someone outside your group use or extend the unit.
 3. The final report (the second draft or beyond for the final submission), the full unit and lesson activities (at least 3 lessons, numbered in order), and the assessments.
 4. The approved proposal, and each member's individual reflection, named by author.
@@ -264,6 +264,8 @@ Submit one ZIP of documents in Canvas. The first draft and the final version go 
 6. Citations for your sources and standards.
 
 Do not include earlier drafts next to the final version, or system files and temporary files. If you also keep your work in a repository, add a `.gitignore` so build output and editor files stay out of what you submit.
+
+Name your files clearly and use the same convention throughout.
 
 ## Field Experience Logistics: Visiting Partner Schools
 

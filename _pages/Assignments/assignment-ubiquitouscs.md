@@ -123,10 +123,10 @@ info:
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: an abstract, an introduction, body sections for opportunities, risks and mitigation, and a conclusion, in that order, with headings and numbered pages.'
   - weight: 3
     description: Naming
-    preemerging: 'Names do not identify the work or its author. Expected: a PDF file name that includes the assignment name and your name or pseudonym (for example lastname_cs_across_disciplines.pdf) and a title that states the question.'
-    beginning: 'Names are vague or inconsistent (for example final2 or untitled). Expected: a PDF file name that includes the assignment name and your name or pseudonym (for example lastname_cs_across_disciplines.pdf) and a title that states the question.'
-    progressing: 'Names are mostly clear with one or two lapses. Expected: a PDF file name that includes the assignment name and your name or pseudonym (for example lastname_cs_across_disciplines.pdf) and a title that states the question.'
-    proficient: 'Names are clear and consistent, as expected: a PDF file name that includes the assignment name and your name or pseudonym (for example lastname_cs_across_disciplines.pdf) and a title that states the question.'
+    preemerging: Names do not identify the work or its author, or ignore the names this assignment specifies.
+    beginning: Names are vague or inconsistent (for example final2 or untitled), or only some follow the names this assignment specifies.
+    progressing: Names are mostly clear and follow the assignment, with one or two lapses in the convention.
+    proficient: Files follow the names this assignment specifies, or else a reasonable naming convention of your choosing, applied consistently. No particular convention is required.
   - weight: 10
     description: Use of first-draft feedback
     preemerging: No sign that the first-draft feedback was read, and the revision does not mention it.
@@ -153,7 +153,9 @@ Cite your sources using a consistent citation standard format (such as APA, MLA,
 
 Submit one PDF article in Canvas. The first draft and the final version go to the same Canvas assignment on their own due dates.
 
-1. One PDF named `cs-across-disciplines-<lastname>.pdf` (use your pseudonym in place of your last name if you chose one).
+1. One PDF.
 2. The PDF holds the whole article: a title that states your question, an abstract, an introduction, the body, a conclusion, and a reference list in one citation style (such as APA or MLA), with in-text citations.
 
 Do not submit separate files for the references or earlier drafts.
+
+Name your files clearly and use the same convention throughout.

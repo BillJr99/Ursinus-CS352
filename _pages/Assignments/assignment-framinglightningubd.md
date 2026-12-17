@@ -130,10 +130,10 @@ info:
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: report sections in a logical order (UbD principles, application, video reflection, revision), the report and the talk materials in clearly labeled places in the ZIP.'
   - weight: 3
     description: Naming
-    preemerging: 'Names do not identify the work or its author. Expected: a ZIP and files whose names include the assignment and your name or pseudonym (for example lastname_framing_report.pdf).'
-    beginning: 'Names are vague or inconsistent (for example final2 or untitled). Expected: a ZIP and files whose names include the assignment and your name or pseudonym (for example lastname_framing_report.pdf).'
-    progressing: 'Names are mostly clear with one or two lapses. Expected: a ZIP and files whose names include the assignment and your name or pseudonym (for example lastname_framing_report.pdf).'
-    proficient: 'Names are clear and consistent, as expected: a ZIP and files whose names include the assignment and your name or pseudonym (for example lastname_framing_report.pdf).'
+    preemerging: Names do not identify the work or its author, or ignore the names this assignment specifies.
+    beginning: Names are vague or inconsistent (for example final2 or untitled), or only some follow the names this assignment specifies.
+    progressing: Names are mostly clear and follow the assignment, with one or two lapses in the convention.
+    proficient: Files follow the names this assignment specifies, or else a reasonable naming convention of your choosing, applied consistently. No particular convention is required.
   - weight: 10
     description: Use of first-draft feedback
     preemerging: No sign that the first-draft feedback was read, and the revision does not mention it.
@@ -171,9 +171,10 @@ You will give your revised lightning talk, but in this report, you will describe
 
 Submit one ZIP file in Canvas. The first draft and the final version go to the same Canvas assignment on their own due dates.
 
-1. The written report as a PDF, named `framing-ubd-report-<lastname>.pdf`, with a title, your name and the date, and your citations in one style.
+1. The written report as a PDF, with a title, your name and the date, and your citations in one style.
 2. Your revised lightning talk materials (for example the slides and your outline), with file names that include `framing-ubd` and your last name.
 3. A short note (a `README.txt` or a paragraph in the report) that says how to open each file in the ZIP.
-4. Name the ZIP `framing-ubd-<lastname>.zip`. Use your pseudonym in place of your last name if you chose one.
 
 Do not include earlier drafts next to the final version, or temporary or system files.
+
+Name your files clearly and use the same convention throughout.

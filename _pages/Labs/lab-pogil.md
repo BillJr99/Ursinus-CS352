@@ -110,10 +110,10 @@ info:
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: the activity, guide and reflection as three separate, labeled documents, each with headings in the order this page lists them.'
   - weight: 3
     description: Naming
-    preemerging: 'Names do not identify the work or its author. Expected: three file names that say which part each is (activity, guide, reflection) plus your name or pseudonym, and roles and questions numbered the same way in the activity and the guide.'
-    beginning: 'Names are vague or inconsistent (for example final2 or untitled). Expected: three file names that say which part each is (activity, guide, reflection) plus your name or pseudonym, and roles and questions numbered the same way in the activity and the guide.'
-    progressing: 'Names are mostly clear with one or two lapses. Expected: three file names that say which part each is (activity, guide, reflection) plus your name or pseudonym, and roles and questions numbered the same way in the activity and the guide.'
-    proficient: 'Names are clear and consistent, as expected: three file names that say which part each is (activity, guide, reflection) plus your name or pseudonym, and roles and questions numbered the same way in the activity and the guide.'
+    preemerging: Names do not identify the work or its author, or ignore the names this assignment specifies.
+    beginning: Names are vague or inconsistent (for example final2 or untitled), or only some follow the names this assignment specifies.
+    progressing: Names are mostly clear and follow the assignment, with one or two lapses in the convention.
+    proficient: Files follow the names this assignment specifies, or else a reasonable naming convention of your choosing, applied consistently. No particular convention is required.
 
 tags:
   - pogil
@@ -155,11 +155,13 @@ Choose a computing concept you want students to learn. Consider abstraction, alg
 
 ## What to Turn In
 
-Submit three documents in Canvas, each as a PDF or Word file, with your name or pseudonym in the file name:
+Submit three documents in Canvas, each as a PDF or Word file:
 
-1. The activity, named `pogil-activity-<lastname>`.
-2. The facilitator's guide, named `pogil-guide-<lastname>`, with the learning objectives and the standards named.
-3. Your reflection, named `pogil-reflection-<lastname>`, with your sources cited.
-4. Optional: one ZIP named `pogil-supplemental-<lastname>.zip` with any supplemental materials, and a line in the guide that says how each file is used.
+1. The activity.
+2. The facilitator's guide, with the learning objectives and the standards named.
+3. Your reflection, with your sources cited.
+4. Optional: one ZIP with any supplemental materials, and a line in the guide that says how each file is used.
 
 Do not submit earlier drafts or system files.
+
+Name your files clearly and use the same convention throughout.

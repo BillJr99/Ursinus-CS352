@@ -85,10 +85,10 @@ info:
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: for each talk: what the group did well, what you learned or found inspiring, and how to revise, in that order, then the answers to the questions.'
   - weight: 3
     description: Naming
-    preemerging: 'Names do not identify the work or its author. Expected: documents named with the assignment and your name or pseudonym, with the presenters'' group named in each document title.'
-    beginning: 'Names are vague or inconsistent (for example final2 or untitled). Expected: documents named with the assignment and your name or pseudonym, with the presenters'' group named in each document title.'
-    progressing: 'Names are mostly clear with one or two lapses. Expected: documents named with the assignment and your name or pseudonym, with the presenters'' group named in each document title.'
-    proficient: 'Names are clear and consistent, as expected: documents named with the assignment and your name or pseudonym, with the presenters'' group named in each document title.'
+    preemerging: Names do not identify the work or its author, or ignore the names this assignment specifies.
+    beginning: Names are vague or inconsistent (for example final2 or untitled), or only some follow the names this assignment specifies.
+    progressing: Names are mostly clear and follow the assignment, with one or two lapses in the convention.
+    proficient: Files follow the names this assignment specifies, or else a reasonable naming convention of your choosing, applied consistently. No particular convention is required.
 
 tags:
   - lightningtalks
@@ -109,9 +109,11 @@ Each student will be assigned a few presentations to take careful notes about.  
 
 ## What to Turn In
 
-Submit one document in Canvas, as a PDF or Word file, named `lightning-talk-reflection-<lastname>.pdf` (or `.docx`). Use your pseudonym in place of your last name if you chose one.
+Submit one document in Canvas, as a PDF or Word file.
 
 1. Your feedback on each talk assigned to you, about one page in all, with the names of the students presenting on each talk.
 2. Your answers to the questions the groups raised, labeled by group. These answers go in this reflection.
 
 Do not submit separate files for each part or earlier drafts.
+
+Name your files clearly and use the same convention throughout.

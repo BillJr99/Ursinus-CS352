@@ -130,10 +130,10 @@ info:
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: an introduction and thesis, the UDL summary, the CS4All summary, the integration discussion, and a conclusion, each under its own heading.'
   - weight: 3
     description: Naming
-    preemerging: 'Names do not identify the work or its author. Expected: a file name that includes the assignment name and your name or pseudonym (for example lastname_cs4all_udl.pdf) and section headings that match the page instructions.'
-    beginning: 'Names are vague or inconsistent (for example final2 or untitled). Expected: a file name that includes the assignment name and your name or pseudonym (for example lastname_cs4all_udl.pdf) and section headings that match the page instructions.'
-    progressing: 'Names are mostly clear with one or two lapses. Expected: a file name that includes the assignment name and your name or pseudonym (for example lastname_cs4all_udl.pdf) and section headings that match the page instructions.'
-    proficient: 'Names are clear and consistent, as expected: a file name that includes the assignment name and your name or pseudonym (for example lastname_cs4all_udl.pdf) and section headings that match the page instructions.'
+    preemerging: Names do not identify the work or its author, or ignore the names this assignment specifies.
+    beginning: Names are vague or inconsistent (for example final2 or untitled), or only some follow the names this assignment specifies.
+    progressing: Names are mostly clear and follow the assignment, with one or two lapses in the convention.
+    proficient: Files follow the names this assignment specifies, or else a reasonable naming convention of your choosing, applied consistently. No particular convention is required.
   - weight: 10
     description: Use of first-draft feedback
     preemerging: No sign that the first-draft feedback was read, and the revision does not mention it.
@@ -172,7 +172,9 @@ In a written report, address the following:
 
 Submit your work in Canvas. The first draft and the final version go to the same Canvas assignment on their own due dates.
 
-1. One written report as a single PDF, named `cs4all-udl-<lastname>.pdf` (use your pseudonym in place of your last name if you chose one).
+1. One written report as a single PDF.
 2. Your name and the date at the top, headings for each part listed under Instructions, in-text citations, and a reference list with at least 5 sources.
 
 Do not submit notes, earlier drafts next to the final version, or temporary files.
+
+Name your files clearly and use the same convention throughout.

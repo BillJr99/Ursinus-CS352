@@ -115,10 +115,10 @@ info:
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: the template''s stages in order (Desired Results, Evidence and Assessment, Learning Plan), with every box filled in or marked not applicable.'
   - weight: 3
     description: Naming
-    preemerging: 'Names do not identify the work or its author. Expected: a document name with the assignment name and your name or pseudonym (for example lastname_ubd_lesson_plan.docx) and the lesson title in the template.'
-    beginning: 'Names are vague or inconsistent (for example final2 or untitled). Expected: a document name with the assignment name and your name or pseudonym (for example lastname_ubd_lesson_plan.docx) and the lesson title in the template.'
-    progressing: 'Names are mostly clear with one or two lapses. Expected: a document name with the assignment name and your name or pseudonym (for example lastname_ubd_lesson_plan.docx) and the lesson title in the template.'
-    proficient: 'Names are clear and consistent, as expected: a document name with the assignment name and your name or pseudonym (for example lastname_ubd_lesson_plan.docx) and the lesson title in the template.'
+    preemerging: Names do not identify the work or its author, or ignore the names this assignment specifies.
+    beginning: Names are vague or inconsistent (for example final2 or untitled), or only some follow the names this assignment specifies.
+    progressing: Names are mostly clear and follow the assignment, with one or two lapses in the convention.
+    proficient: Files follow the names this assignment specifies, or else a reasonable naming convention of your choosing, applied consistently. No particular convention is required.
 
 tags:
   - ubd
@@ -157,16 +157,13 @@ Utilize the [Understanding by Design template](https://cft.vanderbilt.edu/wp-con
 
 Submit your completed UbD lesson plan in Canvas.
 
-1. One document, as a PDF or Word file, named `ubd-lesson-plan-<lastname>.pdf` (or `.docx`). Use your pseudonym in place of your last name if you chose one. It holds the Understanding by Design template filled in for Stage 1, Stage 2 and Stage 3, with the lesson title in the template and any sources named.
-2. Optional: one ZIP named `ubd-supplemental-<lastname>.zip` with supplemental materials, and a note in the plan that says how each file is used.
+1. One document, as a PDF or Word file. It holds the Understanding by Design template filled in for Stage 1, Stage 2 and Stage 3, with the lesson title in the template and any sources named.
+2. Optional: one ZIP with supplemental materials, and a note in the plan that says how each file is used.
 
 Do not submit earlier drafts or system files.
 Submit your completed UbD lesson plan.
 
-
-
-
-
+Name your files clearly and use the same convention throughout.
 
 ## Understanding by Design Lesson / Unit Template
 

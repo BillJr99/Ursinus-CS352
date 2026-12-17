@@ -87,10 +87,10 @@ info:
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: the prompt responses in numbered order, then the joint paragraph, then the closing commitment.'
   - weight: 3
     description: Naming
-    preemerging: 'Names do not identify the work or its author. Expected: a file name with the assignment name and your name or pseudonym (for example lastname_linq_reflection.pdf) and prompts numbered as on this page.'
-    beginning: 'Names are vague or inconsistent (for example final2 or untitled). Expected: a file name with the assignment name and your name or pseudonym (for example lastname_linq_reflection.pdf) and prompts numbered as on this page.'
-    progressing: 'Names are mostly clear with one or two lapses. Expected: a file name with the assignment name and your name or pseudonym (for example lastname_linq_reflection.pdf) and prompts numbered as on this page.'
-    proficient: 'Names are clear and consistent, as expected: a file name with the assignment name and your name or pseudonym (for example lastname_linq_reflection.pdf) and prompts numbered as on this page.'
+    preemerging: Names do not identify the work or its author, or ignore the names this assignment specifies.
+    beginning: Names are vague or inconsistent (for example final2 or untitled), or only some follow the names this assignment specifies.
+    progressing: Names are mostly clear and follow the assignment, with one or two lapses in the convention.
+    proficient: Files follow the names this assignment specifies, or else a reasonable naming convention of your choosing, applied consistently. No particular convention is required.
 
 tags:
   - linq
@@ -126,7 +126,7 @@ Close your reflection with one commitment: a specific practice from your partner
 
 ## What to Turn In
 
-Submit one written reflection of about 2 pages in Canvas, as a PDF or Word file, named `linq-reflection-<lastname>.pdf` (or `.docx`). Use your pseudonym in place of your last name if you chose one.
+Submit one written reflection of about 2 pages in Canvas, as a PDF or Word file.
 
 1. Your name, the names of your EDUC-350W partner(s), and the dates of any joint sessions or observations you refer to.
 2. Your answers to at least four of the guided prompts, with the prompt numbers shown.
@@ -134,3 +134,5 @@ Submit one written reflection of about 2 pages in Canvas, as a PDF or Word file,
 4. Your closing commitment from Looking Ahead.
 
 Each partner submits their own copy. Do not submit separate files for each part.
+
+Name your files clearly and use the same convention throughout.
