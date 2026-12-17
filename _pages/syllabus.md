@@ -179,7 +179,7 @@ schedule:
     title: "Course Overview"
     link: "../Ursinus-CS352-Overview"
     deliverables:
-      - dtitle: "Written Assignment: Warmup Handed Out"
+      - dtitle: "Informal Writing: Warmup Handed Out"
         dlink: "Assignments/Warmup"
         points: 15
         rubricpath: "_pages/Assignments/asmt-warmup.md"
@@ -191,7 +191,7 @@ schedule:
     title: "What is Computer Science and Why CS Education?"
     link: "./Activities/WhatIsCS"
     deliverables:
-      - dtitle: "Curriculum Development Lab: code.org Lightning Talk Handed Out"
+      - dtitle: "code.org Lightning Talk Handed Out"
         dlink: "Labs/CodeOrgLightningTalk"
         points: 10
         submission_types: "written"
@@ -205,7 +205,7 @@ schedule:
         rlink: "https://code.org/educate/facilitator-landing/CSP"
   - week: "1"
     date: "0"
-    title: "Pedagogy Background: Understanding by Design and Backwards Design"
+    title: "Understanding by Design"
     link: "./Activities/UBD"
     readings:
       - rtitle: "Understanding by Design"
@@ -218,16 +218,16 @@ schedule:
     date: "1"
     title: "code.org Lightning Talks"
     deliverables:
-      - dtitle: "Written Assignment: Warmup Due"
+      - dtitle: "Informal Writing: Warmup Due"
         dlink: "Assignments/Warmup"
         points: 15
         rubricpath: "_pages/Assignments/asmt-warmup.md"
-      - dtitle: "Curriculum Development Lab: Lightning Talk Handed Out"
+      - dtitle: "Lightning Talk Handed Out"
         dlink: "Labs/LightningTalk"
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Labs/lab-lightningtalk.md"
-      - dtitle: "Curriculum Development Lab: code.org Lightning Talk Due"
+      - dtitle: "code.org Lightning Talk Due"
         dlink: "Labs/CodeOrgLightningTalk"
         points: 10
         submission_types: "written"
@@ -239,7 +239,7 @@ schedule:
         rubricpath: "_pages/Reflections/reflection-codeorglightningtalk.md"
   - week: "2"
     date: "0"
-    title: "Pedagogy Background: Understanding by Design and Backwards Design"
+    title: "Understanding by Design"
     deliverables:
       - dtitle: "Reflection: code.org Lightning Talk Reflection Due"
         dlink: "Reflections/CodeOrgLightningTalk"
@@ -258,7 +258,7 @@ schedule:
     title: "Assessing Learning: Rubrics and Contract Grading"
     link: "./Activities/RubricContract"
     deliverables:
-      - dtitle: "Written Assignment: Framing Your Lightning Talk in UbD Handed Out"
+      - dtitle: "Informal Writing: Framing Your Lightning Talk in UbD Handed Out"
         dlink: "Assignments/FramingLightningUBD"
         points: 100
         submission_types: "written"
@@ -272,7 +272,7 @@ schedule:
     date: "1"
     title: "Lightning Talks"
     deliverables:
-      - dtitle: "Curriculum Development Lab: Lightning Talk Due"
+      - dtitle: "Lightning Talk Due"
         dlink: "Labs/LightningTalk"
         points: 10
         rubricpath: "_pages/Labs/lab-lightningtalk.md"
@@ -281,12 +281,12 @@ schedule:
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Reflections/reflection-lightningtalk.md"
-      - dtitle: "Curriculum Development Lab: UbD Lesson Plan Handed Out"
+      - dtitle: "UbD Lesson Plan Handed Out"
         dlink: "Labs/UbDLessonPlan"
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Labs/lab-ubdlessonplan.md"
-      - dtitle: "Written Assignment: Framing Your Lightning Talk in UbD First Draft Due"
+      - dtitle: "Informal Writing: Framing Your Lightning Talk in UbD First Draft Due"
         dlink: "Assignments/FramingLightningUBD"
         points: 9
         rubricpath: "_pages/Assignments/assignment-framinglightningubd.md"
@@ -326,22 +326,22 @@ schedule:
     date: "0"
     title: "UbD Lightning Talks"
     deliverables:
-      - dtitle: "Written Assignment: Framing Your Lightning Talk in UbD Due"
+      - dtitle: "Informal Writing: Framing Your Lightning Talk in UbD Due"
         dlink: "Assignments/FramingLightningUBD"
         points: 100
         submission_types: "written"
         rubricpath: "_pages/Assignments/assignment-framinglightningubd.md"
   - week: "5"
     date: "1"
-    title: "Collaboration in the CS Classroom: Pair Programming and Think-Pair-Share"
+    title: "Collaboration in the CS Classroom"
     link: "./Activities/Collaboration"
     deliverables:
-      - dtitle: "Curriculum Development Lab: UbD Lesson Plan Due"
+      - dtitle: "UbD Lesson Plan Due"
         dlink: "Labs/UbDLessonPlan"
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Labs/lab-ubdlessonplan.md"
-      - dtitle: "Curriculum Development Lab: Assessment Plan Handed Out"
+      - dtitle: "Assessment Plan Handed Out"
         dlink: "Labs/Assessment"
         points: 10
         submission_types: "written"
@@ -357,7 +357,7 @@ schedule:
         rlink: "https://web.archive.org/web/20241111155004/https://collaboration.csc.ncsu.edu/laurie/Papers/XPSardinia.PDF"
   - week: "6"
     date: "0"
-    title: "Inclusive Pedagogy: Universal Design for Learning (UDL)"
+    title: "Universal Design for Learning"
     link: "./Activities/UDL"
     readings:
       - rtitle: "UDL Guidelines"
@@ -366,9 +366,9 @@ schedule:
         rlink: false
   - week: "6"
     date: "1"
-    title: "Inclusive Pedagogy: Universal Design for Learning (UDL)"
+    title: "Universal Design for Learning"
     deliverables:
-      - dtitle: "Curriculum Development Lab: Assessment Plan Due"
+      - dtitle: "Assessment Plan Due"
         dlink: "Labs/Assessment"
         points: 10
         submission_types: "written"
@@ -390,7 +390,7 @@ schedule:
       - rtitle: "CS Education Chapter 10"
         rlink: false
     deliverables:
-      - dtitle: "Curriculum Development Lab: Unplugged Activity Handed Out"
+      - dtitle: "Unplugged Activity Handed Out"
         dlink: "Labs/Unplugged"
         points: 10
         submission_types: "written"
@@ -404,14 +404,14 @@ schedule:
         points: 100
         submission_types: "written"
         rubricpath: "_pages/Projects/project-technicalproject.md"
-      - dtitle: "Written Assignment: CS4All and UDL Handed Out"
+      - dtitle: "Informal Writing: CS4All and UDL Handed Out"
         dlink: "Assignments/CS4AllUDL"
         points: 100
         submission_types: "written"
         rubricpath: "_pages/Assignments/assignment-cs4alludl.md"
   - week: "8"
     date: "1"
-    title: "CS4All and UDL: Multiple Means of Action and Expression"
+    title: "CS4All and UDL"
     deliverables:
       - dtitle: "Service Learning Classroom Project: Project Handed Out"
         dlink: "Projects/ServiceLearning"
@@ -422,19 +422,19 @@ schedule:
     date: "0"
     title: "CS4All and UDL: Multiple Means of Engagement"
     deliverables:
-      - dtitle: "Curriculum Development Lab: Unplugged Activity Due"
+      - dtitle: "Unplugged Activity Due"
         dlink: "Labs/Unplugged"
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Labs/lab-unplugged.md"
-      - dtitle: "Written Assignment: CS4All and UDL First Draft Due"
+      - dtitle: "Informal Writing: CS4All and UDL First Draft Due"
         dlink: "Assignments/CS4AllUDL"
         points: 9
         rubricpath: "_pages/Assignments/assignment-cs4alludl.md"
         rubricsection: first_draft
   - week: "9"
     date: "1"
-    title: "Learning by Discovery: Process Oriented Guided Inquiry Learning in Computer Science (CS-POGIL)"
+    title: "POGIL in Computer Science"
     link: "./Activities/POGIL"
     readings:
       - rtitle: "CS-POGIL"
@@ -445,14 +445,14 @@ schedule:
         rlink: false
   - week: "10"
     date: "0"
-    title: "Learning by Discovery: Process Oriented Guided Inquiry Learning in Computer Science (CS-POGIL)"
+    title: "POGIL in Computer Science"
     deliverables:
-      - dtitle: "Written Assignment: CS4All and UDL Due"
+      - dtitle: "Informal Writing: CS4All and UDL Due"
         dlink: "Assignments/CS4AllUDL"
         points: 100
         submission_types: "written"
         rubricpath: "_pages/Assignments/assignment-cs4alludl.md"
-      - dtitle: "Written Assignment: CS Across the Disciplines Handed Out"
+      - dtitle: "Informal Writing: CS Across the Disciplines Handed Out"
         dlink: "Assignments/UbiquitousCS"
         points: 100
         submission_types: "written"
@@ -462,7 +462,7 @@ schedule:
     title: "Computer Science Unit Design"
     link: "./Activities/CSUnitDesign"
     deliverables:
-      - dtitle: "Curriculum Development Lab: POGIL Activity Handed Out"
+      - dtitle: "POGIL Activity Handed Out"
         dlink: "Labs/POGIL"
         points: 10
         submission_types: "written"
@@ -476,7 +476,7 @@ schedule:
         rlink: "https://web.archive.org/web/20240912023826/https://blog.teachcomputing.org/tag/pedagogy/"
   - week: "11"
     date: "0"
-    title: "From Grades to Feedback: Formative and Summative Assessments"
+    title: "Formative and Summative Assessment"
     link: "./Activities/Feedback"
     readings:
       - rtitle: "Project TACTIC: Utilizing the Universal Design for Learning Framework in Computer Science Education"
@@ -500,12 +500,12 @@ schedule:
         submission_types: "written"
         rubricpath: "_pages/Projects/proj-servicelearning.md"
         rubricsection: first_draft
-      - dtitle: "Curriculum Development Lab: POGIL Activity Due"
+      - dtitle: "POGIL Activity Due"
         dlink: "Labs/POGIL"
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Labs/lab-pogil.md"
-      - dtitle: "Written Assignment: CS Across the Disciplines First Draft Due"
+      - dtitle: "Informal Writing: CS Across the Disciplines First Draft Due"
         dlink: "Assignments/UbiquitousCS"
         points: 9
         rubricpath: "_pages/Assignments/assignment-ubiquitouscs.md"
@@ -578,10 +578,10 @@ schedule:
         rlink: "https://k12cs.org/equity-in-computer-science-education/"
   - week: "14"
     date: "0"
-    title: "Emerging Topics: Teaching AI in K-12; Review and Workshop"
+    title: "Teaching AI in K-12"
     link: "./Activities/AIEducation"
     deliverables:
-      - dtitle: "Written Assignment: CS Across the Disciplines Due"
+      - dtitle: "Informal Writing: CS Across the Disciplines Due"
         dlink: "Assignments/UbiquitousCS"
         points: 100
         submission_types: "written"
@@ -593,7 +593,7 @@ schedule:
         rlink: "http://tsl.mit.edu/ai-guidebook"
   - week: "14"
     date: "1"
-    title: "Emerging Topics: Teaching Data Science; Review and Workshop"
+    title: "Teaching Data Science"
     link: "./Activities/DataScienceEducation"
     deliverables:
       - dtitle: "Service Learning Classroom Project: Project Due"
