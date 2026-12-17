@@ -146,3 +146,14 @@ For this assignment, you will design an unplugged or kinesthetic activity to tea
    - Challenges you faced and how you overcame them
    - How you might improve the activity in the future
    - The importance of incorporating kinesthetic learning in computer science
+
+## What to Turn In
+
+Submit your lesson plan and activity in Canvas, each as a PDF or Word file, with your name or pseudonym in the file name:
+
+1. The lesson plan, named `unplugged-plan-<lastname>`, with the objectives, the step-by-step instructions and the standards explanation.
+2. The activity description with any printable materials, named `unplugged-activity-<lastname>`, and your reflection (in the plan or as `unplugged-reflection-<lastname>`).
+3. Cite the sources of any outside activity you adapted.
+4. Optional: one ZIP named `unplugged-supplemental-<lastname>.zip` with supplemental materials.
+
+Use the same title for the activity in every document. Do not submit earlier drafts or system files.

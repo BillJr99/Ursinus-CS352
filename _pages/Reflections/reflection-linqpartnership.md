@@ -123,3 +123,14 @@ With your EDUC-350W partner(s), co-author **one shared paragraph** describing a 
 ## Looking Ahead
 
 Close your reflection with one commitment: a specific practice from your partner's discipline that you intend to carry into your own future classroom, project team, or workplace, and how you will know whether you are actually doing it.
+
+## What to Turn In
+
+Submit one written reflection of about 2 pages in Canvas, as a PDF or Word file, named `linq-reflection-<lastname>.pdf` (or `.docx`). Use your pseudonym in place of your last name if you chose one.
+
+1. Your name, the names of your EDUC-350W partner(s), and the dates of any joint sessions or observations you refer to.
+2. Your answers to at least four of the guided prompts, with the prompt numbers shown.
+3. The joint paragraph, identical in each partner's submission, with all contributors named.
+4. Your closing commitment from Looking Ahead.
+
+Each partner submits their own copy. Do not submit separate files for each part.

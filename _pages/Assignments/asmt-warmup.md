@@ -12,7 +12,7 @@ info:
   chatname: "Microsoft Teams"
   submission: "Submit this assignment in Canvas: your survey answers, your answers to the syllabus questions, and the Syllabus Quiz. There is no need to write up any documentation. You may also message me on Microsoft Teams if you have a question or want to say hello, but that is optional."
   vpn: false
-  points: 10
+  points: 15
   rubric:
   - weight: 14
     description: Personal survey, questions 1 to 9 answered
@@ -175,3 +175,15 @@ Take the Syllabus Quiz in Canvas.  It is built from this course's syllabus, so r
     - b) No. Nothing is accepted then, even with a late penalty or an accommodation
     - c) Yes, if I email the instructor first
     - d) Only during final exams week, not after it
+
+## What to Turn In
+
+Submit everything in one Canvas submission for this assignment, and take the Syllabus Quiz in Canvas.
+
+1. Your survey answers, numbered 1 to 12 to match the questions, in a section labeled "Survey".
+2. Your headshot as an image file attached to the submission, named with your name or pseudonym (for example `firstname_lastname.jpg`), not a default camera name.
+3. Your syllabus answers, numbered 1 to 10, in a second section labeled "Syllabus".
+4. Your completed Syllabus Quiz in Canvas.
+5. Your introduction post on the Canvas Introductions discussion forum. You post this in the forum; you do not attach it.
+
+The office hours poll is not graded and is not part of the submission. Do not attach other files, a second headshot, or personal information that no question asked for.

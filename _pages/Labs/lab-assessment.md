@@ -121,6 +121,15 @@ For this assignment, you will develop a comprehensive assessment plan for your c
 
 You should have at least one rubric or contract grading specification for each assessment you plan.  Your assessments should cover all of your learning objectives.  You should have at least one rubric and at least one contract specification.
 
-## Submission
+## What to Turn In
+
+Submit your entire assessment plan as a single report document.
+
+1. Upload it to Canvas as one PDF or Word file named `assessment-plan-<lastname>.pdf` (or `.docx`). Use your pseudonym in place of your last name if you chose one.
+2. Put your name, the lesson topic and the numbered learning objectives at the top. Number the objectives the same way each time you mention them.
+3. Include the formative assessments, the summative assessment plan, at least one rubric and at least one contract grading specification, each under its own heading.
+4. Add a short note on how each rubric or contract maps to your objectives.
+
+Do not submit separate files for the pieces or earlier drafts.
 
 Submit your entire assessment plan as a single report document.

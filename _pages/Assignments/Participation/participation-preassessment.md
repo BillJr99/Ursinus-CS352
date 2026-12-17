@@ -89,4 +89,14 @@ At the pre-assessment stage, you should consider and discuss the ways in which y
 
 Please refer to the [Self-Assessment](./SelfAssessment) that you will complete later to get a better idea of the reflections you'll be doing.
 
+## What to Turn In
+
+Submit one document in Canvas, as a PDF or Word file, named `participation-pre-<lastname>.pdf` (or `.docx`). Use your pseudonym in place of your last name if you chose one.
+
+1. Your name and the date at the top.
+2. Clear headings for the ways you are comfortable contributing, the areas you want to emphasize, and the area you want to develop.
+3. No grade is needed at this stage.
+
+Do not attach other files.
+
 [^1]: This evaluation is adapted heavily from materials provided courtesy of Dr. Abby Kluchin

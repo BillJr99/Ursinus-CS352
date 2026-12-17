@@ -114,3 +114,12 @@ Each student will be assigned a few presentations to take careful notes about.  
 2. What was one thing that the group you observed did particularly well?
 3. What did you learn or find most inspiring about the presentation?
 4. What is one way that the group could revise their presentation to be more effective?
+
+## What to Turn In
+
+Submit one document in Canvas, as a PDF or Word file, named `lightning-talk-ubd-reflection-<lastname>.pdf` (or `.docx`). Use your pseudonym in place of your last name if you chose one.
+
+1. Your feedback on each talk assigned to you, about one page in all, with the names of the students presenting on each talk.
+2. Your answers to the questions the groups raised, labeled by group. These answers go in this reflection.
+
+Do not submit separate files for each part or earlier drafts.

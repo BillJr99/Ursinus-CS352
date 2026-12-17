@@ -166,3 +166,14 @@ You will give your revised lightning talk, but in this report, you will describe
 - **Apply UbD Principles**: Discuss how you can apply the principles of UbD and Backward Design to enhance your lightning talk.
 - **Reflect on the Video**: Reflect on the insights and implications of the video by Grant Wiggins for computer science education.
 - **Write the Report**: Compile your discussion and reflections into a comprehensive written report.  In addition, revise and submit your lightning talk materials.
+
+## What to Turn In
+
+Submit one ZIP file in Canvas. The first draft and the final version go to the same Canvas assignment on their own due dates.
+
+1. The written report as a PDF, named `framing-ubd-report-<lastname>.pdf`, with a title, your name and the date, and your citations in one style.
+2. Your revised lightning talk materials (for example the slides and your outline), with file names that include `framing-ubd` and your last name.
+3. A short note (a `README.txt` or a paragraph in the report) that says how to open each file in the ZIP.
+4. Name the ZIP `framing-ubd-<lastname>.zip`. Use your pseudonym in place of your last name if you chose one.
+
+Do not include earlier drafts next to the final version, or temporary or system files.

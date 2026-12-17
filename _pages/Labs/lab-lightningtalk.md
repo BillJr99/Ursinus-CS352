@@ -127,6 +127,17 @@ Here are a few recommendations to help you plan your presentation:
 3. Have a goal in mind.  What are the couple of big ideas you want your class to take away from the experience?  Write those down, and focus on them.  You have precious little time to share with your class, so pick just a few things to get across and try to drive those.
 4. Plan for success: how will you know that your students understood your concept and presentation?
 
+## What to Turn In
+
+Each student submits an individual write-up, even though your group builds one unified plan and presents together. Upload to Canvas:
+
+1. Your individual write-up as one PDF or Word file named `lightning-talk-<lastname>.pdf` (or `.docx`). It holds your title, your name and your group members' names, the couple of big ideas you want the class to take away, your outline with the time budget in minutes, and your take-home question.
+2. Your presentation materials, such as the slides, named `lightning-talk-slides-<group name or lastname>`, and any outside resources you cite listed in the write-up. One group member may upload the shared slides, and every member names the slides in the write-up.
+
+Answers to the questions your peers raise do not go in this lab. You include them in the reflection that follows this lab.
+
+Do not submit earlier drafts, temporary files or large files that you do not need.
+
 ## Looking Ahead
 
 Pay particular attention to the presentations of your peers!  You will be asked to reflect upon each of them as follows:

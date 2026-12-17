@@ -167,3 +167,12 @@ In a written report, address the following:
 - Discussion of how UDL and CS4All principles align, and could be integrated into a CS lesson plan.
 - Concrete examples of how you could apply these principles to make your own CS lesson plan more accessible, engaging, and equitable.
 - Properly cite at least 5 sources on UDL and CS4All in your report.
+
+## What to Turn In
+
+Submit your work in Canvas. The first draft and the final version go to the same Canvas assignment on their own due dates.
+
+1. One written report as a single PDF, named `cs4all-udl-<lastname>.pdf` (use your pseudonym in place of your last name if you chose one).
+2. Your name and the date at the top, headings for each part listed under Instructions, in-text citations, and a reference list with at least 5 sources.
+
+Do not submit notes, earlier drafts next to the final version, or temporary files.

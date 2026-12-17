@@ -179,6 +179,19 @@ In this assignment, you will propose and complete a computing hackathon project 
 5. **Create a Presentation**: Develop a presentation to teach the design and implementation of your project.
 6. **Present to the Class**: Present your project and teaching materials to the class.
 
+## What to Turn In
+
+Submit your project in Canvas. Your team submits one project, and one team member uploads it for the team with every member named.
+
+1. One ZIP named `<teamname>_<projectname>.zip` with a folder of the same name inside it.
+2. The implementation: your code, wiring diagrams or data.
+3. A README that gives the setup, how to build and run the project, the parts and wiring or install steps, and credits for outside resources.
+4. The presentation you used to teach the project, named with the same project name.
+5. A report with your approved proposal and each member's individual reflection, named by author.
+6. The link to the public place where you shared the project, such as a website or a GitHub repository.
+
+Do not include build output, compiled files, editor or system files, virtual environments, large data or video you do not need, or keys and passwords. If your project lives in a repository, add a `.gitignore` for those files.
+
 ## Evaluation
 Your project and presentation will be evaluated based on the design, implementation, educational value, teamwork, and project management. Please refer to the rubric for specific criteria.
 

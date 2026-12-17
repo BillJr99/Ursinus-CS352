@@ -103,4 +103,14 @@ During each self-assessment, you should evaluate and provide a grade on your per
 
 The grade you assign should be based on your ability to speak to the considerations above and in your pre-assessment.  The grade you assign will be the grade recorded for these activities unless there is a significant disparity between the assessment and your observed classroom performance.  To do this honestly, and not overly harshly, consider your evaluation from a third-person perspective: how might you evaluate yourself if you observed your activities and behaviors from another's perspective?  Have you contributed to the class in ways that has enhanced someone else's learning experience?  Have you engaged with others in ways that has enhanced your own learning experience?
 
+## What to Turn In
+
+Submit one document in Canvas, as a PDF or Word file, named `participation-self-<lastname>.pdf` (or `.docx`). Use your pseudonym in place of your last name if you chose one.
+
+1. Your name and the date at the top.
+2. A grade for your performance, out of the points given on this page, and the total.
+3. A heading for each area you named in your pre-assessment, with your evidence for each claim.
+
+Do not attach other files.
+
 [^1]: This evaluation is adapted heavily from materials provided courtesy of Dr. Abby Kluchin

@@ -117,6 +117,15 @@ In this assignment, you will develop a lesson plan that integrates social emotio
 - **Resources**: Provide resources and tools that students can use to explore ASCII encoding, such as ASCII tables or online encoding tools.
 - **Reflection**: Encourage students to reflect on their learning experience, both in terms of the computer science content and the SEL skills developed.
 
+## What to Turn In
+
+Submit one document for your lesson plan, and any supplemental materials, in Canvas.
+
+1. One lesson plan as a PDF or Word file named `sel-lesson-<lastname>.pdf` (or `.docx`). Use your pseudonym in place of your last name if you chose one. It holds the objectives, the activities, the assessment and your reflection under labeled headings, with your sources and resources linked.
+2. Optional: one ZIP named `sel-supplemental-<lastname>.zip` with supplemental materials such as an ASCII table or handouts.
+
+Do not submit earlier drafts or system files.
+
 ## Examples
 The following are a few examples of how SEL might be incorporated into various computing topics:
 

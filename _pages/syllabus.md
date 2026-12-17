@@ -182,6 +182,7 @@ schedule:
       - dtitle: "Written Assignment: Warmup Handed Out"
         dlink: "Assignments/Warmup"
         points: 15
+        rubricpath: "_pages/Assignments/asmt-warmup.md"
     readings:
       - rtitle: "Hello World: The Big Book of Computing Pedagogy"
         rlink: "https://magazines-static.raspberrypi.org/books/full_pdfs/000/000/043/original/Hello_World_The_Big_Book_of_Pedagogy.pdf?1653380723"
@@ -194,6 +195,7 @@ schedule:
         dlink: "Labs/CodeOrgLightningTalk"
         points: 10
         submission_types: "written"
+        rubricpath: "_pages/Labs/lab-codeorglightningtalk.md"
     readings:
       - rtitle: "CSTA Standards for CS Teachers"
         rlink: "https://web.archive.org/web/20230610065530/https://csteachers.org/page/standards-for-cs-teachers"
@@ -219,18 +221,22 @@ schedule:
       - dtitle: "Written Assignment: Warmup Due"
         dlink: "Assignments/Warmup"
         points: 15
+        rubricpath: "_pages/Assignments/asmt-warmup.md"
       - dtitle: "Curriculum Development Lab: Lightning Talk Handed Out"
         dlink: "Labs/LightningTalk"
         points: 10
         submission_types: "written"
+        rubricpath: "_pages/Labs/lab-lightningtalk.md"
       - dtitle: "Curriculum Development Lab: code.org Lightning Talk Due"
         dlink: "Labs/CodeOrgLightningTalk"
         points: 10
         submission_types: "written"
+        rubricpath: "_pages/Labs/lab-codeorglightningtalk.md"
       - dtitle: "Reflection: code.org Lightning Talk Reflection Handed Out"
         dlink: "Reflections/CodeOrgLightningTalk"
         points: 10
         submission_types: "written"
+        rubricpath: "_pages/Reflections/reflection-codeorglightningtalk.md"
   - week: "2"
     date: "0"
     title: "Pedagogy Background: Understanding by Design and Backwards Design"
@@ -239,6 +245,7 @@ schedule:
         dlink: "Reflections/CodeOrgLightningTalk"
         points: 10
         submission_types: "written"
+        rubricpath: "_pages/Reflections/reflection-codeorglightningtalk.md"
     readings:
       - rtitle: "Bloom's Taxonomy"
         rlink: "https://cft.vanderbilt.edu/guides-sub-pages/blooms-taxonomy/"
@@ -268,10 +275,12 @@ schedule:
       - dtitle: "Curriculum Development Lab: Lightning Talk Due"
         dlink: "Labs/LightningTalk"
         points: 10
+        rubricpath: "_pages/Labs/lab-lightningtalk.md"
       - dtitle: "Reflection: Lightning Talk Reflection Handed Out"
         dlink: "Reflections/LightningTalk"
         points: 10
         submission_types: "written"
+        rubricpath: "_pages/Reflections/reflection-lightningtalk.md"
       - dtitle: "Curriculum Development Lab: UbD Lesson Plan Handed Out"
         dlink: "Labs/UbDLessonPlan"
         points: 10
@@ -307,6 +316,7 @@ schedule:
         dlink: "Reflections/LightningTalk"
         points: 10
         submission_types: "written"
+        rubricpath: "_pages/Reflections/reflection-lightningtalk.md"
     readings:
       - rtitle: "Big Book of Pedagogy - Go Unplugged"
         rlink: false
@@ -393,6 +403,7 @@ schedule:
         dlink: "Projects/TechnicalProject"
         points: 100
         submission_types: "written"
+        rubricpath: "_pages/Projects/project-technicalproject.md"
       - dtitle: "Written Assignment: CS4All and UDL Handed Out"
         dlink: "Assignments/CS4AllUDL"
         points: 100
@@ -406,6 +417,7 @@ schedule:
         dlink: "Projects/ServiceLearning"
         points: 100
         submission_types: "written"
+        rubricpath: "_pages/Projects/proj-servicelearning.md"
   - week: "9"
     date: "0"
     title: "CS4All and UDL: Multiple Means of Engagement"
@@ -486,6 +498,8 @@ schedule:
         dlink: "Projects/ServiceLearning"
         points: 100
         submission_types: "written"
+        rubricpath: "_pages/Projects/proj-servicelearning.md"
+        rubricsection: first_draft
       - dtitle: "Curriculum Development Lab: POGIL Activity Due"
         dlink: "Labs/POGIL"
         points: 10
@@ -516,6 +530,7 @@ schedule:
         dlink: "Reflections/PeerReviewAssessment"
         points: 10
         submission_types: "written"
+        rubricpath: "_pages/Reflections/reflection-peerreviewassessment.md"
     readings:
       - rtitle: "Fundamentals of SEL"
         rlink: "https://casel.org/fundamentals-of-sel/"
@@ -529,6 +544,7 @@ schedule:
         dlink: "Projects/TechnicalProject"
         points: 100
         submission_types: "written"
+        rubricpath: "_pages/Projects/project-technicalproject.md"
     readings:
       - rtitle: "Make Computational Thinking a Social-Emotional Learning Experience"
         rlink: "https://equip.learning.com/computational-thinking-social-emotional-learning"
@@ -543,10 +559,12 @@ schedule:
         dlink: "Reflections/PeerReviewAssessment"
         points: 10
         submission_types: "written"
+        rubricpath: "_pages/Reflections/reflection-peerreviewassessment.md"
       - dtitle: "Reflection: LINQ Partnership with EDUC-350W Handed Out"
         dlink: "Reflections/LINQPartnership"
         points: 10
         submission_types: "written"
+        rubricpath: "_pages/Reflections/reflection-linqpartnership.md"
     readings:
       - rtitle: "Engaging Equity Pedagogies in Computer Science Learning Environments (Madkins, Howard, and Freed)"
         rlink: "https://pdfs.semanticscholar.org/a791/7bf4da958c3968ed95e79fdc602503eddbf6.pdf"
@@ -582,10 +600,12 @@ schedule:
         dlink: "Projects/ServiceLearning"
         points: 100
         submission_types: "written"
+        rubricpath: "_pages/Projects/proj-servicelearning.md"
       - dtitle: "Reflection: LINQ Partnership with EDUC-350W Due"
         dlink: "Reflections/LINQPartnership"
         points: 10
         submission_types: "written"
+        rubricpath: "_pages/Reflections/reflection-linqpartnership.md"
     readings:
       - rtitle: "CODAP: Common Online Data Analysis Platform"
         rlink: "https://codap.concord.org/"

@@ -252,6 +252,19 @@ Finally, you will present a summary of your project to our class, and summarize 
 ## Unit and Lesson Activities
 
 Your final report will include the complete unit and lesson activities you developed throughout the semester.  Consider this your portfolio!  I encourage you to publish this publicly.  Your design should include a unit of at least 3 lessons that includes (and discusses explicitly) several of the 12 pedagogical principles of computing, along with formative and summative assessments that span Bloom's taxonomy, and whose lesson activities differentiate instruction using scaffolding of multiple entry points according to UDL principles.
+## What to Turn In
+
+Submit one ZIP of documents in Canvas. The first draft and the final version go to the same Canvas assignment on their own due dates, so say in your README which stage you are submitting.
+
+1. One ZIP named `servicelearning-<project title>-<team members' last names>.zip`. One member of the team uploads it for the group.
+2. A `README` or cover page with the names of every team member, a table of contents, and the explanation that lets someone outside your group use or extend the unit.
+3. The final report (the second draft or beyond for the final submission), the full unit and lesson activities (at least 3 lessons, numbered in order), and the assessments.
+4. The approved proposal, and each member's individual reflection, named by author.
+5. The class presentation, and the public link if you published your materials.
+6. Citations for your sources and standards.
+
+Do not include earlier drafts next to the final version, or system files and temporary files. If you also keep your work in a repository, add a `.gitignore` so build output and editor files stay out of what you submit.
+
 ## Field Experience Logistics: Visiting Partner Schools
 
 Your K-12 presentation involves visiting an external school, and a professional visit takes preparation.  This section is your logistics guide; treat it as a checklist to begin **several weeks before** your planned visit, because clearances take time to process.

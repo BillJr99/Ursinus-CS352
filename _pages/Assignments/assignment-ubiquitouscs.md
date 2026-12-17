@@ -148,3 +148,12 @@ This idea is not without risk.  It is possible that the treatment of computing i
 In this article, you will explore these potential issues by reading and synthesizing relevant literature.  The [article](https://dl.acm.org/doi/10.1145/3287324.3287469) by Pollock *et al*, and its references, are a useful (but not exhaustive) place to begin.  You should identify both the opportunities and risks to this approach, and where risks exist, comment upon ways to mitigate them.  For example, how might we create a more supportive environment to teach computing as a ubiquitous skill?  What resources might we share to facilitate the ubiquitous teaching of computing?  Learn about the strengths and weaknesses, and envision the possibilities based upon your conclusions.
 
 Cite your sources using a consistent citation standard format (such as APA, MLA, *etc*).  There is not a set limit upon the number of pages or the number of references you cite; however, a thorough treatment of the question is expected.  Follow the guidance afforded by the references you consult (including [Pollock](https://dl.acm.org/doi/10.1145/3287324.3287469)). 
+
+## What to Turn In
+
+Submit one PDF article in Canvas. The first draft and the final version go to the same Canvas assignment on their own due dates.
+
+1. One PDF named `cs-across-disciplines-<lastname>.pdf` (use your pseudonym in place of your last name if you chose one).
+2. The PDF holds the whole article: a title that states your question, an abstract, an introduction, the body, a conclusion, and a reference list in one citation style (such as APA or MLA), with in-text citations.
+
+Do not submit separate files for the references or earlier drafts.

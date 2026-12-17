@@ -152,3 +152,14 @@ Choose a computing concept you want students to learn. Consider abstraction, alg
    - Challenges faced and how you overcame them
    - How you could improve the activity in the future
    - The value of collaborative inquiry in CS education
+
+## What to Turn In
+
+Submit three documents in Canvas, each as a PDF or Word file, with your name or pseudonym in the file name:
+
+1. The activity, named `pogil-activity-<lastname>`.
+2. The facilitator's guide, named `pogil-guide-<lastname>`, with the learning objectives and the standards named.
+3. Your reflection, named `pogil-reflection-<lastname>`, with your sources cited.
+4. Optional: one ZIP named `pogil-supplemental-<lastname>.zip` with any supplemental materials, and a line in the guide that says how each file is used.
+
+Do not submit earlier drafts or system files.

@@ -113,6 +113,16 @@ In this assignment, you will engage in a peer review process to assess a fellow 
 2. "What areas of the lesson plan could be improved?"
 3. "How would you apply the feedback you provided in your own teaching?"
 
+## What to Turn In
+
+Submit your reviews in Canvas.
+
+1. One review document for each lesson plan assigned to you (about three), as a PDF or Word file named `peer-review-<plan author or number>-<lastname>.pdf` (or `.docx`). Your name goes in the file name only, because the review is shared anonymously.
+2. Each review says which plan it covers, answers the questions on this page, and shows the criteria from the class rubric that you used for each score.
+3. Your reflection on the peer review process, as a section at the end of your last review or as its own document named `peer-review-reflection-<lastname>`.
+
+Do not submit earlier drafts or the plans you reviewed.
+
 ## Evaluation
 Your review will be shared anonymously with your paired student.  Each student will review approximately three lesson plans.  Your review will be evaluated based on the quality of your analysis, the depth of your insights, and the constructiveness of your feedback. Please refer to the rubric for specific criteria.
 

@@ -153,7 +153,14 @@ Select either your lightning talk topic or a new topic of your choice. Ensure th
 ### Complete the UbD Template:
 Utilize the [Understanding by Design template](https://cft.vanderbilt.edu/wp-content/uploads/sites/59/Backward-Design-Template-with-Descriptions.docx) (shown below) to organize and structure your lesson plan. Include all the necessary components in each stage, such as learning goals, essential questions, assessments, instructional strategies, and materials.
 
-### Submission:
+## What to Turn In
+
+Submit your completed UbD lesson plan in Canvas.
+
+1. One document, as a PDF or Word file, named `ubd-lesson-plan-<lastname>.pdf` (or `.docx`). Use your pseudonym in place of your last name if you chose one. It holds the Understanding by Design template filled in for Stage 1, Stage 2 and Stage 3, with the lesson title in the template and any sources named.
+2. Optional: one ZIP named `ubd-supplemental-<lastname>.zip` with supplemental materials, and a note in the plan that says how each file is used.
+
+Do not submit earlier drafts or system files.
 Submit your completed UbD lesson plan.
 
 
