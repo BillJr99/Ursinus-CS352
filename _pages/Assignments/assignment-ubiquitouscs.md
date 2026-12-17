@@ -48,7 +48,7 @@ info:
     preemerging: No research question, or a statement of opinion that research cannot answer.
     beginning: A question is posed in a one-sided way, so the answer is trivially yes or no.
     progressing: A reasonable, answerable research question about teaching and learning CS across the disciplines.
-    proficient: A comprehensive question that covers using CS material in non-CS classrooms, inclusive pedagogy, and the risks and opportunities.
+    proficient: A question that covers using CS material in non-CS classrooms, inclusive pedagogy, and the risks and opportunities.
   - weight: 7
     description: Thesis statement
     preemerging: No thesis statement.

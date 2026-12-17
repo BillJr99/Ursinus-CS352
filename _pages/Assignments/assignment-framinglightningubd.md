@@ -72,7 +72,7 @@ info:
     description: Reflection on the Wiggins video
     preemerging: Little or no reflection on the Grant Wiggins video (Part 1 and Part 2).
     beginning: A basic summary of the video, with no link to your own learning experience.
-    progressing: A thoughtful reflection that connects the video to your own learning experience or teaching ideals, with some gaps in depth.
+    progressing: A reflection that connects the video to your own learning experience or teaching ideals, with some gaps in depth.
     proficient: A deep reflection that names specific ideas from the video, ties them to a teacher you remember (or would have wanted), and states what they mean for computer science education.
   - weight: 10
     description: Revision of the lightning talk and description of the change
