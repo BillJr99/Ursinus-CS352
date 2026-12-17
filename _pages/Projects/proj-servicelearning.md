@@ -204,7 +204,7 @@ tags:
   
 ---
 
-In this project, you will propose a topic of your choosing and a group of at least 2 and up to 4 total members.  The project must be approved by the instructor before it may commence, but the topic is entirely up to you.  
+In this project, you will propose a topic of your choosing and a group of at least 1 and up to 2 total members.  The project must be approved by the instructor before it may commence, but the topic is entirely up to you.  
 
 This open-ended project aims to give you space to explore computing and its applications in a context that you're passionate about.  The full capability of computing to benefit others is realized when it is applied to domains of human need.  We will focus on ideas that can be carried out in a K-12 classroom or in a K-12 extracurricular activity (such as a club event or hackathon).  A theme of this project is to expand your view of computing and its capabilities in service to others.  There are perhaps endless ways of doing this.  Here are some examples:
 
