@@ -12,32 +12,6 @@ info:
     - Understand the principles of Understanding by Design (UbD)
     - Develop a lesson plan using the UbD framework
 
-  rubric:
-  - weight: 25
-    description: Application of UbD Principles and Backward Design
-    preemerging: Does not apply the stages of Backward Design in the lesson plan.
-    beginning: Merges or skips at least one stage of Backward Design in the UbD lesson plan.
-    progressing: Applies all three stages of Backward Design at a superficial level of detail and connectivity.
-    proficient: Effectively applies the three stages of Backward Design to the lesson plan.
-  - weight: 25
-    description: Identification of Desired Results
-    preemerging: Lacks clarity in defining learning goals, objectives, and essential questions; fails to identify key knowledge and skills.
-    beginning: Defines basic learning goals and objectives but lacks depth in essential questions and identification of key knowledge and skills.
-    progressing: Clearly defines learning goals, objectives, and essential questions; identifies key knowledge and skills with some effectiveness.
-    proficient: Articulates well-defined learning goals, objectives, and essential questions; thoroughly identifies key knowledge and skills.
-  - weight: 25
-    description: Determination of Acceptable Evidence
-    preemerging: Fails to identify appropriate assessments or evidence; lacks clear criteria for evaluating performance.
-    beginning: Identifies basic assessments or evidence but lacks clear and specific criteria for evaluating performance.
-    progressing: Chooses appropriate assessments or evidence and defines clear criteria for evaluating performance with some effectiveness.
-    proficient: Selects well-suited assessments or evidence and defines clear, specific, and thoughtful criteria for evaluating performance.
-  - weight: 25
-    description: Design of Learning Experiences
-    preemerging: Lacks coherence in the design of instructional strategies, activities, and materials; fails to incorporate differentiation strategies.
-    beginning: Designs basic instructional strategies, activities, and materials but lacks depth in differentiation strategies.
-    progressing: Develops effective instructional strategies, activities, and materials; incorporates differentiation strategies with some effectiveness.
-    proficient: Designs comprehensive and engaging instructional strategies, activities, and materials; skillfully incorporates differentiation strategies.
-    
   readings:
     - rlink: "https://cft.vanderbilt.edu/guides-sub-pages/understanding-by-design/"
       rtitle: "Understanding by Design Framework"
@@ -48,6 +22,103 @@ info:
     - "How does the UbD framework guide the lesson planning process?"
     - "What are the key components of a lesson plan developed using UbD?"
     - "How can the UbD framework be applied to a specific computing lesson concept?"
+  rubric:
+  - weight: 9
+    description: Topic chosen and suitable
+    preemerging: No topic is stated, or it is too broad to fit one lesson.
+    beginning: A topic is stated but it is not a computing concept or does not fit a lesson.
+    progressing: A topic (your lightning talk topic or a new one) is stated and fits a lesson, with scope left a little loose.
+    proficient: A computing topic (your lightning talk topic or a new one) is stated and is scoped to fit the lesson.
+  - weight: 10
+    description: 'Stage 1: learning goals and objectives'
+    preemerging: No goals or objectives, or they do not say what students will know or do.
+    beginning: Goals are listed but are vague, or objectives are missing.
+    progressing: Clear goals and objectives that say what students will know, understand and do.
+    proficient: Established goals and measurable objectives that say what students will know, understand and be able to do, including transfer.
+  - weight: 8
+    description: 'Stage 1: essential questions and understandings'
+    preemerging: No essential questions.
+    beginning: Questions are listed but are closed, or no understandings are given.
+    progressing: Essential questions that invite inquiry, with understandings that match them.
+    proficient: Provocative essential questions that frame the lesson and can be answered if the goals are met, plus matching understandings.
+  - weight: 8
+    description: 'Stage 1: key knowledge and skills'
+    preemerging: Knowledge and skills are not identified.
+    beginning: Knowledge or skills are named but not both.
+    progressing: Both knowledge (students will know) and skills (students will be skilled at) are identified.
+    proficient: Specific knowledge and skills are identified and linked to the goals.
+  - weight: 11
+    description: 'Stage 2: assessments and evidence'
+    preemerging: No assessments or evidence.
+    beginning: One assessment, with no link to the goals.
+    progressing: A performance task and other evidence, with formative and summative methods named.
+    proficient: A performance task and other evidence (formative and summative, with self-assessment or reflection) that each tie to a stated goal.
+  - weight: 6
+    description: 'Stage 2: evaluation criteria'
+    preemerging: No criteria for judging student work.
+    beginning: Criteria are vague (for example good work).
+    progressing: Criteria are listed for the performance task.
+    proficient: Clear criteria describe what student work at each level looks like for each assessment.
+  - weight: 11
+    description: 'Stage 3: learning activities, strategies and materials'
+    preemerging: No learning activities.
+    beginning: Activities are listed with no steps, timing or materials.
+    progressing: Activities, strategies and materials are described and fit the goals, with some gaps in order or timing.
+    proficient: A sequence of activities with steps, timing, strategies and materials that lead students to meet the Stage 2 criteria.
+  - weight: 5
+    description: Differentiation strategies
+    preemerging: No differentiation.
+    beginning: One general sentence about helping all learners.
+    progressing: Some specific ways to adjust for different learners.
+    proficient: Specific differentiation strategies for different needs, tied to activities in the plan.
+  - weight: 5
+    description: Alignment of the three stages
+    preemerging: The three stages do not connect.
+    beginning: Two stages connect and one does not.
+    progressing: All three stages are connected, with a few weak links.
+    proficient: Every activity and assessment traces back to a Stage 1 goal, showing backward design.
+  - weight: 5
+    description: Submitted on time
+    preemerging: Submitted 6 to 10 days late, or only part of the work was in by then. Canvas closes the item 10 days after the due date (or on the last class day), and nothing is accepted in finals week.
+    beginning: Submitted 2 to 5 days late, so a 20 to 50 percent late penalty applies (10 percent per day).
+    progressing: Submitted 1 day late, so a 10 percent late penalty applies.
+    proficient: Everything was submitted by the due date and time.
+  - weight: 4
+    description: Submission logistics
+    preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
+    beginning: 'Several problems: the work arrived in pieces or more than one submission, the file type is not the one requested, or links need a permission change before they open.'
+    progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
+    proficient: Submitted once, in the place and method this page asks for (Canvas, as one document for the UbD structured activity, with an optional ZIP of supplemental materials). Every file opens and every link works.
+  - weight: 4
+    description: Documentation
+    preemerging: 'Little or no documentation. Most of these are missing: the UbD template filled in for all three stages, any sources named, and a note on how each supplemental file is used.'
+    beginning: 'Documentation is thin. Two or three of these are missing or only partly there: the UbD template filled in for all three stages, any sources named, and a note on how each supplemental file is used.'
+    progressing: 'Documentation is mostly there. One of these is missing or unclear: the UbD template filled in for all three stages, any sources named, and a note on how each supplemental file is used.'
+    proficient: 'Includes all of these, so a reader can follow the work without asking you anything: the UbD template filled in for all three stages, any sources named, and a note on how each supplemental file is used.'
+  - weight: 4
+    description: All required files included
+    preemerging: 'Most of the required items are missing. Only one of them is present: the completed UbD lesson plan document (Stage 1, Stage 2 and Stage 3), plus any supplemental materials in a ZIP.'
+    beginning: 'One main item is missing, empty or only a placeholder. The required items are: the completed UbD lesson plan document (Stage 1, Stage 2 and Stage 3), plus any supplemental materials in a ZIP.'
+    progressing: 'All main items are present. One minor item is missing, such as a supplemental file or a reference list. The required items are: the completed UbD lesson plan document (Stage 1, Stage 2 and Stage 3), plus any supplemental materials in a ZIP.'
+    proficient: 'Every required item is present and opens: the completed UbD lesson plan document (Stage 1, Stage 2 and Stage 3), plus any supplemental materials in a ZIP.'
+  - weight: 3
+    description: Nothing extraneous
+    preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (the blank template text left in, a copy of the Vanderbilt guide, unrelated lesson files, or system files).'
+    beginning: 'Several extra files, or an old draft submitted next to the final version. Problems to avoid: the blank template text left in, a copy of the Vanderbilt guide, unrelated lesson files, or system files.'
+    progressing: 'One extra file or one leftover, such as a duplicate copy or a temporary file. Problems to avoid: the blank template text left in, a copy of the Vanderbilt guide, unrelated lesson files, or system files.'
+    proficient: 'Only the required work is submitted. None of these appear: the blank template text left in, a copy of the Vanderbilt guide, unrelated lesson files, or system files.'
+  - weight: 4
+    description: Organization
+    preemerging: 'No clear order. The reader cannot tell where one part ends and the next begins. Expected: the template''s stages in order (Desired Results, Evidence and Assessment, Learning Plan), with every box filled in or marked not applicable.'
+    beginning: 'Some structure, but parts are out of order or inconsistently formatted. Expected: the template''s stages in order (Desired Results, Evidence and Assessment, Learning Plan), with every box filled in or marked not applicable.'
+    progressing: 'Clearly organized with a few lapses in order or formatting. Expected: the template''s stages in order (Desired Results, Evidence and Assessment, Learning Plan), with every box filled in or marked not applicable.'
+    proficient: 'Easy to navigate, in a logical order, with consistent formatting: the template''s stages in order (Desired Results, Evidence and Assessment, Learning Plan), with every box filled in or marked not applicable.'
+  - weight: 3
+    description: Naming
+    preemerging: 'Names do not identify the work or its author. Expected: a document name with the assignment name and your name or pseudonym (for example lastname_ubd_lesson_plan.docx) and the lesson title in the template.'
+    beginning: 'Names are vague or inconsistent (for example final2 or untitled). Expected: a document name with the assignment name and your name or pseudonym (for example lastname_ubd_lesson_plan.docx) and the lesson title in the template.'
+    progressing: 'Names are mostly clear with one or two lapses. Expected: a document name with the assignment name and your name or pseudonym (for example lastname_ubd_lesson_plan.docx) and the lesson title in the template.'
+    proficient: 'Names are clear and consistent, as expected: a document name with the assignment name and your name or pseudonym (for example lastname_ubd_lesson_plan.docx) and the lesson title in the template.'
 
 tags:
   - ubd

@@ -38,6 +38,166 @@ info:
     - "The first draft substantially describes progress toward the project's conclusion"
     d:
     - "Each member of the group makes meaningful contributions to the implementation of the project"
+  first_draft:
+    description: A short first draft, scored 1 to 3 in each category. Submit it by its due date and use the feedback in your final draft.
+    rubric:
+    - description: Message and contribution
+      one: The point of the project is not clear.
+      two: A point is present but needs to be sharper.
+      three: A clear message about how readers should change after reading it.
+    - description: Goals and approach
+      one: Goals are missing.
+      two: Goals are stated, with the approach thin.
+      three: Goals, rationale and approach are described, with progress toward the conclusion.
+    - description: Lessons and assessments drafted
+      one: Lessons are missing.
+      two: Some lessons or assessments are drafted.
+      three: Draft lessons and assessments are present with the 12 principles named.
+    - description: Submitted on time
+      one: Submitted after the due date, with a penalty applied.
+      two: Submitted by the due date but in several pieces or a second try.
+      three: Submitted once, by the due date and time.
+    - description: Documentation and sources
+      one: 'No sources, or sources named with no way to find them: a title with every member''s name, a reference list, and a list of the standards you plan to use.'
+      two: 'Some sources are listed in a consistent style, but at least one is incomplete or missing: a title with every member''s name, a reference list, and a list of the standards you plan to use.'
+      three: 'Every source is cited in one consistent style, and the draft includes: a title with every member''s name, a reference list, and a list of the standards you plan to use.'
+    - description: Files, organization and naming
+      one: A file is missing or will not open, parts are out of order, or the file name does not identify you and the assignment.
+      two: All the files open and the parts are in a workable order, with one lapse in layout or in the file name.
+      three: One clearly named file (or the files requested), no extra or old copies, headings in a logical order.
+  rubric:
+  - weight: 6
+    description: Proposal emailed and approved before the project began
+    preemerging: No proposal, or work began without approval.
+    beginning: A proposal was sent after the deadline or only some members sent it.
+    progressing: A proposal with names, a summary and each member's responsibilities was sent and approved, with a minor gap.
+    proficient: A text document with all member names, a summary and a breakdown of each person's responsibilities was sent by every member by the deadline, and approved by the instructor.
+  - weight: 4
+    description: Team formed as approved and each member contributes
+    preemerging: The team does not match the approved group, or one member did no work.
+    beginning: The team matches the approval but the work is uneven and not documented.
+    progressing: The team matches the approval and each member's contribution is described.
+    proficient: The team matches the approved group, and the report states each member's meaningful contribution.
+  - weight: 7
+    description: Project goals, rationale and development approach
+    preemerging: No discussion of goals or rationale.
+    beginning: Goals are stated with no rationale or approach.
+    progressing: Goals, rationale and approach are discussed, with one thin.
+    proficient: A substantial discussion of the goals, the rationale and the development (design thinking) approach.
+  - weight: 7
+    description: Unit of at least 3 lessons discussing several of the 12 pedagogical principles
+    preemerging: Fewer than 2 lessons, and no principles named.
+    beginning: Two lessons, or three lessons with only one principle named.
+    progressing: Three lessons and several principles named, with one not discussed explicitly.
+    proficient: A unit of at least 3 complete lessons and an explicit discussion of several of the 12 pedagogical principles of computing.
+  - weight: 5
+    description: Formative and summative assessments across Bloom's taxonomy
+    preemerging: No assessments.
+    beginning: Assessments at one level of Bloom's taxonomy.
+    progressing: Formative and summative assessments across several levels, with gaps.
+    proficient: Formative and summative assessments that span Bloom's taxonomy, with the level named for each.
+  - weight: 4
+    description: Differentiation with UDL scaffolding and multiple entry points
+    preemerging: No differentiation.
+    beginning: A general statement of differentiation.
+    progressing: Some multiple entry points described in lessons.
+    proficient: Each lesson differentiates instruction with scaffolding and multiple entry points according to UDL principles.
+  - weight: 3
+    description: Alignment to Pennsylvania standards
+    preemerging: No standards are mentioned.
+    beginning: Standards are named without a match to goals.
+    progressing: A list that maps most lesson goals to standards.
+    proficient: A short alignment table that maps each lesson goal to a relevant standard.
+  - weight: 6
+    description: K-12 presentation delivered with preparation and professionalism
+    preemerging: The lesson was not delivered in a K-12 or extracurricular setting.
+    beginning: Delivered, with no evidence of coordination or confirmed clearances.
+    progressing: Delivered, with clearances confirmed and coordination with the teacher shown, with one lapse in planning.
+    proficient: Delivered under supervision after the instructor confirmed your clearances, with coordination with the teacher, a fallback plan and professional conduct documented.
+  - weight: 5
+    description: 'Deployment: usable by someone outside the group'
+    preemerging: The materials cannot be used by anyone else.
+    beginning: The materials are included but a user would need to ask you questions.
+    progressing: The materials include an explanation, with one gap.
+    proficient: The materials come with an explanation that lets someone outside the group teach or extend the unit.
+  - weight: 4
+    description: Assessment of outcomes and discussion of results
+    preemerging: No results are discussed.
+    beginning: Results are stated with no data.
+    progressing: Results of the classroom lesson are discussed, with thin evidence.
+    proficient: A substantial discussion of the final results, with evidence from the classroom and teacher feedback.
+  - weight: 5
+    description: Guided design-thinking questions answered
+    preemerging: Fewer than 2 of the 5 questions are answered.
+    beginning: Two or three are answered.
+    progressing: Four are answered, or all five briefly.
+    proficient: All five guided questions are answered through the lens of your lesson.
+  - weight: 5
+    description: Individual reflection on feedback and version 2.0
+    preemerging: No individual reflection.
+    beginning: A reflection that only tells what happened.
+    progressing: A reflection on the feedback and what went to plan, with limited ideas for version 2.0.
+    proficient: A reflection on the visit, the feedback and what changed on the fly, with specific changes for a version 2.0.
+  - weight: 3
+    description: Class presentation of the project
+    preemerging: No class presentation.
+    beginning: A summary that does not include reflections.
+    progressing: A summary of the project and reflections, with timing or role problems.
+    proficient: A class presentation summarizing the project and your reflections, with all members taking part.
+  - weight: 3
+    description: Public dissemination
+    preemerging: Not shared.
+    beginning: A plan to share but no link.
+    progressing: Shared in a place that is hard to find.
+    proficient: The project is shared on a public forum (such as a website, GitHub, article, podcast or other medium) with a working link.
+  - weight: 4
+    description: Submitted on time
+    preemerging: Submitted 6 to 10 days late, or only part of the work was in by then. Canvas closes the item 10 days after the due date (or on the last class day), and nothing is accepted in finals week.
+    beginning: Submitted 2 to 5 days late, so a 20 to 50 percent late penalty applies (10 percent per day).
+    progressing: Submitted 1 day late, so a 10 percent late penalty applies.
+    proficient: Everything was submitted by the due date and time.
+  - weight: 3
+    description: Submission logistics
+    preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
+    beginning: 'Several problems: the work arrived in pieces or more than one submission, the file type is not the one requested, or links need a permission change before they open.'
+    progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
+    proficient: Submitted once, in the place and method this page asks for (Canvas, as one ZIP of documents containing the project and the write-up). Every file opens and every link works, and team members are listed.
+  - weight: 4
+    description: Documentation
+    preemerging: 'Little or no documentation. Most of these are missing: a README or cover page with team names, a table of contents, citations for sources and standards, and an explanation for use and extension by others.'
+    beginning: 'Documentation is thin. Two or three of these are missing or only partly there: a README or cover page with team names, a table of contents, citations for sources and standards, and an explanation for use and extension by others.'
+    progressing: 'Documentation is mostly there. One of these is missing or unclear: a README or cover page with team names, a table of contents, citations for sources and standards, and an explanation for use and extension by others.'
+    proficient: 'Includes all of these, so a reader can follow the work without asking you anything: a README or cover page with team names, a table of contents, citations for sources and standards, and an explanation for use and extension by others.'
+  - weight: 3
+    description: All required files included
+    preemerging: 'Most of the required items are missing. Only one of them is present: the final report (second draft or beyond), the full unit and lesson activities, the assessments, the proposal, each member''s individual reflection, the class presentation, and the public link.'
+    beginning: 'One main item is missing, empty or only a placeholder. The required items are: the final report (second draft or beyond), the full unit and lesson activities, the assessments, the proposal, each member''s individual reflection, the class presentation, and the public link.'
+    progressing: 'All main items are present. One minor item is missing, such as a supplemental file or a reference list. The required items are: the final report (second draft or beyond), the full unit and lesson activities, the assessments, the proposal, each member''s individual reflection, the class presentation, and the public link.'
+    proficient: 'Every required item is present and opens: the final report (second draft or beyond), the full unit and lesson activities, the assessments, the proposal, each member''s individual reflection, the class presentation, and the public link.'
+  - weight: 3
+    description: Nothing extraneous
+    preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (K-12 student photos or names, clearance papers, drafts of old versions, large video files, or system files).'
+    beginning: 'Several extra files, or an old draft submitted next to the final version. Problems to avoid: K-12 student photos or names, clearance papers, drafts of old versions, large video files, or system files.'
+    progressing: 'One extra file or one leftover, such as a duplicate copy or a temporary file. Problems to avoid: K-12 student photos or names, clearance papers, drafts of old versions, large video files, or system files.'
+    proficient: 'Only the required work is submitted. None of these appear: K-12 student photos or names, clearance papers, drafts of old versions, large video files, or system files.'
+  - weight: 3
+    description: Organization
+    preemerging: 'No clear order. The reader cannot tell where one part ends and the next begins. Expected: a top level with the report, then folders for the lessons, assessments and reflections, in the order the report discusses them.'
+    beginning: 'Some structure, but parts are out of order or inconsistently formatted. Expected: a top level with the report, then folders for the lessons, assessments and reflections, in the order the report discusses them.'
+    progressing: 'Clearly organized with a few lapses in order or formatting. Expected: a top level with the report, then folders for the lessons, assessments and reflections, in the order the report discusses them.'
+    proficient: 'Easy to navigate, in a logical order, with consistent formatting: a top level with the report, then folders for the lessons, assessments and reflections, in the order the report discusses them.'
+  - weight: 3
+    description: Naming
+    preemerging: 'Names do not identify the work or its author. Expected: a ZIP and files named with the project title and team names (for example lastname_servicelearning.zip), lessons numbered in order, reflections named by author.'
+    beginning: 'Names are vague or inconsistent (for example final2 or untitled). Expected: a ZIP and files named with the project title and team names (for example lastname_servicelearning.zip), lessons numbered in order, reflections named by author.'
+    progressing: 'Names are mostly clear with one or two lapses. Expected: a ZIP and files named with the project title and team names (for example lastname_servicelearning.zip), lessons numbered in order, reflections named by author.'
+    proficient: 'Names are clear and consistent, as expected: a ZIP and files named with the project title and team names (for example lastname_servicelearning.zip), lessons numbered in order, reflections named by author.'
+  - weight: 10
+    description: Use of first-draft feedback
+    preemerging: No sign that the first-draft feedback was read, and the revision does not mention it.
+    beginning: The feedback is mentioned, but the revision changes little.
+    progressing: The revision changes things in response to the feedback, and a short note says what changed and why.
+    proficient: The revision responds to the feedback throughout, and a short reflection says what changed, what did not, and why.
 
 tags:
   - project

@@ -13,32 +13,6 @@ info:
     - Design a POGIL activity for a specific computer science concept
     - Reflect on the importance of collaborative and active learning in computer science education
 
-  rubric:
-  - weight: 25
-    description: Clarity of Learning Objectives
-    preemerging: Learning objectives are missing or unclear.
-    beginning: Learning objectives are present but lack specificity or alignment with the chosen computing concept.
-    progressing: Learning objectives are clear and aligned with the chosen computing concept but could be more comprehensive.
-    proficient: Learning objectives are clear, specific, comprehensive, and well-aligned with the chosen computing concept.
-  - weight: 25
-    description: Use of Roles, Questions, and Models
-    preemerging: Roles, questions, and models are missing or lack relevance to the POGIL activity.
-    beginning: Roles, questions, and models are present but lack depth or clear connection to the computing concept.
-    progressing: Roles, questions, and models are well-designed but could be more engaging or closely aligned with the computing concept.
-    proficient: Roles, questions, and models are engaging, well-designed, and closely aligned with the computing concept.
-  - weight: 25
-    description: Promotion of Collaborative Inquiry
-    preemerging: Activity lacks elements that promote collaborative inquiry.
-    beginning: Activity includes some elements of collaborative inquiry but lacks cohesion or effectiveness.
-    progressing: Activity promotes collaborative inquiry but could be more innovative or engaging.
-    proficient: Activity effectively and innovatively promotes collaborative inquiry, fostering deep understanding of the computing concept.
-  - weight: 25
-    description: Completeness of Facilitator's Guide and Depth of Reflection
-    preemerging: Facilitator's guide is incomplete or missing, and reflection lacks depth.
-    beginning: Facilitator's guide includes basic elements, and reflection shows some insight but lacks connections to POGIL.
-    progressing: Facilitator's guide is comprehensive, and reflection shows good insight and connections to POGIL but could be more reflective.  One of the 12 principles of computing pedagogy is incorporated and discussed in the lesson.
-    proficient: Facilitator's guide is complete and insightful, and reflection is deep, thoughtful, and well-connected to POGIL principles.  One of the 12 principles of computing pedagogy is incorporated and discussed in the lesson.
-    
   readings:
     - rlink: "https://web.archive.org/web/20260215234439/http://www.cspogil.org/Computer%20Science%201"
       rtitle: "CS POGIL: Examples and Resources"
@@ -49,6 +23,97 @@ info:
     - "What are the key principles of POGIL and inquiry-based learning?"
     - "How can a POGIL activity be designed to foster collaborative and active learning?"
     - "What are the benefits and challenges of using POGIL in computer science education?"
+  rubric:
+  - weight: 6
+    description: Computing concept chosen
+    preemerging: No concept chosen.
+    beginning: A concept is named but is too broad for one activity.
+    progressing: A concept is named and scoped, with the reason left thin.
+    proficient: A core computing concept is named, scoped to one activity, and the reason for it is given.
+  - weight: 8
+    description: Central question or problem and guiding questions
+    preemerging: No central question.
+    beginning: A central question with few or no guiding questions.
+    progressing: A central question and a series of guiding questions that mostly build on each other.
+    proficient: A central question or problem, and a series of guiding questions that build understanding step by step.
+  - weight: 8
+    description: Group roles
+    preemerging: No group roles are given.
+    beginning: Roles are named but not described.
+    progressing: Specific roles are described for group members, with a thin link to the tasks.
+    proficient: Specific roles for each group member are described, with what each person does during the activity.
+  - weight: 8
+    description: Models, diagrams or representations
+    preemerging: No model or diagram.
+    beginning: A model is mentioned but not included.
+    progressing: A model or diagram is included, with weak ties to the questions.
+    proficient: Models, diagrams or other representations are included and scaffold the inquiry questions.
+  - weight: 7
+    description: Summative assessment questions
+    preemerging: No assessment questions.
+    beginning: Questions are included but do not check the concept.
+    progressing: Questions check the concept, with limited variety.
+    proficient: Summative questions check the central concept at several levels.
+  - weight: 9
+    description: Integration of one of the 12 principles of CS pedagogy
+    preemerging: No principle is named.
+    beginning: A principle is named but not used.
+    progressing: A principle is used in the activity, with little explanation of where.
+    proficient: One of the 12 principles is named and visibly built into the activity, and the guide shows where.
+  - weight: 14
+    description: Facilitator's guide
+    preemerging: No facilitator's guide.
+    beginning: A guide with only a few of the required parts (objectives, prerequisites, group setup, facilitation, answer key, accessibility tips, standards).
+    progressing: A guide with most required parts, with some thin sections, such as an answer key with no explanations.
+    proficient: A complete guide with learning objectives, prerequisites, group setup, facilitation guidance, an answer key with explanations, accessibility tips and linked standards.
+  - weight: 13
+    description: Reflection of 300 to 500 words
+    preemerging: No reflection, or it is far outside 300 to 500 words.
+    beginning: A reflection that covers one or two of the six prompts.
+    progressing: A reflection of the right length that covers most prompts (why this concept, POGIL principles, the pedagogy principle and where you revised, challenges, improvements, value of collaborative inquiry).
+    proficient: A reflection of 300 to 500 words that covers every prompt, including where and why you revised for the pedagogy principle, with specific examples.
+  - weight: 5
+    description: Submitted on time
+    preemerging: Submitted 6 to 10 days late, or only part of the work was in by then. Canvas closes the item 10 days after the due date (or on the last class day), and nothing is accepted in finals week.
+    beginning: Submitted 2 to 5 days late, so a 20 to 50 percent late penalty applies (10 percent per day).
+    progressing: Submitted 1 day late, so a 10 percent late penalty applies.
+    proficient: Everything was submitted by the due date and time.
+  - weight: 4
+    description: Submission logistics
+    preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
+    beginning: 'Several problems: the work arrived in pieces or more than one submission, the file type is not the one requested, or links need a permission change before they open.'
+    progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
+    proficient: Submitted once, in the place and method this page asks for (Canvas, as three documents (the activity, the facilitator's guide and the reflection), with an optional ZIP of supplemental materials). Every file opens and every link works.
+  - weight: 4
+    description: Documentation
+    preemerging: 'Little or no documentation. Most of these are missing: a title with your name, the learning objectives and standards named in the guide, and sources cited in the reflection and the activity.'
+    beginning: 'Documentation is thin. Two or three of these are missing or only partly there: a title with your name, the learning objectives and standards named in the guide, and sources cited in the reflection and the activity.'
+    progressing: 'Documentation is mostly there. One of these is missing or unclear: a title with your name, the learning objectives and standards named in the guide, and sources cited in the reflection and the activity.'
+    proficient: 'Includes all of these, so a reader can follow the work without asking you anything: a title with your name, the learning objectives and standards named in the guide, and sources cited in the reflection and the activity.'
+  - weight: 4
+    description: All required files included
+    preemerging: 'Most of the required items are missing. Only one of them is present: the POGIL activity document, the facilitator''s guide, the reflection, plus any supplemental materials in a ZIP.'
+    beginning: 'One main item is missing, empty or only a placeholder. The required items are: the POGIL activity document, the facilitator''s guide, the reflection, plus any supplemental materials in a ZIP.'
+    progressing: 'All main items are present. One minor item is missing, such as a supplemental file or a reference list. The required items are: the POGIL activity document, the facilitator''s guide, the reflection, plus any supplemental materials in a ZIP.'
+    proficient: 'Every required item is present and opens: the POGIL activity document, the facilitator''s guide, the reflection, plus any supplemental materials in a ZIP.'
+  - weight: 3
+    description: Nothing extraneous
+    preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (a student copy that includes the answer key, drafts, copies of the CS POGIL examples, or system files).'
+    beginning: 'Several extra files, or an old draft submitted next to the final version. Problems to avoid: a student copy that includes the answer key, drafts, copies of the CS POGIL examples, or system files.'
+    progressing: 'One extra file or one leftover, such as a duplicate copy or a temporary file. Problems to avoid: a student copy that includes the answer key, drafts, copies of the CS POGIL examples, or system files.'
+    proficient: 'Only the required work is submitted. None of these appear: a student copy that includes the answer key, drafts, copies of the CS POGIL examples, or system files.'
+  - weight: 4
+    description: Organization
+    preemerging: 'No clear order. The reader cannot tell where one part ends and the next begins. Expected: the activity, guide and reflection as three separate, labeled documents, each with headings in the order this page lists them.'
+    beginning: 'Some structure, but parts are out of order or inconsistently formatted. Expected: the activity, guide and reflection as three separate, labeled documents, each with headings in the order this page lists them.'
+    progressing: 'Clearly organized with a few lapses in order or formatting. Expected: the activity, guide and reflection as three separate, labeled documents, each with headings in the order this page lists them.'
+    proficient: 'Easy to navigate, in a logical order, with consistent formatting: the activity, guide and reflection as three separate, labeled documents, each with headings in the order this page lists them.'
+  - weight: 3
+    description: Naming
+    preemerging: 'Names do not identify the work or its author. Expected: three file names that say which part each is (activity, guide, reflection) plus your name or pseudonym, and roles and questions numbered the same way in the activity and the guide.'
+    beginning: 'Names are vague or inconsistent (for example final2 or untitled). Expected: three file names that say which part each is (activity, guide, reflection) plus your name or pseudonym, and roles and questions numbered the same way in the activity and the guide.'
+    progressing: 'Names are mostly clear with one or two lapses. Expected: three file names that say which part each is (activity, guide, reflection) plus your name or pseudonym, and roles and questions numbered the same way in the activity and the guide.'
+    proficient: 'Names are clear and consistent, as expected: three file names that say which part each is (activity, guide, reflection) plus your name or pseudonym, and roles and questions numbered the same way in the activity and the guide.'
 
 tags:
   - pogil
