@@ -133,15 +133,15 @@ goals:
 
 grade_breakdown:
 - category: "Written Assignments"
-  weight: "22.5%"
+  weight: "20%"
 - category: "Curriculum Development Labs"
-  weight: "31.5%"
+  weight: "30%"
 - category: "Service Learning Classroom Project"
-  weight: "18%"
+  weight: "20%"
 - category: "Technical Project and Presentation"
-  weight: "9%"
+  weight: "10%"
 - category: "Reflections"
-  weight: "9%"
+  weight: "10%"
 - category: "On-Time Submissions"
   weight: "10%"
 
