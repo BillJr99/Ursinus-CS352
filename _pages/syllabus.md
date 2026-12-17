@@ -182,7 +182,6 @@ schedule:
       - dtitle: "Written Assignment: Warmup Handed Out"
         dlink: "Assignments/Warmup"
         points: 15
-        submission_types: "written"
     readings:
       - rtitle: "Hello World: The Big Book of Computing Pedagogy"
         rlink: "https://magazines-static.raspberrypi.org/books/full_pdfs/000/000/043/original/Hello_World_The_Big_Book_of_Pedagogy.pdf?1653380723"
@@ -220,7 +219,6 @@ schedule:
       - dtitle: "Written Assignment: Warmup Due"
         dlink: "Assignments/Warmup"
         points: 15
-        submission_types: "written"
       - dtitle: "Curriculum Development Lab: Lightning Talk Handed Out"
         dlink: "Labs/LightningTalk"
         points: 10
