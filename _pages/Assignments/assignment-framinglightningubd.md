@@ -14,32 +14,52 @@ info:
     - Reflect on the video by Grant Wiggins and its implications for computer science education
     - Reflect on the importance of backward design in lesson planning
 
+  first_draft:
+    description: "A short first draft, scored 1 to 3 in each category. Submit it by its due date and use the feedback in your final draft."
+    rubric:
+      - description: "Main claim or purpose"
+        one: "The main point is not clear."
+        two: "A main point is present but needs to be sharper."
+        three: "A clear main point that the rest of the draft supports."
+      - description: "Evidence and sources"
+        one: "Little or no evidence or sources."
+        two: "Some evidence or sources, but gaps remain."
+        three: "Evidence and sources for each major point."
+      - description: "Complete draft"
+        one: "Large parts are missing."
+        two: "Most parts are present, in a rough order."
+        three: "Every part is present in a sensible order, ready for feedback."
   rubric:
-  - weight: 25
+  - weight: 22.5
     description: Application of UbD Principles
     preemerging: The principles are not enumerated and/or not applied to the lightning talk.
     beginning: An attempt is made to demonstrate some of the principles of UbD, but the ideas do not align with the framework.  
     progressing: Lists some of the guiding UbD principles. Applies at least some of these principles to the lightning talk, showing a clear alignment with the end goal and evidence of competency.
     proficient: Demonstrates a comprehensive and nuanced consideration of UbD principles. Applies these principles to the lightning talk, showing a clear alignment with the end goal and evidence of competency.
-  - weight: 25
+  - weight: 22.5
     description: Video Reflection
     preemerging: Provides minimal or no reflection on the video by Grant Wiggins. Lacks connection to personal learning experiences or teaching ideals.
     beginning: Provides a basic reflection on the video but struggles to connect it to personal learning experiences or teaching ideals. May lack depth or insight.
     progressing: Provides a thoughtful reflection on the video, connecting it to personal learning experiences or teaching ideals with minor inconsistencies or lack of depth.
     proficient: Provides a deep and insightful reflection on the video, seamlessly connecting it to personal learning experiences and teaching ideals. Demonstrates a strong grasp of the implications for computer science education.
-  - weight: 25
+  - weight: 22.5
     description: Revision and Enhancement of Lightning Talk
     preemerging: Provides minimal or no revision of the lightning talk. Lacks clear application of UbD principles or consideration of end goals.
     beginning: Provides basic revision of the lightning talk but struggles to apply UbD principles or articulate clear end goals. Some inconsistencies or misunderstandings are evident.
     progressing: Provides thoughtful revision of the lightning talk, applying UbD principles and articulating clear end goals with minor errors or omissions.
     proficient: Provides a thorough revision of the lightning talk, applying UbD principles and articulating clear end goals. Demonstrates a comprehensive understanding of how the talk has changed and why.
-  - weight: 25
+  - weight: 22.5
     description: Quality of Writing and Report Structure
     preemerging: The report is poorly organized, lacks clarity, and contains numerous grammatical errors. Fails to compile the discussion and reflections into a comprehensive report.
     beginning: The report is somewhat organized but may lack clarity or contain grammatical errors. Struggles to compile the discussion and reflections into a cohesive report.
     progressing: The report is well-organized and mostly clear, with minor grammatical errors or inconsistencies. The discussion and reflections are included in a comprehensive report with minor omissions.
     proficient: The report is exceptionally well-organized, clear, and free of grammatical errors. The discussion and reflections are synthesized into a comprehensive and insightful report.    
-
+  - weight: 10
+    description: "Use of first-draft feedback"
+    preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
+    beginning: "The feedback is mentioned, but the revision changes little."
+    progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."
+    proficient: "The revision responds to the feedback throughout, and a short reflection says what changed, what did not, and why."
   readings:
     - rlink: "https://web.archive.org/web/20240404231525/https://cft.vanderbilt.edu/guides-sub-pages/understanding-by-design/"
       rtitle: "Understanding by Design Guide - Vanderbilt University"

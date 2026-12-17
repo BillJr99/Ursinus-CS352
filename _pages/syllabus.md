@@ -277,6 +277,11 @@ schedule:
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Labs/lab-ubdlessonplan.md"
+      - dtitle: "Written Assignment: Framing Your Lightning Talk in UbD First Draft Due"
+        dlink: "Assignments/FramingLightningUBD"
+        points: 9
+        rubricpath: "_pages/Assignments/assignment-framinglightningubd.md"
+        rubricsection: first_draft
     readings:
       - rtitle: "A Unilateral Grading Contract to Improve Learning and Teaching by Elbow and Danielewicz"
         rlink: "https://scholarworks.umass.edu/cgi/viewcontent.cgi?article=1002&context=eng_faculty_pubs"
@@ -410,6 +415,11 @@ schedule:
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Labs/lab-unplugged.md"
+      - dtitle: "Written Assignment: CS4All and UDL First Draft Due"
+        dlink: "Assignments/CS4AllUDL"
+        points: 9
+        rubricpath: "_pages/Assignments/assignment-cs4alludl.md"
+        rubricsection: first_draft
   - week: "9"
     date: "1"
     title: "Learning by Discovery: Process Oriented Guided Inquiry Learning in Computer Science (CS-POGIL)"
@@ -481,6 +491,11 @@ schedule:
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Labs/lab-pogil.md"
+      - dtitle: "Written Assignment: CS Across the Disciplines First Draft Due"
+        dlink: "Assignments/UbiquitousCS"
+        points: 9
+        rubricpath: "_pages/Assignments/assignment-ubiquitouscs.md"
+        rubricsection: first_draft
     readings:
       - rtitle: "Web Content Accessibility Guidelines (WCAG)"
         rlink: "https://www.w3.org/TR/WCAG21/"

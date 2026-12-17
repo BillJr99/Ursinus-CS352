@@ -16,38 +16,58 @@ info:
     - rtitle: "Infusing Computational Thinking Across Disciplines: Reflections & Lessons Learned"
       rlink: "https://dl.acm.org/doi/10.1145/3287324.3287469"
 
+  first_draft:
+    description: "A short first draft, scored 1 to 3 in each category. Submit it by its due date and use the feedback in your final draft."
+    rubric:
+      - description: "Main claim or purpose"
+        one: "The main point is not clear."
+        two: "A main point is present but needs to be sharper."
+        three: "A clear main point that the rest of the draft supports."
+      - description: "Evidence and sources"
+        one: "Little or no evidence or sources."
+        two: "Some evidence or sources, but gaps remain."
+        three: "Evidence and sources for each major point."
+      - description: "Complete draft"
+        one: "Large parts are missing."
+        two: "Most parts are present, in a rough order."
+        three: "Every part is present in a sensible order, ready for feedback."
   rubric:
-  - weight: 20
+  - weight: 18
     description: Forming the Research Question
     preemerging: Presents a question that is not answerable from a consideration of research literature (for example, a superficial statement of opinion).
     beginning: Presents a reasonable research question about the applicability of CS across the disciplines, but presents the question in a one-sided way (such that the answer is trivially in the affirmative or in the negative).
     progressing: Demonstrates a reasonable research question about teaching and learning CS across the disciplines.  A thesis statement is provided in response to the research question.
     proficient: Demonstrates a comprehensive research question about the applicability of CS curricular material in non-CS classrooms, inclusive pedagogy, and the potential risks and opportunities.  A thesis statement is provided in response to the research question.
-  - weight: 20
+  - weight: 18
     description: Literature Analysis
     preemerging: No critical analysis of relevant literature is offered in support of the research question and/or thesis statement.
     beginning: Reasonable critical analysis of the Pollock paper that is considered in the context of the research question and thesis statement.
     progressing: Reasonable critical analysis of the Pollock paper that is considered in the context of the research question and thesis statement, and at least a summary level of detail about other relevant literature.
     proficient: Thorough and critical analysis of relevant literature, including the article by Pollock, that identifies key themes, contradictions, and gaps in the literature.
-  - weight: 20
+  - weight: 18
     description: Synthesis
     preemerging: The papers are treated individually without synthesis or conclusions with respect to the research question.
     beginning: Some connections are made between the articles considered that support the research question in the form of a survey.
     progressing: Literature is synthesized for common themes in support of the research question and thesis statement.
     proficient: Strong consideration of the relevant literature on the whole to propose well-considered opportunities, risks, and mitigation strategies. Demonstrates creativity and insight in envisioning possibilities.
-  - weight: 20
+  - weight: 18
     description: References
     preemerging: References are not appropriate or are not clearly cited in the paper.
     beginning: Appropriate references are provided require re-writing to provide proper citations.
     progressing: References are provided in a quantity and relevance to suggest cohesion.  Few errors in the use of a citation standard.
     proficient: References are provided in a quantity and relevance to support the theme of the paper.  Consistent use of a citation standard format (e.g., APA, MLA).   
-  - weight: 20
+  - weight: 18
     description: Organization and Writing Quality
     preemerging: At least two of the following are missing from the paper, or are written in an unclear manner - introduction, conclusion, and abstract.
     beginning: An introduction, conclusion, or abstract are missing from the paper.  Writing lacks formality, structure, and/or syntax.
     progressing: Generally clear writing with minor inconsistencies in structure or citation format. Few grammatical errors. A cohesive abstract, introduction, and conclusion are provided.
     proficient: Clear, concise, and well-structured writing. A cohesive abstract, introduction, and conclusion are provided.  Error-free grammar and syntax.     
-
+  - weight: 10
+    description: "Use of first-draft feedback"
+    preemerging: "No sign that the first-draft feedback was read, and the revision does not mention it."
+    beginning: "The feedback is mentioned, but the revision changes little."
+    progressing: "The revision changes things in response to the feedback, and a short note says what changed and why."
+    proficient: "The revision responds to the feedback throughout, and a short reflection says what changed, what did not, and why."
 tags:
   - ubiquitouscs
 
