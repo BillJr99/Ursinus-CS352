@@ -154,14 +154,14 @@ Now use your sorted verbs to author lesson goals.  Here is a worked example for 
 
 Notice three properties of each goal, which form your quality criteria:
 
-* It begins "Students will be able to..." followed by an **observable verb** - you could watch or read something and check it.
-* The verb's Bloom level matches the **cognitive work** actually demanded, not just the word chosen.
-* The goal implies its own **assessment**: each row tells you what evidence to collect.
+- It begins "Students will be able to..." followed by an **observable verb** - you could watch or read something and check it.
+- The verb's Bloom level matches the **cognitive work** actually demanded, not just the word chosen.
+- The goal implies its own **assessment**: each row tells you what evidence to collect.
 
 **Your turn**: choose a CS topic your group knows well (loops, variables, the internet, sorting, events in Scratch...) - or better, the topic of your upcoming lightning talk or UbD lesson plan.  Using verbs from your Part 1 sort, write one goal at *each* of the six levels, in the same table format.  Then trade tables with another group and audit each other's work: for each goal, (a) is the verb observable, and (b) does the task truly sit at the claimed level, or has a "create-sounding" verb been attached to a "remember-level" task?
 
 ### Wrap-Up Discussion
 
-* Which levels were hardest to write goals for, and why?
-* A complete unit rarely needs six goals per lesson.  Which levels would you target in the *first* lesson of your unit, and which in the *last*?  How does this connect to backwards design (UbD)?
-* Keep your verb sort: it becomes a reusable planning tool when you write the goals for your UbD Lesson Plan and unit design labs.
+- Which levels were hardest to write goals for, and why?
+- A complete unit rarely needs six goals per lesson.  Which levels would you target in the *first* lesson of your unit, and which in the *last*?  How does this connect to backwards design (UbD)?
+- Keep your verb sort: it becomes a reusable planning tool when you write the goals for your UbD Lesson Plan and unit design labs.

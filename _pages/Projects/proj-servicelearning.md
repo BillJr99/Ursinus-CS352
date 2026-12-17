@@ -48,8 +48,8 @@ In this project, you will propose a topic of your choosing and a group of at lea
 
 This open-ended project aims to give you space to explore computing and its applications in a context that you're passionate about.  The full capability of computing to benefit others is realized when it is applied to domains of human need.  We will focus on ideas that can be carried out in a K-12 classroom or in a K-12 extracurricular activity (such as a club event or hackathon).  A theme of this project is to expand your view of computing and its capabilities in service to others.  There are perhaps endless ways of doing this.  Here are some examples:
 
-* Designing a lesson plan for K-12 students to get exposed to computing in an area related to your major (or other interest!).  
-* Identifying an existing K-12 lesson in partnership with a local teacher, and revising it to employ a targeted pedagogy practice such as [POGIL](https://cspogil.org/Home) or [Universal Design for Learning (UDL)](https://udlguidelines.cast.org/).
+- Designing a lesson plan for K-12 students to get exposed to computing in an area related to your major (or other interest!).  
+- Identifying an existing K-12 lesson in partnership with a local teacher, and revising it to employ a targeted pedagogy practice such as [POGIL](https://cspogil.org/Home) or [Universal Design for Learning (UDL)](https://udlguidelines.cast.org/).
 
 ## Group Formation and Proposal 
 
@@ -109,11 +109,11 @@ Pennsylvania requires clearances for adults working with minors in schools.  Bef
 
 ### Preparing for Your Visit
 
-* **Coordinate in advance** with your partner teacher: confirm the date, arrival time, parking, sign-in procedure, class period, room technology, and how many students to expect.  Send your lesson materials to the teacher ahead of time and ask what classroom norms and routines you should follow.
-* **Know your learners** as well as you can before you arrive: grade level, prior computing exposure, and any accommodations the teacher can share in general terms - then apply the UDL practice from this course and design for variability you *cannot* see in advance.
-* **Plan for the room you'll actually have**: have an unplugged fallback for any technology-dependent step, and print more handouts than you think you need.
-* **Professional etiquette**: dress professionally, arrive early, sign in at the main office, stay with your supervising teacher (you are a guest, and the teacher remains responsible for the class), use school-appropriate language, and do not photograph students or share identifying details about them - including in your reflection and public portfolio.  Address disciplinary matters by deferring to the classroom teacher.
-* **Afterwards**: thank the teacher (a brief thank-you email is professional practice) and ask for their candid feedback while the visit is fresh - it becomes primary source material for your reflection.
+- **Coordinate in advance** with your partner teacher: confirm the date, arrival time, parking, sign-in procedure, class period, room technology, and how many students to expect.  Send your lesson materials to the teacher ahead of time and ask what classroom norms and routines you should follow.
+- **Know your learners** as well as you can before you arrive: grade level, prior computing exposure, and any accommodations the teacher can share in general terms - then apply the UDL practice from this course and design for variability you *cannot* see in advance.
+- **Plan for the room you'll actually have**: have an unplugged fallback for any technology-dependent step, and print more handouts than you think you need.
+- **Professional etiquette**: dress professionally, arrive early, sign in at the main office, stay with your supervising teacher (you are a guest, and the teacher remains responsible for the class), use school-appropriate language, and do not photograph students or share identifying details about them - including in your reflection and public portfolio.  Address disciplinary matters by deferring to the classroom teacher.
+- **Afterwards**: thank the teacher (a brief thank-you email is professional practice) and ask for their candid feedback while the visit is fresh - it becomes primary source material for your reflection.
 
 ### Curriculum Alignment: The PA Instructional Workbook
 

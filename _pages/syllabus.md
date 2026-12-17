@@ -15,7 +15,7 @@ info:
   ical: files/CS352.ics
   course_prerequisites: "None.  Students interested in Computer Science and/or Education are encouraged to join!"
   course_start_date: "2025/08/25"
-  course_end_date: "2025/12/8"
+  course_end_date: "2025/12/08"
   course_description: "This course is a collaborative service-learning effort among students with an interest in computing and in education. The course is intended to prepare pre-service teachers for certification in K-12 Computer Science in Pennsylvania, and to provide students with a research-based background in science communication and pedagogy. We explore unique aspects of educational design in a computing environment, as well as current challenges, trends, and opportunities in computing education. Particular emphasis will center upon equitable computing pedagogy and practice, and creating a classroom environment that is inclusive of diverse learning needs, culturally relevant, and learner-centric. Students will design educational activities according to pedagogical best practices, and work with K-12 teachers at local schools to deliver and assess those educational materials. Students will collectively create a portfolio of open-source curricular materials for teaching computing in the K-12 classroom for subsequent adoption and revision. Offered in the fall of odd years. Three hours per week. Four semester hours."
   designation: "LINQ with EDUC-350W"
   questions: |
@@ -582,7 +582,7 @@ university:
   academicyear: "2025-26"
   fall:
   - kname: "Add Deadline; Last Day for S/S-/U Choice"
-    kdate: "2025/09/5"
+    kdate: "2025/09/05"
     kdisplay: true
   - kname: "Mid Semester Grades Posted"
     kdate: "2025/10/10"
@@ -591,10 +591,10 @@ university:
     kdate: "2025/11/25"
     kdisplay: true  
   - kname: "Designated Wednesday Schedule"
-    kdate: "2025/12/8"
+    kdate: "2025/12/08"
     kdisplay: true    
   - kname: "Reading Day"
-    kdate: "2025/12/9"
+    kdate: "2025/12/09"
     kdisplay: true     
   - kname: "Finals Week Begins"
     kdate: "2025/12/10"
@@ -610,7 +610,7 @@ university:
     kdate: "2026/01/23"
     kdisplay: true      
   - kname: "Add Deadline"
-    kdate: "2026/02/6; Last Day for S/S-/U Choice"
+    kdate: "2026/02/06; Last Day for S/S-/U Choice"
     kdisplay: true
   - kname: "Mid Semester Grades Posted"
     kdate: "2026/03/13"
@@ -659,6 +659,7 @@ university:
   - date: "2026/03/19"  
   - date: "2026/03/20"     
   
+tags: [course]
 ---
 
 ## Overview 

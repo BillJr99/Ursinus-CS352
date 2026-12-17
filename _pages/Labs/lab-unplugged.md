@@ -81,4 +81,3 @@ For this assignment, you will design an unplugged or kinesthetic activity to tea
    - Challenges you faced and how you overcame them
    - How you might improve the activity in the future
    - The importance of incorporating kinesthetic learning in computer science
-

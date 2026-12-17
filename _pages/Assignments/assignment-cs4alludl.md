@@ -68,7 +68,7 @@ tags:
 
 ---
 
-# Applying UDL and CS4All to Lesson Planning
+## Applying UDL and CS4All to Lesson Planning
 
 ## Overview
 In this assignment, you will explore how the principles of Universal Design for Learning (UDL) and the Computer Science for All (CS4All) movement can be applied to make computer science education more accessible, engaging, and equitable.

@@ -40,17 +40,17 @@ By utilizing rubrics, educators can provide specific feedback on strengths and a
 
 When creating rubrics for computer science classrooms, teachers should follow several best practices:
 
-* Align criteria to learning objectives and standards. The rubric criteria should directly connect to the skills and knowledge students are expected to demonstrate based on academic standards and lesson objectives. For a coding project, criteria may include functionality, code quality, documentation, etc.
+- Align criteria to learning objectives and standards. The rubric criteria should directly connect to the skills and knowledge students are expected to demonstrate based on academic standards and lesson objectives. For a coding project, criteria may include functionality, code quality, documentation, etc.
 
-* Limit the number of criteria. Aim for 3-5 criteria that focus on the most essential skills and knowledge. Too many criteria can overwhelmed students and make the rubric difficult to use efficiently. Prioritize the most important elements.
+- Limit the number of criteria. Aim for 3-5 criteria that focus on the most essential skills and knowledge. Too many criteria can overwhelmed students and make the rubric difficult to use efficiently. Prioritize the most important elements.
 
-* Use clear classifications and descriptions. The levels of achievement, often labeled things like "exemplary" or "needs improvement," should have clear, descriptive definitions. Avoid overly broad terms and subjective language. Use concrete details like "code includes comments for every function" or "program crashes during execution."
+- Use clear classifications and descriptions. The levels of achievement, often labeled things like "exemplary" or "needs improvement," should have clear, descriptive definitions. Avoid overly broad terms and subjective language. Use concrete details like "code includes comments for every function" or "program crashes during execution."
 
-* Consider starting with 3 classification levels. Beginner-friendly rubrics often have 3 rating levels like "meets expectations," "approaches expectations" and "below expectations." This simplicity provides clear distinction. More advanced rubrics may require 4 levels.
+- Consider starting with 3 classification levels. Beginner-friendly rubrics often have 3 rating levels like "meets expectations," "approaches expectations" and "below expectations." This simplicity provides clear distinction. More advanced rubrics may require 4 levels.
 
-* Adjust rubric and expectations to students' skill levels. While holding students to high standards, make sure the rubric criteria and rating scales match the capabilities of the class. For beginning coders, a rubric may weigh process and effort more heavily than polished functionality.
+- Adjust rubric and expectations to students' skill levels. While holding students to high standards, make sure the rubric criteria and rating scales match the capabilities of the class. For beginning coders, a rubric may weigh process and effort more heavily than polished functionality.
 
-* Involve students in rubric creation when possible. Asking students to contribute to rubrics can help them better understand expectations. Have them help define what quality work looks like.
+- Involve students in rubric creation when possible. Asking students to contribute to rubrics can help them better understand expectations. Have them help define what quality work looks like.
 
 ### Example
 
@@ -73,21 +73,21 @@ Contract grading provides a more holistic evaluation of student learning by emph
 
 Compared to traditional point-based grading, contract grading can reduce student stress and support learning by focusing on task completion rather than chasing points. Implementing contract grading successfully in computer science involves the following key principles:
 
-* Collaborate with students. Involve students in developing contract grading specs as much as possible to increase engagement and ownership.
+- Collaborate with students. Involve students in developing contract grading specs as much as possible to increase engagement and ownership.
 
-* Connect contract items to learning goals. Each contract requirement should directly relate to course objectives and help build essential skills. Avoid busy work.
+- Connect contract items to learning goals. Each contract requirement should directly relate to course objectives and help build essential skills. Avoid busy work.
 
-* Be clear and specific. Provide detailed expectations and due dates for each contract item. Remove ambiguity about what students need to do to earn their targeted grade.
+- Be clear and specific. Provide detailed expectations and due dates for each contract item. Remove ambiguity about what students need to do to earn their targeted grade.
 
-* Scaffold major assignments. Break down large coding projects into smaller milestones with multiple check-ins that support incremental development.
+- Scaffold major assignments. Break down large coding projects into smaller milestones with multiple check-ins that support incremental development.
 
-* Offer flexibility and choice. Where possible, give students options between assignment topics or let them customize projects to their interests.
+- Offer flexibility and choice. Where possible, give students options between assignment topics or let them customize projects to their interests.
 
-* Focus on learning and improvement. The contract should encourage growth by allowing resubmission of some assignments and emphasizing the iterative coding process.
+- Focus on learning and improvement. The contract should encourage growth by allowing resubmission of some assignments and emphasizing the iterative coding process.
 
-* Design tiered grade targets. Offer multiple grade tiers (A, B, C) with clear differentiation in contract requirements, not just pass/fail options.
+- Design tiered grade targets. Offer multiple grade tiers (A, B, C) with clear differentiation in contract requirements, not just pass/fail options.
 
-* Regularly review and revise. Seek ongoing student feedback and adjust contract specs to improve clarity, relevance, rigor and support.
+- Regularly review and revise. Seek ongoing student feedback and adjust contract specs to improve clarity, relevance, rigor and support.
 
 ### Example
 
@@ -135,20 +135,20 @@ Same assignment, same rigor - but the second version distributes the instructor'
 
 Take an assignment you have written (your UbD lesson plan's performance task, a lab from a class you have taken, or one of mine!) and TILT it using this checklist:
 
-* **Purpose**
-  * [ ] Names the specific skills students will practice
-  * [ ] Names the knowledge/concepts the work will build
-  * [ ] Connects the work to something beyond this assignment (course goals, later units, authentic practice)
-* **Task**
-  * [ ] States what to do and how to begin
-  * [ ] Breaks large work into suggested steps or milestones
-  * [ ] Warns about known pitfalls and clarifies what help/collaboration is allowed
-* **Criteria**
-  * [ ] Includes the rubric or contract *with* the assignment, not after
-  * [ ] Defines success in observable terms (echo your Bloom verbs!)
-  * [ ] Provides or points to an annotated example of quality work
-* **Accessibility check (UDL tie-in)**
-  * [ ] A student who missed class could still understand the assignment from the document alone
-  * [ ] Language is free of unexplained jargon and idioms
+- **Purpose**
+  - [ ] Names the specific skills students will practice
+  - [ ] Names the knowledge/concepts the work will build
+  - [ ] Connects the work to something beyond this assignment (course goals, later units, authentic practice)
+- **Task**
+  - [ ] States what to do and how to begin
+  - [ ] Breaks large work into suggested steps or milestones
+  - [ ] Warns about known pitfalls and clarifies what help/collaboration is allowed
+- **Criteria**
+  - [ ] Includes the rubric or contract *with* the assignment, not after
+  - [ ] Defines success in observable terms (echo your Bloom verbs!)
+  - [ ] Provides or points to an annotated example of quality work
+- **Accessibility check (UDL tie-in)**
+  - [ ] A student who missed class could still understand the assignment from the document alone
+  - [ ] Language is free of unexplained jargon and idioms
 
 Exchange your TILTed assignment with a partner and review each other's work against the checklist: could you complete the assignment, and predict your grade, using only the document in front of you?

@@ -110,15 +110,15 @@ Have students work in pairs on writing functions based on specifications you pro
 
 Write a Java program that calculates statistics from a list of numbers. Your program should have the following functions:
 
-* `getNumbers()` - This void function should prompt the user to input a series of numbers and store them in an array.
+- `getNumbers()` - This void function should prompt the user to input a series of numbers and store them in an array.
 
-* `findSum()` - This function should accept the array of numbers as a parameter and return the sum of the numbers.
+- `findSum()` - This function should accept the array of numbers as a parameter and return the sum of the numbers.
 
-* `findAverage()` - This function should accept the array of numbers as a parameter and return the average of the numbers.
+- `findAverage()` - This function should accept the array of numbers as a parameter and return the average of the numbers.
 
-* `findMax()` - This function should accept the array of numbers as a parameter and return the maximum number.
+- `findMax()` - This function should accept the array of numbers as a parameter and return the maximum number.
 
-* `printResults()` - This void function should print out the sum, average, and max by calling the other functions.
+- `printResults()` - This void function should print out the sum, average, and max by calling the other functions.
 
 In the `main()` method, call `getNumbers()` to populate the array. Then call `printResults()` to output the final statistics.
 
@@ -205,15 +205,15 @@ print("The sum is", total)
 ```
 [Visualize this example](https://billjr99.github.io/Ursinus-CS352/viz/#cs352-activity-csunitdesign-1) <!-- code-viz link -->
 
-* **Predict (5 min, pairs)**: "Write down exactly what this program will print."  Collect predictions on the board; most students predict `The sum is 15`.
-* **Run (5 min)**: Students run it and see `The sum is 10`.  The gap between prediction and reality creates the need to know.
-* **Investigate (15 min, pairs with guided questions)**:
-  * Make a table of the values `i` and `total` take on each pass through the loop.  How many times does the loop run?
-  * What values does `range(5)` actually produce?  Try `print(list(range(5)))`.
-  * Which numbers between 1 and 5 were never added?  Which extra number was added?
-  * In one sentence, explain why the answer was 10 and not 15.
-* **Modify (10 min)**: Fix the program so it prints 15 (there are at least two fixes: `range(1, 6)`, or `total = total + (i + 1)`).  Then modify it to sum the numbers 1 through `n` for a user-entered `n`, and to print a running total on each pass.
-* **Make (10 min + homework)**: Write a new program that uses an accumulator loop for a different purpose: total the cost of items in a shopping list, or count how many words in a sentence are longer than four letters.
+- **Predict (5 min, pairs)**: "Write down exactly what this program will print."  Collect predictions on the board; most students predict `The sum is 15`.
+- **Run (5 min)**: Students run it and see `The sum is 10`.  The gap between prediction and reality creates the need to know.
+- **Investigate (15 min, pairs with guided questions)**:
+  - Make a table of the values `i` and `total` take on each pass through the loop.  How many times does the loop run?
+  - What values does `range(5)` actually produce?  Try `print(list(range(5)))`.
+  - Which numbers between 1 and 5 were never added?  Which extra number was added?
+  - In one sentence, explain why the answer was 10 and not 15.
+- **Modify (10 min)**: Fix the program so it prints 15 (there are at least two fixes: `range(1, 6)`, or `total = total + (i + 1)`).  Then modify it to sum the numbers 1 through `n` for a user-entered `n`, and to print a running total on each pass.
+- **Make (10 min + homework)**: Write a new program that uses an accumulator loop for a different purpose: total the cost of items in a shopping list, or count how many words in a sentence are longer than four letters.
 
 **Assessment**: the Investigate table is your formative check (can they trace?); the Make program is a summative artifact; an exit ticket ("explain to a friend what an off-by-one error is") assesses transfer.  When designing your own unit below, consider making your *first* lesson in any new construct a PRIMM lesson, and later lessons open-ended Makes.
 
@@ -241,6 +241,6 @@ Adapted from shared reading: display a short program and read it aloud *as the c
 
 Most K-12 CS units teach programming, but computing *systems* (operating systems, networks, architecture) deserve units too, and they demand different design choices because students cannot always "run" a system to explore it.  Two resources to draw on when your unit ventures into systems territory:
 
-* **[Systems Pedagogy Working Notes](https://docs.google.com/document/d/1tZO0V8_jN6jCslezGtRfCMMsn2_afL7sMDJBXGF3Ets/edit?tab=t.0#heading=h.rt1uaxjz1k7l)**: a working document collecting pedagogical strategies specific to teaching computer systems topics.  *When to use it*: at UbD Stage 3, when choosing learning activities for a systems unit and programming-centric strategies do not transfer.  *Usage idea*: pick one strategy from the document and adapt it into a lesson for teaching how the internet delivers a web page to a middle-school audience.
+- **[Systems Pedagogy Working Notes](https://docs.google.com/document/d/1tZO0V8_jN6jCslezGtRfCMMsn2_afL7sMDJBXGF3Ets/edit?tab=t.0#heading=h.rt1uaxjz1k7l)**: a working document collecting pedagogical strategies specific to teaching computer systems topics.  *When to use it*: at UbD Stage 3, when choosing learning activities for a systems unit and programming-centric strategies do not transfer.  *Usage idea*: pick one strategy from the document and adapt it into a lesson for teaching how the internet delivers a web page to a middle-school audience.
 
-* **[Systems Worksheets (hscompsci/sys-worksheets)](https://github.com/hscompsci/sys-worksheets)**: an open GitHub repository of guided worksheets for high-school-level computer systems topics.  *When to use it*: as ready-made Investigate-phase materials - the worksheets play the same role for systems that guided inquiry questions play in a POGIL or PRIMM programming lesson.  *Usage idea*: take one worksheet and annotate it against the UbD template above: what are its implied Stage 1 goals, and what Stage 2 evidence would show students met them?
+- **[Systems Worksheets (hscompsci/sys-worksheets)](https://github.com/hscompsci/sys-worksheets)**: an open GitHub repository of guided worksheets for high-school-level computer systems topics.  *When to use it*: as ready-made Investigate-phase materials - the worksheets play the same role for systems that guided inquiry questions play in a POGIL or PRIMM programming lesson.  *Usage idea*: take one worksheet and annotate it against the UbD template above: what are its implied Stage 1 goals, and what Stage 2 evidence would show students met them?

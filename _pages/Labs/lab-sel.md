@@ -49,23 +49,23 @@ tags:
 
 ---
 
-# Assignment Overview
+## Assignment Overview
 In this assignment, you will develop a lesson plan that integrates social emotional learning (SEL) into a computer science topic. Specifically, you will explore data encoding using ASCII characters and design activities that foster SEL skills such as collaboration, empathy, and self-awareness.
 
-# Instructions
+## Instructions
 - **Develop a Lesson Plan**: Create a detailed lesson plan that integrates SEL into teaching data encoding with ASCII characters.
 - **Include Activities**: Design engaging activities that foster SEL skills.
 - **Assessment**: Outline how you will assess students' understanding of both SEL and ASCII encoding.
 - **Reflection**: Write a reflection on the importance of integrating SEL into computer science education.
 
-# Considerations
+## Considerations
 - **Integrating SEL**: Consider how SEL principles can be naturally integrated into the lesson without feeling forced or artificial.
 - **Fostering Skills**: Think about how the lesson can foster specific SEL skills such as collaboration, empathy, and self-awareness.
 - **Assessment Strategies**: Consider various assessment strategies to gauge students' understanding of both SEL and ASCII encoding.
 - **Resources**: Provide resources and tools that students can use to explore ASCII encoding, such as ASCII tables or online encoding tools.
 - **Reflection**: Encourage students to reflect on their learning experience, both in terms of the computer science content and the SEL skills developed.
 
-# Examples
+## Examples
 The following are a few examples of how SEL might be incorporated into various computing topics:
 
 ## Data Encoding with ASCII Characters
@@ -99,7 +99,7 @@ The following are a few examples of how SEL might be incorporated into various c
    - **SEL Focus**: Enhance collaboration and self-awareness.
    - **Example Activity**: Students work in pairs to encode a message using ASCII, reflecting on challenges.
 
-## **Cybersecurity and Digital Citizenship (Responsibility, Ethics)
+## Cybersecurity and Digital Citizenship (Responsibility, Ethics)
    - **Lesson**: Exploring cybersecurity principles and responsible online behavior.
    - **SEL Focus**: Foster responsibility and ethical behavior.
    - **Example Activity**: Students create a "Digital Citizenship Pledge," reflecting on responsibilities.

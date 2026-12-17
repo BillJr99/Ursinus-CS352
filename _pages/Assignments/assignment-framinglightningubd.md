@@ -58,9 +58,9 @@ In this written report assignment, you will discuss in detail how to apply the p
 
 Begin by watching the video by Grant Wiggins on the Understanding by Design guide page.  Reflect on his commentary on education in general.  A few items he raises that catch my attention are:
 
-* "It's your job to know where you want to end up."
-* The need to teach critical and creative thinking over compliance
-* Teaching as "value added:" Not relying on enrolling "smart students" as a measure of graduating successful ones
+- "It's your job to know where you want to end up."
+- The need to teach critical and creative thinking over compliance
+- Teaching as "value added:" Not relying on enrolling "smart students" as a measure of graduating successful ones
 
 You do not need to comment on these per se, but you should reflect upon his guidance for teachers in the context of your own learning experiences.  Can you recall a time when a teacher (grade school or higher education) applied the ideals for which Wiggins advocates?  If not, recall a time when you feel your learning would have been enhanced by them, and how.  
 

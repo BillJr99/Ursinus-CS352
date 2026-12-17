@@ -56,33 +56,33 @@ The article begins by identifying the unique challenges faced by teachers in pro
 
 Here are some ways a teacher can differentiate binary number instruction:
 
-* For novice students, start with tangible real-world examples of binary encoding. Have students try encoding simple text messages or their names using a system of two symbols like dots and dashes. Then bridge this to how computers use 1s and 0s as binary digits.
+- For novice students, start with tangible real-world examples of binary encoding. Have students try encoding simple text messages or their names using a system of two symbols like dots and dashes. Then bridge this to how computers use 1s and 0s as binary digits.
 
-* For students with some prior knowledge, provide a brief overview of binary, but then move quickly to practice problems. Challenge them to convert back and forth between binary and decimal numbers. Offer more advanced problems like binary addition.
+- For students with some prior knowledge, provide a brief overview of binary, but then move quickly to practice problems. Challenge them to convert back and forth between binary and decimal numbers. Offer more advanced problems like binary addition.
 
-* For very experienced students, let them teach binary numbers to other students. Have them create presentations, videos, or other instructional materials to help their less experienced peers understand binaries.
+- For very experienced students, let them teach binary numbers to other students. Have them create presentations, videos, or other instructional materials to help their less experienced peers understand binaries.
 
-* For all students, use a variety of tactile and visual activities like flipping coins, coding playing cards, or color coding 0s and 1s. This engages different learning styles.
+- For all students, use a variety of tactile and visual activities like flipping coins, coding playing cards, or color coding 0s and 1s. This engages different learning styles.
 
-* Pair students and have them peer teach each other about binary numbers. This allows students to reinforce their own learning while supporting others.
+- Pair students and have them peer teach each other about binary numbers. This allows students to reinforce their own learning while supporting others.
 
 ##### Example: Algorithms
 
-* Provide flowchart templates with some steps already filled in to help struggling students.
-* Let advanced students design their own complex algorithms to solve real-world problems.
-* Use different objects like beads or tiles to represent sequence and repetition for visual learners.
+- Provide flowchart templates with some steps already filled in to help struggling students.
+- Let advanced students design their own complex algorithms to solve real-world problems.
+- Use different objects like beads or tiles to represent sequence and repetition for visual learners.
 
 ##### Example: Programming
 
-* Offer code snippets to drag and drop instead of writing syntax from scratch.
-* Encourage experienced students to build on basic code examples by adding parameters, loops, etc.
-* Use pair programming where students work together to explain code to one another.
+- Offer code snippets to drag and drop instead of writing syntax from scratch.
+- Encourage experienced students to build on basic code examples by adding parameters, loops, etc.
+- Use pair programming where students work together to explain code to one another.
 
 ##### Example: Data Structures
 
-* Struggling students can use visual diagrams and models before coding abstract data structures.
-* Advanced students can explain pros and cons of different data structures for various problems.
-* Use real-world examples like organizing books in a library to explain abstract concepts.
+- Struggling students can use visual diagrams and models before coding abstract data structures.
+- Advanced students can explain pros and cons of different data structures for various problems.
+- Use real-world examples like organizing books in a library to explain abstract concepts.
 
 #### Depth of Knowledge Scaffolding
 The article introduces the concept of "Depth of Knowledge Scaffolding" as a solution to the problem of differentiating computer science education. This approach avoids splitting students into tracking groups and instead uses a heterogeneous whole-class approach. Five levels of scaffolding differentiation are provided, based on Norman Webb's Depth of Knowledge framework. These levels allow students to learn and practice the same topics with varying degrees of depth, support, and challenge.
@@ -94,23 +94,23 @@ The authors discuss the high barrier of entry in computer science due to the nee
 
 Here are some examples of scaffolding that a teacher could provide when assigning students to implement a classic sorting algorithm like merge sort or quicksort:
 
-* Provide students with pseudocode for the algorithm that outlines the overall steps at a high level without detailing the programming logic. Students then translate this into actual code.
+- Provide students with pseudocode for the algorithm that outlines the overall steps at a high level without detailing the programming logic. Students then translate this into actual code.
 
-* Give students starter code that includes the function signatures and declarations needed to implement the algorithm. Students fill in the logic line-by-line.
+- Give students starter code that includes the function signatures and declarations needed to implement the algorithm. Students fill in the logic line-by-line.
 
-* For visual learners, show a flow chart or visualization of how the algorithm works. Students use this to guide their code.
+- For visual learners, show a flow chart or visualization of how the algorithm works. Students use this to guide their code.
 
-* Break the implementation down into discrete steps and have students tackle one part at a time. First focus just on the logic to merge two sorted arrays, before writing the full recursive merge sort.
+- Break the implementation down into discrete steps and have students tackle one part at a time. First focus just on the logic to merge two sorted arrays, before writing the full recursive merge sort.
 
-* Model the process of walking through the algorithm logically on a small example input, explaining each step. Ask students to do the same on their own with other inputs.
+- Model the process of walking through the algorithm logically on a small example input, explaining each step. Ask students to do the same on their own with other inputs.
 
-* Provide comments in the code stubs denoting where key loops, comparisons, and function calls need to be added by the student.
+- Provide comments in the code stubs denoting where key loops, comparisons, and function calls need to be added by the student.
 
-* Give struggling students the complete code with errors for them to debug and correct, rather than creating from scratch.
+- Give struggling students the complete code with errors for them to debug and correct, rather than creating from scratch.
 
-* Allow pairing students up to work collaboratively to implement the algorithm.
+- Allow pairing students up to work collaboratively to implement the algorithm.
 
-* Offer code reviews and feedback at regular check-ins before students submit their final working program.
+- Offer code reviews and feedback at regular check-ins before students submit their final working program.
 
 The goal is to provide just enough support to help students get started and work through the key steps on their own. Scaffolding gives students a solid foundation while still requiring their own critical thinking. Adjust the amount of scaffolding up or down based on each student's ability level.
 
@@ -200,53 +200,53 @@ It emphasizes the importance of inclusive computer science (CS) education. With 
 
 ##### Access
 
-* Offering CS in elementary school and integrating it with other subjects.
-* Making CS a required course in middle and high school.
-* Ensuring that selection processes for CS courses are not based on assumptions about students' interests or abilities.
-* Providing clear prerequisites and meaningful chances for students to grow in their CS learning.
-* Considering innovative models like Microsoft Philanthropies TEALS (Technology Education and Literacy in Schools) for co-teaching CS in high schools.
-* Ensuring CS classes are inclusive for students of all abilities, including those with visual impairments or special education needs.
+- Offering CS in elementary school and integrating it with other subjects.
+- Making CS a required course in middle and high school.
+- Ensuring that selection processes for CS courses are not based on assumptions about students' interests or abilities.
+- Providing clear prerequisites and meaningful chances for students to grow in their CS learning.
+- Considering innovative models like Microsoft Philanthropies TEALS (Technology Education and Literacy in Schools) for co-teaching CS in high schools.
+- Ensuring CS classes are inclusive for students of all abilities, including those with visual impairments or special education needs.
 
 ##### Diversity
 
-* **Building Support:** Enlisting administrators, teachers, counselors, families, and students to enhance communication and understanding around CS opportunities.
-* **Including Guidance Counselors:** Working with counselors to ensure they understand CS and promote it to all students.
-* **Introducing Diverse Role Models:** Inviting a diverse group of educators, guest speakers, and role models to connect with students.
-* **Enlisting Students to Promote CS:** Encouraging current CS students to promote education and share what they might learn and create.
-* **Generating Excitement:** Highlighting how CS careers are creative and critical to solving real-world problems.
+- **Building Support:** Enlisting administrators, teachers, counselors, families, and students to enhance communication and understanding around CS opportunities.
+- **Including Guidance Counselors:** Working with counselors to ensure they understand CS and promote it to all students.
+- **Introducing Diverse Role Models:** Inviting a diverse group of educators, guest speakers, and role models to connect with students.
+- **Enlisting Students to Promote CS:** Encouraging current CS students to promote education and share what they might learn and create.
+- **Generating Excitement:** Highlighting how CS careers are creative and critical to solving real-world problems.
 
 ##### Learning Space
 
-* **Incorporating Visuals:** Using posters and displays that show a diverse range of people engaging in CS.
-* **Featuring Real-World Applications:** Representing the cool and important innovations that depend on CS knowledge.
-* **Displaying Student Projects:** Showcasing students' work to sustain interest and pride.
-* **Promoting Collaboration:** Designing the room for guided learning and collaboration.
-* **Accessibility:** Ensuring that the learning space is accessible to students with diverse abilities, including those with physical mobility aids.
-* **Technology Resources:** Making sure that technology requirements or instructional tools are consistently available and accessible.
+- **Incorporating Visuals:** Using posters and displays that show a diverse range of people engaging in CS.
+- **Featuring Real-World Applications:** Representing the cool and important innovations that depend on CS knowledge.
+- **Displaying Student Projects:** Showcasing students' work to sustain interest and pride.
+- **Promoting Collaboration:** Designing the room for guided learning and collaboration.
+- **Accessibility:** Ensuring that the learning space is accessible to students with diverse abilities, including those with physical mobility aids.
+- **Technology Resources:** Making sure that technology requirements or instructional tools are consistently available and accessible.
 
 ##### Instruction
 
-* **Focusing on Problem-Solving:** Emphasizing that there can be multiple solutions to a problem and encouraging exploration and creativity.
-* **Supporting Risk-Taking:** Building a community that promotes collaboration, peer-to-peer learning, and small-group work.
-* **Encouraging Exploration:** Resisting giving immediate solutions and supporting a growth mindset, allowing students to struggle and rewarding their ideas and effort.
+- **Focusing on Problem-Solving:** Emphasizing that there can be multiple solutions to a problem and encouraging exploration and creativity.
+- **Supporting Risk-Taking:** Building a community that promotes collaboration, peer-to-peer learning, and small-group work.
+- **Encouraging Exploration:** Resisting giving immediate solutions and supporting a growth mindset, allowing students to struggle and rewarding their ideas and effort.
 
 ##### Curricular Materials: Giving Students Variety and Choice in their Learning Experiences
 
-* **Sequencing Lessons:** Teach computer science (CS) as a cumulative subject where each lesson builds on the previous one.
-* **Aligning Performance Metrics:** Ensure alignment between student performance metrics and curriculum.
-* **Incorporating Hands-on Learning:** Prioritize hands-on experiences to highlight creativity and problem-solving in CS.
+- **Sequencing Lessons:** Teach computer science (CS) as a cumulative subject where each lesson builds on the previous one.
+- **Aligning Performance Metrics:** Ensure alignment between student performance metrics and curriculum.
+- **Incorporating Hands-on Learning:** Prioritize hands-on experiences to highlight creativity and problem-solving in CS.
 
 ##### Curricular Materials: Selecting Curricular Materials That Highlight Diversity and Inclusion
 
-* **Feature Diverse Cultures:** Include diverse cultures and communities in instructional material.
-* **Avoid Essential Identity:** Present an intersectional approach to understanding the needs and experiences of people without reducing them to stereotypes.
-* **Build on Cultural Assets:** Include lessons that build on students' cultural assets, prior knowledge, and interests.
+- **Feature Diverse Cultures:** Include diverse cultures and communities in instructional material.
+- **Avoid Essential Identity:** Present an intersectional approach to understanding the needs and experiences of people without reducing them to stereotypes.
+- **Build on Cultural Assets:** Include lessons that build on students' cultural assets, prior knowledge, and interests.
 
 ##### Curricular Materials: Incorporating Learning Materials Accessible for All Abilities
 
-* **Follow Universal Design for Learning:** Choose materials that follow this framework to optimize teaching and learning for all people.
-* **Make CS Accessible:** Include tools and curricula that make CS accessible to students with disabilities, such as Quorum, CodeJumper, and Blocks4All.
-* **Scaffold Learning:** Provide supports during initial phases of learning and gradually remove them as students build skills and confidence.
+- **Follow Universal Design for Learning:** Choose materials that follow this framework to optimize teaching and learning for all people.
+- **Make CS Accessible:** Include tools and curricula that make CS accessible to students with disabilities, such as Quorum, CodeJumper, and Blocks4All.
+- **Scaffold Learning:** Provide supports during initial phases of learning and gradually remove them as students build skills and confidence.
 
 ### CSTA: Reflecting on Computer Science Pedagogy - 12 Pedagogical Principles
 
@@ -256,26 +256,26 @@ Some of these principles include prioritizing foundational concepts, using a var
 
 These principles are designed to guide effective teaching and learning in computing, particularly as the field continues to evolve. Here is a summary of the 12 principles along with examples that exemplify each principle:
 
-* **Lead with Concepts:** Utilizing glossaries, concept maps, and regular recall and revision to support the acquisition of key concepts, terms, and vocabulary.
+- **Lead with Concepts:** Utilizing glossaries, concept maps, and regular recall and revision to support the acquisition of key concepts, terms, and vocabulary.
 
-* **Work Together:** Encouraging collaboration through pair programming, peer instruction, and structured group tasks to stimulate classroom dialogue and shared understanding.
+- **Work Together:** Encouraging collaboration through pair programming, peer instruction, and structured group tasks to stimulate classroom dialogue and shared understanding.
 
-* **Get Hands-On:** Using physical computing and making activities, such as combining electronics and programming with arts and crafts, to provide tactile and sensory experiences.
+- **Get Hands-On:** Using physical computing and making activities, such as combining electronics and programming with arts and crafts, to provide tactile and sensory experiences.
 
-* **Unplug, Unpack, Repack:** Teaching new concepts by unpacking complex terms, exploring them in unplugged contexts, and then repacking the understanding into the original concept, using an approach called semantic waves.
+- **Unplug, Unpack, Repack:** Teaching new concepts by unpacking complex terms, exploring them in unplugged contexts, and then repacking the understanding into the original concept, using an approach called semantic waves.
 
-* **Model Everything:** Modeling processes or practices, such as debugging code or binary number conversions, using techniques like worked examples and live coding.
+- **Model Everything:** Modeling processes or practices, such as debugging code or binary number conversions, using techniques like worked examples and live coding.
 
-* **Foster Program Comprehension:** Utilizing activities like debugging, tracing, and Parson's Problems to consolidate knowledge and understanding of program function and structure.
+- **Foster Program Comprehension:** Utilizing activities like debugging, tracing, and Parson's Problems to consolidate knowledge and understanding of program function and structure.
 
-* **Create Projects:** Implementing project-based learning activities, focusing on design and evaluation against specific criteria, to apply and consolidate knowledge.
+- **Create Projects:** Implementing project-based learning activities, focusing on design and evaluation against specific criteria, to apply and consolidate knowledge.
 
-* **Add Variety:** Providing activities with varying levels of direction and support, ranging from highly structured to exploratory tasks, to engage all pupils and encourage independence.
+- **Add Variety:** Providing activities with varying levels of direction and support, ranging from highly structured to exploratory tasks, to engage all pupils and encourage independence.
 
-* **Challenge Misconceptions:** Using formative questioning, concept mapping, peer instruction, or quizzes to uncover and address misconceptions.
+- **Challenge Misconceptions:** Using formative questioning, concept mapping, peer instruction, or quizzes to uncover and address misconceptions.
 
-* **Make Concrete:** Bringing abstract concepts to life with real-world examples, analogies, storytelling, and connections to other curriculum subjects.
+- **Make Concrete:** Bringing abstract concepts to life with real-world examples, analogies, storytelling, and connections to other curriculum subjects.
 
-* **Structure Lessons:** Using supportive frameworks like PRIMM (Predict, Run, Investigate, Modify, Make) and Use-Modify-Create when planning lessons to ensure differentiation.
+- **Structure Lessons:** Using supportive frameworks like PRIMM (Predict, Run, Investigate, Modify, Make) and Use-Modify-Create when planning lessons to ensure differentiation.
 
-* **Read and Explore Code First:** Focusing first on code 'reading' activities, encouraging pupils to review and interpret blocks of code, to augment their ability to write code.
+- **Read and Explore Code First:** Focusing first on code 'reading' activities, encouraging pupils to review and interpret blocks of code, to augment their ability to write code.

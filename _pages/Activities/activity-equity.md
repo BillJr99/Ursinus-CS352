@@ -84,37 +84,37 @@ tags:
 This article emphasizes the importance of equity in computer science education, stating that it must be at the forefront of any reform effort. Equity is defined not only by the availability of classes but also by the teaching methods, recruitment strategies, and classroom culture that support diverse learners and promote retention.  
 It highlights the following key points:
 
-* Equity is critical for computer science education reform efforts. This involves appropriate supports for students, how classes are taught, student recruitment, and supporting diverse learners in the classroom.
+- Equity is critical for computer science education reform efforts. This involves appropriate supports for students, how classes are taught, student recruitment, and supporting diverse learners in the classroom.
 
-* Many students today have limited access to computer science education. Fewer than half of schools offer meaningful CS courses. Underrepresented groups like minorities, females, and rural students have the least access.
+- Many students today have limited access to computer science education. Fewer than half of schools offer meaningful CS courses. Underrepresented groups like minorities, females, and rural students have the least access.
 
-* Several groups are significantly underrepresented in high school AP computer science exams, college computer science majors, and computing occupations.
+- Several groups are significantly underrepresented in high school AP computer science exams, college computer science majors, and computing occupations.
 
-* Stereotypes persist that computer scientists are overwhelmingly white or Asian males. Many females have less confidence in learning computer science.
+- Stereotypes persist that computer scientists are overwhelmingly white or Asian males. Many females have less confidence in learning computer science.
 
-* But most Americans believe computer science is as important as core subjects, and parents want CS offered in schools. Taking AP CS makes students much more likely to major in it.
+- But most Americans believe computer science is as important as core subjects, and parents want CS offered in schools. Taking AP CS makes students much more likely to major in it.
 
-* The framework aims for equity through its diverse writing team, concepts and practices that support inclusion, and applicability of CS for all students.
+- The framework aims for equity through its diverse writing team, concepts and practices that support inclusion, and applicability of CS for all students.
 
-* Practical approaches like block coding, accommodations for disabilities, and courses designed to broaden participation can increase equity in computer science education.
+- Practical approaches like block coding, accommodations for disabilities, and courses designed to broaden participation can increase equity in computer science education.
 
 ### The Need for Equity in Computer Science Education
 
-* **Lack of Access:** Fewer than half of K–12 schools offer meaningful computer science courses, with Native American, Black, Latino, lower-income, and rural areas having the least access.
-* **Underrepresentation:** There is a significant underrepresentation of females, Blacks, Hispanics, and American Indians in computer science education and the related industry.
-* **Stereotypes:** Stereotypes persist in media portrayals of computer scientists, affecting perceptions and confidence among females.
-* **The Bright Side:** Despite these challenges, there is a strong belief in the importance of computer science education, and students who take AP Computer Science in high school are more likely to major in the field.
+- **Lack of Access:** Fewer than half of K–12 schools offer meaningful computer science courses, with Native American, Black, Latino, lower-income, and rural areas having the least access.
+- **Underrepresentation:** There is a significant underrepresentation of females, Blacks, Hispanics, and American Indians in computer science education and the related industry.
+- **Stereotypes:** Stereotypes persist in media portrayals of computer scientists, affecting perceptions and confidence among females.
+- **The Bright Side:** Despite these challenges, there is a strong belief in the importance of computer science education, and students who take AP Computer Science in high school are more likely to major in the field.
 
 ### Equity in the Framework
-* **Diverse Team:** The writers and advisors of the framework were chosen to reflect diversity in gender, race, ethnicity, and institutional representation.
-* **Concepts and Practices:** The framework emphasizes practices that allow diverse learners to demonstrate understanding, including English language learners.
-* **Learning for All:** The framework is designed for all students, not just “gifted” or “honors” students, and emphasizes a comprehensive foundation in computer science.
-* **Efforts to Increase Access and Opportunity:** Practical approaches are highlighted to increase equity, including reaching young students and beginners, students with disabilities, females, and underrepresented minorities.
+- **Diverse Team:** The writers and advisors of the framework were chosen to reflect diversity in gender, race, ethnicity, and institutional representation.
+- **Concepts and Practices:** The framework emphasizes practices that allow diverse learners to demonstrate understanding, including English language learners.
+- **Learning for All:** The framework is designed for all students, not just “gifted” or “honors” students, and emphasizes a comprehensive foundation in computer science.
+- **Efforts to Increase Access and Opportunity:** Practical approaches are highlighted to increase equity, including reaching young students and beginners, students with disabilities, females, and underrepresented minorities.
 
 ### Key Highlights
 
-* **Blocks-based Programming Languages:** Tools like Scratch allow students to program without typing errors and foster social communities for learning.
-* **Universal Design for Learning (UDL):** Learning accommodations and curricular modifications can be applied to differentiate instruction.
-* **Accessible Programming Languages:** Languages like Quorum are accessible to students with visual impairments.
-* **Specialized Curriculum Resources:** Groups like ACCESS CS10K have developed resources and professional development for teachers of students with disabilities.
-* **Programs for Underrepresented Minorities:** Initiatives like Exploring Computer Science aim to reach females and underrepresented minorities.
+- **Blocks-based Programming Languages:** Tools like Scratch allow students to program without typing errors and foster social communities for learning.
+- **Universal Design for Learning (UDL):** Learning accommodations and curricular modifications can be applied to differentiate instruction.
+- **Accessible Programming Languages:** Languages like Quorum are accessible to students with visual impairments.
+- **Specialized Curriculum Resources:** Groups like ACCESS CS10K have developed resources and professional development for teachers of students with disabilities.
+- **Programs for Underrepresented Minorities:** Initiatives like Exploring Computer Science aim to reach females and underrepresented minorities.

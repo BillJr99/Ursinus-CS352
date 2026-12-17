@@ -34,19 +34,19 @@ Research has shown several benefits of pair programming. According to Cockburn e
 Specifically, Cockburn, et al, raise the following key benefits of pair programming, both in school and in an industry environment:
 Through interviews and controlled experiments, the authors found pair programming improves design quality, reduces defects, enhances technical skills, and improves team communications, while only costing about 15% more than solo programming.
 
-* A controlled experiment found pair programming took about 15% more time than solo programming, but resulted in 15% fewer defects. The defect reduction saves more money than the extra development time costs.
+- A controlled experiment found pair programming took about 15% more time than solo programming, but resulted in 15% fewer defects. The defect reduction saves more money than the extra development time costs.
 
-* Surveys showed most programmers, both professionals and students, enjoyed pair programming more than solo programming.
+- Surveys showed most programmers, both professionals and students, enjoyed pair programming more than solo programming.
 
-* Pairs produced programs with fewer lines of code than solo programmers, indicating superior designs. Interviews supported this.
+- Pairs produced programs with fewer lines of code than solo programmers, indicating superior designs. Interviews supported this.
 
-* Pair programming provides continuous code reviews as partners look over each other's work. This catches mistakes early and promotes learning.
+- Pair programming provides continuous code reviews as partners look over each other's work. This catches mistakes early and promotes learning.
 
-* Pairs reported solving problems faster through "pair relaying", dividing work and sharing insights.
+- Pairs reported solving problems faster through "pair relaying", dividing work and sharing insights.
 
-* Partners teach each other constantly, enhancing learning. Statistical data confirmed students learned faster with pair programming.
+- Partners teach each other constantly, enhancing learning. Statistical data confirmed students learned faster with pair programming.
 
-* Pair programming improves communication and teamwork. Partners learn to work together and spread system knowledge between themselves.
+- Pair programming improves communication and teamwork. Partners learn to work together and spread system knowledge between themselves.
 
 ## Think-Pair-Share
 
@@ -72,9 +72,9 @@ The study provides evidence that active learning with TPS enhances learning comp
 Several studies have shown the benefits of using think-pair-share in the CS classroom. Think-pair-share can improve students' problem-solving abilities and critical thinking skills. It also encourages active learning, engagement, and participation.  
 Specific benefits include:
 
-* **Enhanced Engagement:** TPS can increase student engagement by encouraging active participation and collaboration.
-* **Diverse Perspectives:** By allowing students to work in pairs, TPS promotes the sharing of diverse perspectives, leading to a richer understanding of the subject matter.
-* **Formative Assessment:** Instructors can use the "Share" phase to gauge student understanding and identify areas where further clarification may be needed.
+- **Enhanced Engagement:** TPS can increase student engagement by encouraging active participation and collaboration.
+- **Diverse Perspectives:** By allowing students to work in pairs, TPS promotes the sharing of diverse perspectives, leading to a richer understanding of the subject matter.
+- **Formative Assessment:** Instructors can use the "Share" phase to gauge student understanding and identify areas where further clarification may be needed.
 
 ### Example: Think-Pair-Share in Python
 
