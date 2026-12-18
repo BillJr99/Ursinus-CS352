@@ -36,7 +36,7 @@ In CS-POGIL, students explore, analyze and construct their understanding of a co
 
 <details><summary>Speaker notes</summary>
 
-Compare the sentences. The ones that mention students constructing the idea, and not hearing it, are closest.
+Read a few sentences aloud. Listen for who is doing the thinking, the teacher or the students. Follow up: what in today's activity shows that?
 
 </details>
 
@@ -53,7 +53,7 @@ Role cards spell out what each role does. Rotate the roles regularly.
 
 <details><summary>Speaker notes</summary>
 
-Rotating matters. The quiet student who always records never gets to present.
+Watch for teams that give the same student the same role. Ask: what would you learn from a role you have not played?
 
 </details>
 
@@ -62,6 +62,8 @@ Rotating matters. The quiet student who always records never gets to present.
 Refer to the class activity [Pixel Pandemonium](https://www.billmongan.com/Ursinus-CS173/DrawingCanvas), developed by Jeffrey L. Popyack and William M. Mongan. Take your roles and use the role cards below. Discuss and answer the questions on the next slide, and prepare to share them with the class.
 
 <iframe src="https://web.archive.org/web/20240813015155/https://www.pogil.org/uploads/attachments/cj54ar2v7005flbx4u5cngrsm-pogillaminatedrolecards-final.pdf" width="100%" height="500px"></iframe>
+
+If the cards do not load, [open the POGIL role cards](https://web.archive.org/web/20240813015155/https://www.pogil.org/uploads/attachments/cj54ar2v7005flbx4u5cngrsm-pogillaminatedrolecards-final.pdf) directly.
 
 <details><summary>Speaker notes</summary>
 
@@ -82,7 +84,7 @@ Give teams ten minutes with the canvas before they see the questions. Circulate 
 
 <details><summary>Speaker notes</summary>
 
-Notice that each question leans on something visible in the model. A good guided question can be answered by looking closely, not by recalling a definition.
+Ask teams to point to the spot in the model that each answer came from. Listen for questions where nobody can point to anything.
 
 </details>
 
