@@ -47,7 +47,7 @@ This works well as a think-pair-share or a POGIL-style exercise. Do not peek at 
 
 <a href="https://www.flickr.com/photos/vandycft/29428436431" title="Bloom&#x27;s Taxonomy"><img src="https://live.staticflickr.com/8231/29428436431_c12484fd8c_b.jpg" width="960" height="540" alt="Bloom&#x27;s Taxonomy"/></a>
 
-Bloom's Taxonomy ranks learning objectives by the cognitive skill they need. Reading: [Bloom's Taxonomy](https://cft.vanderbilt.edu/guides-sub-pages/blooms-taxonomy/) from Vanderbilt.
+Bloom's Taxonomy ranks learning objectives by the cognitive skill they need. Reading: [Bloom's Taxonomy](https://cft.vanderbilt.edu/guides-sub-pages/blooms-taxonomy/) from Vanderbilt (image: Vanderbilt Center for Teaching, on [Flickr](https://www.flickr.com/photos/vandycft/29428436431)).
 
 **Discuss:** Consider a lesson on Bloom's Taxonomy. What are examples of questions at each layer that would demonstrate competence with the framework?
 
@@ -55,7 +55,7 @@ Bloom's Taxonomy ranks learning objectives by the cognitive skill they need. Rea
 
 <details><summary>Speaker notes</summary>
 
-The bottom is remembering and the top is creating. People often say the top is "best," and that is the next question for you. For now, just get the order into your head.
+Listen for teams that get the order from memory and those that reason it out. Follow up: does the top level mean "best"? Come back to that on the next slides.
 
 </details>
 
@@ -73,7 +73,7 @@ The bottom is remembering and the top is creating. People often say the top is "
 
 <details><summary>Speaker notes</summary>
 
-Remembering gives students a foundation. Understanding lets you check that they can paraphrase hard ideas. Applying asks them to solve problems with what they know. Notice that none of these is a bad level. They are the base of the others.
+Ask teams to say what a student would hand in for each level. Follow up: is any of these three a bad level to assess?
 
 </details>
 
@@ -87,11 +87,19 @@ Remembering gives students a foundation. Understanding lets you check that they 
 
 **Discuss:** Is it better to focus only on one layer of Bloom? Why or why not?
 
+Varying the level of Bloom's Taxonomy in authentic assessment:
+
+1. **Diverse skill development:** target skills from basic recall to creative synthesis.
+2. **Holistic understanding:** students understand, apply, analyze, evaluate and create, not only memorize.
+3. **Customized learning paths:** instruction and assessment can differ for diverse needs and styles.
+4. **Enhanced engagement:** different cognitive levels keep learning stimulating and challenging.
+5. **Preparation for real-world challenges:** it mimics the many-sided problems students will meet in their careers.
+
 **Do:** Pick a lab from this course and decide which level it mostly asks for.
 
 <details><summary>Speaker notes</summary>
 
-Analyzing builds critical thinking, evaluating builds the habit of defending a choice, and creating builds creativity and synthesis. Varying the levels also gives each student a way in, keeps the work engaging, and mirrors the real-world problems they will meet in a career.
+Ask teams to defend one position on mixing levels. Listen for reasons that name a student, not just a level. Follow up: what would you lose by assessing only the top level?
 
 </details>
 
@@ -114,7 +122,7 @@ Analyzing builds critical thinking, evaluating builds the habit of defending a c
 
 <details><summary>Speaker notes</summary>
 
-This table is your reference for the rest of the course. Come back to it when you write goals for the UbD lesson plan and the unit design labs. Right now, keep it covered.
+This table is your reference for the rest of the course. Ask teams to keep it covered until they commit to their sort.
 
 </details>
 
@@ -134,7 +142,7 @@ Sort these verbs into the six levels. Some are arguable, and that is the point. 
 
 <details><summary>Speaker notes</summary>
 
-Walk around and listen for the arguments. "Debug" is a great one. A student who debugs a one-line typo is analyzing a little. A student who debugs a race condition in someone else's code is evaluating and creating. The task sets the level.
+Walk around and listen for the arguments. Ask teams to read their reason for one debated verb aloud. Follow up: what changes if the task changes but the verb stays?
 
 </details>
 
@@ -151,13 +159,19 @@ A middle-school lesson on **binary number encoding**, one goal per level:
 | Evaluate | Justify | Students will be able to **justify** a choice of number of bits for a given application (e.g., storing ages vs. world population). |
 | Create | Design | Students will be able to **design** their own encoding scheme for a non-numeric domain (e.g., colors or emojis) and document its capacity. |
 
+Notice three properties of each goal. They are your quality criteria:
+
+- It begins "Students will be able to..." followed by an **observable verb**. You could watch or read something and check it.
+- The verb's Bloom level matches the **cognitive work** the task actually demands, not just the word chosen.
+- The goal implies its own **assessment**: each row tells you what evidence to collect.
+
 **Discuss:** Consider a unit on binary number encoding. What would be a good example of an assessment question or activity that matches each layer?
 
 **Do:** For each row, say what evidence you would collect.
 
 <details><summary>Speaker notes</summary>
 
-Three things make these good goals. Each begins "Students will be able to" and then an observable verb. The verb's level matches the thinking the task actually needs. And each goal implies its own assessment: you can see what evidence to gather.
+Ask teams to read their evidence column aloud. Listen for evidence a student could actually hand in or demonstrate.
 
 </details>
 
@@ -191,11 +205,12 @@ Expect the middle levels to be the hardest. If a goal says "create" but the stud
 
 <details><summary>Speaker notes</summary>
 
-First lessons lean toward remember and understand, and last lessons lean toward evaluate and create. That is a pattern, not a rule. Backwards design starts from the last lesson, so write that goal first.
+Ask for a defended answer for the first and last lesson of a real unit. Follow up: if backwards design starts at the end, which goal do you write first?
 
 </details>
 
 ## Further Reading
 
 - [Bloom's Taxonomy](https://cft.vanderbilt.edu/guides-sub-pages/blooms-taxonomy/)
+- [Feedback in Practice - Research for Teachers](https://web.archive.org/web/20230603081710/https://tanginstitute.andover.edu/files/Feedback-in-Practice.pdf)
 - [Feedback in Practice - Research for Teachers](https://web.archive.org/web/20230603081710/https://tanginstitute.andover.edu/files/Feedback-in-Practice.pdf)
