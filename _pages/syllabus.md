@@ -593,7 +593,7 @@ schedule:
         rlink: "https://k12cs.org/equity-in-computer-science-education/"
   - week: "14"
     date: "0"
-    title: "Teaching AI in K-12"
+    title: "Teaching AI in K-12: Review and Workshop"
     link: "Activities/liascript-aieducation.md"
     liapage: true
     deliverables:
@@ -609,7 +609,7 @@ schedule:
         rlink: "http://tsl.mit.edu/ai-guidebook"
   - week: "14"
     date: "1"
-    title: "Teaching Data Science"
+    title: "Teaching Data Science: Review and Workshop"
     link: "Activities/liascript-datascienceeducation.md"
     liapage: true
     deliverables:
