@@ -179,7 +179,7 @@ schedule:
     title: "Course Overview"
     link: "../Ursinus-CS352-Overview"
     deliverables:
-      - dtitle: "Informal Writing: Warmup Handed Out"
+      - dtitle: "Written Assignment: Warmup Handed Out"
         dlink: "Assignments/Warmup"
         points: 15
         rubricpath: "_pages/Assignments/asmt-warmup.md"
@@ -192,7 +192,7 @@ schedule:
     link: "Activities/liascript-whatiscs.md"
     liapage: true
     deliverables:
-      - dtitle: "code.org Lightning Talk Handed Out"
+      - dtitle: "Curriculum Development Lab: code.org Lightning Talk Handed Out"
         dlink: "Labs/CodeOrgLightningTalk"
         points: 10
         submission_types: "written"
@@ -220,16 +220,16 @@ schedule:
     date: "1"
     title: "code.org Lightning Talks"
     deliverables:
-      - dtitle: "Informal Writing: Warmup Due"
+      - dtitle: "Written Assignment: Warmup Due"
         dlink: "Assignments/Warmup"
         points: 15
         rubricpath: "_pages/Assignments/asmt-warmup.md"
-      - dtitle: "Lightning Talk Handed Out"
+      - dtitle: "Curriculum Development Lab: Lightning Talk Handed Out"
         dlink: "Labs/LightningTalk"
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Labs/lab-lightningtalk.md"
-      - dtitle: "code.org Lightning Talk Due"
+      - dtitle: "Curriculum Development Lab: code.org Lightning Talk Due"
         dlink: "Labs/CodeOrgLightningTalk"
         points: 10
         submission_types: "written"
@@ -262,7 +262,7 @@ schedule:
     link: "Activities/liascript-rubriccontract.md"
     liapage: true
     deliverables:
-      - dtitle: "Informal Writing: Framing Your Lightning Talk in UbD Handed Out"
+      - dtitle: "Written Assignment: Framing Your Lightning Talk in UbD Handed Out"
         dlink: "Assignments/FramingLightningUBD"
         points: 100
         submission_types: "written"
@@ -276,7 +276,7 @@ schedule:
     date: "1"
     title: "Lightning Talks"
     deliverables:
-      - dtitle: "Lightning Talk Due"
+      - dtitle: "Curriculum Development Lab: Lightning Talk Due"
         dlink: "Labs/LightningTalk"
         points: 10
         rubricpath: "_pages/Labs/lab-lightningtalk.md"
@@ -285,12 +285,12 @@ schedule:
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Reflections/reflection-lightningtalk.md"
-      - dtitle: "UbD Lesson Plan Handed Out"
+      - dtitle: "Curriculum Development Lab: UbD Lesson Plan Handed Out"
         dlink: "Labs/UbDLessonPlan"
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Labs/lab-ubdlessonplan.md"
-      - dtitle: "Informal Writing: Framing Your Lightning Talk in UbD First Draft Due"
+      - dtitle: "Written Assignment: Framing Your Lightning Talk in UbD First Draft Due"
         dlink: "Assignments/FramingLightningUBD"
         points: 9
         rubricpath: "_pages/Assignments/assignment-framinglightningubd.md"
@@ -332,7 +332,7 @@ schedule:
     date: "0"
     title: "UbD Lightning Talks"
     deliverables:
-      - dtitle: "Informal Writing: Framing Your Lightning Talk in UbD Due"
+      - dtitle: "Written Assignment: Framing Your Lightning Talk in UbD Due"
         dlink: "Assignments/FramingLightningUBD"
         points: 100
         submission_types: "written"
@@ -343,12 +343,12 @@ schedule:
     link: "Activities/liascript-collaboration.md"
     liapage: true
     deliverables:
-      - dtitle: "UbD Lesson Plan Due"
+      - dtitle: "Curriculum Development Lab: UbD Lesson Plan Due"
         dlink: "Labs/UbDLessonPlan"
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Labs/lab-ubdlessonplan.md"
-      - dtitle: "Assessment Plan Handed Out"
+      - dtitle: "Curriculum Development Lab: Assessment Plan Handed Out"
         dlink: "Labs/Assessment"
         points: 10
         submission_types: "written"
@@ -376,7 +376,7 @@ schedule:
     date: "1"
     title: "Universal Design for Learning"
     deliverables:
-      - dtitle: "Assessment Plan Due"
+      - dtitle: "Curriculum Development Lab: Assessment Plan Due"
         dlink: "Labs/Assessment"
         points: 10
         submission_types: "written"
@@ -399,7 +399,7 @@ schedule:
       - rtitle: "CS Education Chapter 10"
         rlink: false
     deliverables:
-      - dtitle: "Unplugged Activity Handed Out"
+      - dtitle: "Curriculum Development Lab: Unplugged Activity Handed Out"
         dlink: "Labs/Unplugged"
         points: 10
         submission_types: "written"
@@ -413,7 +413,7 @@ schedule:
         points: 100
         submission_types: "written"
         rubricpath: "_pages/Projects/project-technicalproject.md"
-      - dtitle: "Informal Writing: CS4All and UDL Handed Out"
+      - dtitle: "Written Assignment: CS4All and UDL Handed Out"
         dlink: "Assignments/CS4AllUDL"
         points: 100
         submission_types: "written"
@@ -431,12 +431,12 @@ schedule:
     date: "0"
     title: "CS4All and UDL: Multiple Means of Engagement"
     deliverables:
-      - dtitle: "Unplugged Activity Due"
+      - dtitle: "Curriculum Development Lab: Unplugged Activity Due"
         dlink: "Labs/Unplugged"
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Labs/lab-unplugged.md"
-      - dtitle: "Informal Writing: CS4All and UDL First Draft Due"
+      - dtitle: "Written Assignment: CS4All and UDL First Draft Due"
         dlink: "Assignments/CS4AllUDL"
         points: 9
         rubricpath: "_pages/Assignments/assignment-cs4alludl.md"
@@ -457,12 +457,12 @@ schedule:
     date: "0"
     title: "POGIL in Computer Science"
     deliverables:
-      - dtitle: "Informal Writing: CS4All and UDL Due"
+      - dtitle: "Written Assignment: CS4All and UDL Due"
         dlink: "Assignments/CS4AllUDL"
         points: 100
         submission_types: "written"
         rubricpath: "_pages/Assignments/assignment-cs4alludl.md"
-      - dtitle: "Informal Writing: CS Across the Disciplines Handed Out"
+      - dtitle: "Written Assignment: CS Across the Disciplines Handed Out"
         dlink: "Assignments/UbiquitousCS"
         points: 100
         submission_types: "written"
@@ -473,7 +473,7 @@ schedule:
     link: "Activities/liascript-csunitdesign.md"
     liapage: true
     deliverables:
-      - dtitle: "POGIL Activity Handed Out"
+      - dtitle: "Curriculum Development Lab: POGIL Activity Handed Out"
         dlink: "Labs/POGIL"
         points: 10
         submission_types: "written"
@@ -513,12 +513,12 @@ schedule:
         submission_types: "written"
         rubricpath: "_pages/Projects/proj-servicelearning.md"
         rubricsection: first_draft
-      - dtitle: "POGIL Activity Due"
+      - dtitle: "Curriculum Development Lab: POGIL Activity Due"
         dlink: "Labs/POGIL"
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Labs/lab-pogil.md"
-      - dtitle: "Informal Writing: CS Across the Disciplines First Draft Due"
+      - dtitle: "Written Assignment: CS Across the Disciplines First Draft Due"
         dlink: "Assignments/UbiquitousCS"
         points: 9
         rubricpath: "_pages/Assignments/assignment-ubiquitouscs.md"
@@ -597,7 +597,7 @@ schedule:
     link: "Activities/liascript-aieducation.md"
     liapage: true
     deliverables:
-      - dtitle: "Informal Writing: CS Across the Disciplines Due"
+      - dtitle: "Written Assignment: CS Across the Disciplines Due"
         dlink: "Assignments/UbiquitousCS"
         points: 100
         submission_types: "written"
