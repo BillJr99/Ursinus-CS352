@@ -111,7 +111,7 @@ Then the cycle starts again.
 
 <details><summary>Speaker notes</summary>
 
-Step 4 is the one people skip. If the evidence shows the class is lost, a good teacher changes the next ten minutes. Otherwise it is only measurement.
+Listen for teams that mention step 4. Ask: what would you change in the next ten minutes if your evidence showed half the class was lost?
 
 </details>
 
@@ -130,7 +130,7 @@ Summative assessment happens at the end of a learning period. It measures achiev
 
 <details><summary>Speaker notes</summary>
 
-Summative does not mean bad. A final project is a fine summative task. The question is whether students had formative chances before it.
+Listen for whether teams treat summative as a bad word. Ask: what formative chances would students need before this task?
 
 </details>
 
