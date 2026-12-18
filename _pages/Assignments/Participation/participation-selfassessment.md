@@ -8,6 +8,7 @@ info:
   coursenum: CS352
   points: 10
   submission: "Submit a document that discusses the items specified on this page."
+  purpose: "Look at your own participation the way an observer would, and give yourself an honest grade with evidence."
   rubric:
   - weight: 12
     description: Grade stated, out of the points given
@@ -19,20 +20,20 @@ info:
     description: Evaluation against the areas from your pre-assessment
     preemerging: The pre-assessment areas are not mentioned.
     beginning: The areas are listed with no evaluation.
-    progressing: Each area is evaluated, with one area that has no evidence.
-    proficient: Each area from your pre-assessment is evaluated with evidence of how you did.
+    progressing: Each area is evaluated, but one has no evidence.
+    proficient: Each area from your pre-assessment is evaluated, with evidence of how you did.
   - weight: 15
     description: Coverage of the listed considerations
     preemerging: Fewer than two of the considerations are covered.
-    beginning: Two or three are covered (on time, attendance, participation, effort, readings, helping classmates, what the class led you to question).
+    beginning: Two or three are covered.
     progressing: Four or five are covered.
-    proficient: At least six of the considerations are covered with a sentence or two each.
+    proficient: At least six of the seven considerations are covered, a sentence or two each.
   - weight: 16
     description: Evidence and a third-person view
     preemerging: No evidence.
     beginning: Claims with no examples.
     progressing: Some examples, with a one-sided view.
-    proficient: Specific examples, written as if you were observing yourself, honest and not overly harsh.
+    proficient: Specific examples, written as if you were watching yourself, honest and not overly harsh.
   - weight: 12
     description: Contribution to classmates' learning
     preemerging: Not addressed.
@@ -41,78 +42,89 @@ info:
     proficient: Specific ways you improved others' learning (questions, active listening) and they improved yours.
   - weight: 5
     description: Submitted on time
-    preemerging: Submitted 6 to 10 days late, or only part of the work was in by then. Canvas closes the item 10 days after the due date (or on the last class day), and nothing is accepted in finals week.
-    beginning: Submitted 2 to 5 days late, so a 20 to 50 percent late penalty applies (10 percent per day).
-    progressing: Submitted 1 day late, so a 10 percent late penalty applies.
+    preemerging: Submitted 6 to 10 days late, or only part was in by then. Canvas closes the item 10 days after the due date (or on the last class day), and nothing is accepted in finals week.
+    beginning: Submitted 2 to 5 days late, so a 20 to 50 percent penalty applies (10 percent per day).
+    progressing: Submitted 1 day late, so a 10 percent penalty applies.
     proficient: Everything was submitted by the due date and time.
   - weight: 4
     description: Submission logistics
-    preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
-    beginning: 'Several problems: the work came in pieces or in more than one submission, the file type is not the one requested, or links need a permission change before they open.'
-    progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
-    proficient: Submitted once, in the place and method this page asks for (Canvas, as one document that discusses the items on this page, with the grade out of the points given). Every file opens and every link works.
+    preemerging: Not submitted where this page says (for example only emailed), or the file will not open.
+    beginning: 'Several problems: pieces or repeat submissions, a file type other than PDF or Word, or links that need a permission change.'
+    progressing: In the right place and format with one small problem.
+    proficient: Submitted once in Canvas as one document, with the grade out of the points given. Every file opens.
   - weight: 4
-    description: Documentation
-    preemerging: 'Most of these are missing: your name, the date, the grade and its total, headings for each pre-assessment area, and evidence for each claim.'
-    beginning: 'Two or three of these are missing or incomplete: your name, the date, the grade and its total, headings for each pre-assessment area, and evidence for each claim.'
-    progressing: 'One of these is missing or unclear: your name, the date, the grade and its total, headings for each pre-assessment area, and evidence for each claim.'
-    proficient: 'All of these are present, so a reader can follow your work without asking you anything: your name, the date, the grade and its total, headings for each pre-assessment area, and evidence for each claim.'
+    description: Documented
+    preemerging: 'Most of these are missing: your name, the date, the grade and its total, a heading for each pre-assessment area, and evidence for each claim.'
+    beginning: 'Two or three of these are missing or incomplete: name, date, grade and total, area headings, evidence.'
+    progressing: 'One of these is missing or unclear: name, date, grade and total, area headings, evidence.'
+    proficient: 'All are present, so a reader can follow your work without asking you anything: name, date, grade and total, a heading for each area, evidence for each claim.'
   - weight: 4
     description: All required files included
-    preemerging: 'Most required items are missing, and at most one is present: one document with the grade, the evaluation against the pre-assessment areas, and the evidence.'
-    beginning: 'One main item is missing, empty or a placeholder. Required items: one document with the grade, the evaluation against the pre-assessment areas, and the evidence.'
-    progressing: 'All main items are present, but one minor item is missing, such as a supplemental file or a reference list. Required items: one document with the grade, the evaluation against the pre-assessment areas, and the evidence.'
-    proficient: 'Every required item is present and opens: one document with the grade, the evaluation against the pre-assessment areas, and the evidence.'
+    preemerging: The document is missing, or it has at most one of the grade, the area evaluations and the evidence.
+    beginning: One of the grade, the area evaluations or the evidence is missing or a placeholder.
+    progressing: All three are there, but one is very thin.
+    proficient: One document has the grade, the evaluation of each pre-assessment area, and the evidence, and it opens.
   - weight: 3
     description: Nothing extraneous
-    preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (a copy of the pre-assessment, a copy of this page, or system files).'
-    beginning: 'Several extra files, or an old draft submitted next to the final version.'
-    progressing: 'One extra file or leftover, such as a duplicate copy or a temporary file.'
-    proficient: 'Only the required work is submitted. None of these appear: a copy of the pre-assessment, a copy of this page, or system files.'
+    preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong.'
+    beginning: Several extra files, or an old draft submitted next to the final version.
+    progressing: One extra file or leftover, such as a duplicate or a temporary file.
+    proficient: 'Only the document is submitted. No copy of the pre-assessment, copy of this page, or system files.'
   - weight: 4
-    description: Organization
-    preemerging: 'No clear order, so the reader cannot tell where one part ends and the next begins.'
-    beginning: 'Some structure, but parts are out of order or formatted inconsistently.'
-    progressing: 'Clearly organized, with a few lapses in order or formatting.'
-    proficient: 'Easy to navigate, in a logical order, with consistent formatting: grade first, then each pre-assessment area in order, then the other considerations.'
+    description: Well organized
+    preemerging: No clear order, so the reader cannot tell where one part ends and the next begins.
+    beginning: Some structure, but parts are out of order or formatted inconsistently.
+    progressing: Clearly organized, with a few lapses in order or formatting.
+    proficient: 'Easy to navigate, with consistent formatting: grade first, then each pre-assessment area in order, then the other considerations.'
   - weight: 3
-    description: Naming
-    preemerging: Names do not identify the work or its author, or ignore the names this assignment specifies.
-    beginning: Names are vague or inconsistent (for example final2 or untitled), or only some follow the names this assignment specifies.
-    progressing: Names are mostly clear and follow the assignment, with one or two lapses in the convention.
-    proficient: Files follow the names this assignment specifies, or else a reasonable naming convention of your choosing, applied consistently. No particular convention is required.
+    description: Properly named
+    preemerging: Names do not identify the work or its author.
+    beginning: Names are vague or inconsistent (for example final2 or untitled).
+    progressing: Names are mostly clear and consistent, with one or two lapses.
+    proficient: The name says whose work it is and which assignment, in the same convention as your other files for this course.
 
 tags:
   - participation
   
 ---
 
-At various times during the course, you will be asked to write a brief self-assessment \[[^1]\] (one page is fine, though there is no limit) that includes a grade on your performance to date (out of the number of points given here).
+Several times this term you write a short self-assessment \[[^1]\] with a grade for your performance so far, out of the points given here. One page is fine. There is no limit.
 
-## Self-Assessment
+## What to Do
 
-During each self-assessment, you should evaluate and provide a grade on your performance in light of the areas you highlighted in the [Pre-Assessment](./PreAssessment) stage.  Areas to consider in your self-evaluation might include some or all of the following items (and beyond) \[[^1]\]:
+1. Reread your [Pre-Assessment](./PreAssessment). Give each area you named a heading, and say how you did, with an example.
+2. Cover at least six of these, a sentence or two each:
+   - Finishing your work on time
+   - Showing up regularly
+   - Participation: Zoom, Canvas, small and big group discussion, listening, note-taking, and the quality of your written work
+   - How happy you are with your effort
+   - How deeply you engaged with the readings and discussions
+   - How you helped classmates learn (questions, active listening), and how they helped you
+   - What this class led you to question, realize or understand
+3. Look at yourself from the outside. How would you grade a student you watched do all of this? Be honest, and not overly harsh.
+4. State your grade, out of the points given on this page, with your reasons.
 
-- Completing your work on-time
-- Showing up regularly
-- Participation, including the quality of your contributions in Zoom, on Canvas, in both small group and big group discussions, listening and note-taking as well as speaking; the quality of your written work, including reflections and activity question prompts
-- How happy you are with your performance and the effort you put in
-- The extent to which you engaged deeply with the readings and class discussions
-- Your role in contributing to your classmates’ learning, including asking questions and active listening
-- What this class has led you to question, realize, and/or understand
-
-The grade you assign should be based on your ability to speak to the considerations above and in your pre-assessment.  The grade you assign will be the grade recorded for these activities unless there is a significant disparity between the assessment and your observed classroom performance.  To do this honestly, and not overly harshly, consider your evaluation from a third-person perspective: how might you evaluate yourself if you observed your activities and behaviors from another's perspective?  Have you contributed to the class in ways that has enhanced someone else's learning experience?  Have you engaged with others in ways that has enhanced your own learning experience?
+Your grade is the one I record, unless it differs a lot from what I saw in class.
 
 ## What to Turn In
 
 Submit one document in Canvas, as a PDF or Word file.
 
 1. Your name and the date at the top.
-2. A grade for your performance, out of the points given on this page, and the total.
-3. A heading for each area you named in your pre-assessment, with your evidence for each claim.
+2. Your grade and the total, such as "9 out of 10".
+3. A heading for each pre-assessment area, with your evidence.
 
-Leave out other files.
+Name the file so it says whose work it is and which assignment, and use the same convention for every file you hand in this course.
 
-Name your files clearly and use the same convention throughout.
+## How It Is Graded
+
+The rubric above lists every requirement. Evidence for each area and an honest view of yourself count most.
+
+## Self-Check
+
+- My grade has its total and a reason.
+- Every pre-assessment area has a heading and an example.
+- I covered at least six considerations.
+- I wrote how I helped others and how they helped me.
 
 [^1]: This evaluation is adapted heavily from materials provided courtesy of Dr. Abby Kluchin
