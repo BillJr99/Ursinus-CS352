@@ -7,6 +7,7 @@ title: "CS352: Computer Science Pedagogy - Technical Project and Presentation"
 info:
   coursenum: CS352
   points: 100
+  purpose: "Build a hardware or software project with a team, then teach other students how to design and build it."
   goals:
     - Develop and implement a computing project using hardware such as Arduino or micro:bit
     - Apply principles of project management and teamwork
@@ -108,7 +109,7 @@ info:
     progressing: A reflection on the experience, with limited insight into teamwork and project management.
     proficient: A reflection on the experience, the feedback, teamwork, and what you would do differently in your own classroom.
   - weight: 5
-    description: Submitted on time
+    description: On time
     preemerging: Submitted 6 to 10 days late, or only part of the work was in by then. Canvas closes the item 10 days after the due date (or on the last class day), and nothing is accepted in finals week.
     beginning: Submitted 2 to 5 days late, so a 20 to 50 percent late penalty applies (10 percent per day).
     progressing: Submitted 1 day late, so a 10 percent late penalty applies.
@@ -116,86 +117,100 @@ info:
   - weight: 4
     description: Submission logistics
     preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
-    beginning: 'Several problems: the work came in pieces or in more than one submission, the file type is not the one requested, or links need a permission change before they open.'
-    progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
-    proficient: Submitted once, in the place and method this page asks for (Canvas, as the implementation, presentation and report named on the assignment page (confirm the exact file list on Canvas, because this page names no format)). Every file opens and every link works, and team members are listed.
+    beginning: 'Several problems: the work came in pieces, the file type is not the one requested, or links need a permission change before they open.'
+    progressing: In the right place and format with one small problem, such as one link that needs a permission change.
+    proficient: Submitted once in Canvas, with the implementation, presentation and report named on this page (confirm the exact file list on Canvas, because this page names no format). Every file opens, every link works, and team members are listed.
   - weight: 4
-    description: Documentation
-    preemerging: 'Most of these are missing: a README that gives setup, how to build and run the project, parts and wiring or install steps, and credits for outside resources.'
-    beginning: 'Two or three of these are missing or incomplete: a README that gives setup, how to build and run the project, parts and wiring or install steps, and credits for outside resources.'
-    progressing: 'One of these is missing or unclear: a README that gives setup, how to build and run the project, parts and wiring or install steps, and credits for outside resources.'
-    proficient: 'All of these are present, so a reader can follow your work without asking you anything: a README that gives setup, how to build and run the project, parts and wiring or install steps, and credits for outside resources.'
+    description: Documented
+    preemerging: 'Most of these are missing: a README with setup, how to build and run, parts and wiring or install steps, and credits for outside resources.'
+    beginning: 'Two or three of these are missing or incomplete: a README with setup, how to build and run, parts and wiring or install steps, and credits for outside resources.'
+    progressing: 'One of these is missing or unclear: a README with setup, how to build and run, parts and wiring or install steps, and credits for outside resources.'
+    proficient: 'All are present, so a reader can follow your work without asking you anything: a README with setup, how to build and run, parts and wiring or install steps, and credits for outside resources.'
   - weight: 4
     description: All required files included
-    preemerging: 'Most required items are missing, and at most one is present: the implementation (code, wiring or data), the presentation, the report with the proposal and reflection, and the link to where you shared the project.'
-    beginning: 'One main item is missing, empty or a placeholder. Required items: the implementation (code, wiring or data), the presentation, the report with the proposal and reflection, and the link to where you shared the project.'
-    progressing: 'All main items are present, but one minor item is missing, such as a supplemental file or a reference list. Required items: the implementation (code, wiring or data), the presentation, the report with the proposal and reflection, and the link to where you shared the project.'
+    preemerging: 'Most required items are missing: the implementation (code, wiring or data), the presentation, the report with the proposal and reflection, and the link to where you shared the project.'
+    beginning: 'One main item is missing, empty or a placeholder. Required: the implementation (code, wiring or data), the presentation, the report with the proposal and reflection, and the link to where you shared the project.'
+    progressing: 'All main items are present, but one minor item is missing, such as a supplemental file or a reference list. Required: the implementation, the presentation, the report with the proposal and reflection, and the shared link.'
     proficient: 'Every required item is present and opens: the implementation (code, wiring or data), the presentation, the report with the proposal and reflection, and the link to where you shared the project.'
   - weight: 3
     description: Nothing extraneous
-    preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (build output, compiled files, IDE or OS files, large data or video not needed, virtual environments, and keys or passwords).'
-    beginning: 'Several extra files, or an old draft submitted next to the final version.'
-    progressing: 'One extra file or leftover, such as a duplicate copy or a temporary file.'
-    proficient: 'Only the required work is submitted. None of these appear: build output, compiled files, IDE or OS files, large data or video not needed, virtual environments, and keys or passwords.'
+    preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (build output, compiled files, IDE or OS files, large data or video, virtual environments, keys or passwords).'
+    beginning: Several extra files, or an old draft submitted next to the final version.
+    progressing: One extra file or leftover, such as a duplicate copy or a temporary file.
+    proficient: 'Only the required work is submitted. None of these appear: build output, compiled files, IDE or OS files, large data or video not needed, virtual environments, keys or passwords.'
   - weight: 4
-    description: Organization
-    preemerging: 'No clear order, so the reader cannot tell where one part ends and the next begins.'
-    beginning: 'Some structure, but parts are out of order or formatted inconsistently.'
-    progressing: 'Clearly organized, with a few lapses in order or formatting.'
-    proficient: 'Easy to navigate, in a logical order, with consistent formatting: a top-level README, then folders for the code, the presentation and the report, with sections in the order the presentation teaches them.'
+    description: Well organized
+    preemerging: No clear order, so the reader cannot tell where one part ends and the next begins.
+    beginning: Some structure, but parts are out of order or formatted inconsistently.
+    progressing: Clearly organized, with a few lapses in order or formatting.
+    proficient: 'Easy to navigate and consistently formatted: a top-level README, then folders for the code, the presentation and the report, with sections in the order the presentation teaches them.'
   - weight: 3
-    description: Naming
-    preemerging: Names do not identify the work or its author, or ignore the names this assignment specifies.
-    beginning: Names are vague or inconsistent (for example final2 or untitled), or only some follow the names this assignment specifies.
-    progressing: Names are mostly clear and follow the assignment, with one or two lapses in the convention.
-    proficient: Files follow the names this assignment specifies, or else a reasonable naming convention of your choosing, applied consistently. No particular convention is required.
+    description: Properly named
+    preemerging: Names do not identify the work or its author.
+    beginning: Names are vague or inconsistent (for example final2 or untitled).
+    progressing: Names are mostly clear and consistent, with one or two lapses.
+    proficient: Each name says whose work it is and which assignment it is, and follows the same convention as your other files for the course. No particular convention is required.
 
 tags:
   - project
 
 ---
 
-## Introduction
-In this assignment, you will propose and complete a computing hackathon project using devices like Arduino or micro:bit. Your team will then develop a presentation to teach other students how to design and implement your project.
+Your team proposes and builds a computing project with a device such as an Arduino or micro:bit, then teaches other students how to design and build it.
 
 ## Project Ideas
-- Develop a "hardware or software hack" that solves a practical problem, and develop it into a unit of modules for a CS classroom.  Here are a few specific (but not limiting) examples:
-  - **Light Control System**: Design a system to control lights using Arduino, with features like dimming, color changing, and scheduling.
-  - **Radio Communication**: Build a simple radio communication system using micro:bit to send and receive messages.
-  - **Weather Station**: Create a weather monitoring station that collects and displays data using sensors connected to Arduino.
-  - **Smart Plant Care System**: Develop a plant care system that monitors soil moisture and controls watering using micro:bit.
-  - **Digital Signature Podcast Projects**: Implement and enhance a project featured on the Digital Signature Podcast.
-  - **Environmental Data Analysis**: Collecting and analyzing local environmental data using a computing statistical package.  As a proof-of-concept the micro:bit can be used as a hygrometer to monitor soil moisture levels.
-  - **Scientific Simulation**: Writing a program to predict modeled behavior in physics (like an object in free-fall), and calculating the percentage error from the theoretical model in practice.
-  - **Sound Generation**: Using a computing system to assist in the generation of music for beginners by suggesting chord progressions and other theoretical elements.
-  - **Finding Lost Items**: Using a human-centric approach to design an algorithm that replicates an "Air Tag" by playing "hide and seek" with radios.
-  - **Text Analysis**: Conducting statistical analysis to determine authorship of the Federalist Papers for a Social Studies class.
+
+Pick one of these or propose your own. Whichever you choose, aim for a "hardware or software hack" that solves a practical problem, and shape it into a unit of modules for a CS classroom.
+
+- **Light Control System**: Control lights with an Arduino, with features like dimming, color changing and scheduling.
+- **Radio Communication**: Send and receive messages with micro:bit radios.
+- **Weather Station**: Collect and display data from sensors connected to an Arduino.
+- **Smart Plant Care System**: Monitor soil moisture and control watering with a micro:bit.
+- **Digital Signature Podcast Projects**: Implement and extend a project featured on the Digital Signature Podcast.
+- **Environmental Data Analysis**: Collect and analyze local environmental data with a statistical package. As a proof of concept, a micro:bit can serve as a hygrometer for soil moisture.
+- **Scientific Simulation**: Write a program that predicts modeled behavior in physics (such as an object in free fall), then calculate the percentage error against the theoretical model.
+- **Sound Generation**: Help beginners make music by suggesting chord progressions and other theoretical elements.
+- **Finding Lost Items**: Design a human-centric algorithm that replicates an "Air Tag" by playing "hide and seek" with radios.
+- **Text Analysis**: Use statistical analysis to estimate the authorship of the Federalist Papers for a Social Studies class.
 
 ## What to Do
-1. **Form a Team**: Collaborate with your peers to form a team.
-2. **Choose a Project**: Select one of the provided ideas or propose your own.
-3. **Develop a Proposal**: Write a proposal detailing your project's goals, design, and implementation plan.
-4. **Implement the Project**: Work as a team to build your project.
-5. **Create a Presentation**: Develop a presentation to teach the design and implementation of your project.
-6. **Present to the Class**: Present your project and teaching materials to the class.
+
+1. Form a team of 2 or 3.
+2. Choose a project from the ideas above, or propose your own.
+3. Write a proposal with your project's goals, design and implementation plan. Submit it by the proposal deadline and wait for approval.
+4. Build the project as a team. Plan milestones, and keep notes on who did what.
+5. Test it, and keep evidence (a demonstration, data or screenshots).
+6. Create a presentation that teaches other students how to design and build the project, with a speaking role for every member.
+7. Present to the class.
+8. Share the project publicly, such as on a website or GitHub, and keep the link.
+9. Write your own reflection. How did this project enhance your understanding of computing and pedagogy? What were the challenges, and how did you overcome them? What insights did you gain about teamwork and project management? What would you do differently next time, and how can you use these lessons in your own classroom?
 
 ## What to Turn In
 
-Submit your project in Canvas. Your team submits one project, and one team member uploads it for the team with every member named.
+Your team submits one project in Canvas. One member uploads it for the team, with every member named.
 
 1. One ZIP with a folder of the same name inside it.
 2. The implementation: your code, wiring diagrams or data.
-3. A README that gives the setup, how to build and run the project, the parts and wiring or install steps, and credits for outside resources.
+3. A README with the setup, how to build and run the project, the parts and wiring or install steps, and credits for outside resources.
 4. The presentation you used to teach the project.
 5. A report with your approved proposal and each member's individual reflection, labeled with its author.
-6. The link to the public place where you shared the project, such as a website or a GitHub repository.
+6. The link to the public place where you shared the project.
 
-Leave out build output, compiled files, editor or system files, virtual environments, large data or video you do not need, or keys and passwords. If your project lives in a repository, add a `.gitignore` for those files.
+Leave out build output, compiled files, editor or system files, virtual environments, large data or video you do not need, and keys or passwords. If your project lives in a repository, add a `.gitignore` for those files.
 
-Name your files clearly and use the same convention throughout.
+Name your files so each name says whose work it is and which assignment it is, and use the same convention throughout.
 
-## Evaluation
-Your project and presentation will be evaluated based on the design, implementation, educational value, teamwork, and project management. Please refer to the rubric for specific criteria.
+## How It Is Graded
 
-## Reflection
-Reflect on this project experience. How did it enhance your understanding of computing and pedagogy? What were the challenges, and how did you overcome them? What insights did you gain about teamwork and project management?  What would you do differently next time, and how can you incorporate these lessons learned into your own classroom environment?
+The rubric above lists every requirement. In short: design, implementation, educational value, teamwork and project management. The working implementation and the presentation carry the most weight.
+
+## Self-Check
+
+- Your team has 2 or 3 members, and the instructor approved your proposal.
+- The project matches what you proposed, and it runs.
+- You can show evidence of testing.
+- Every member has a speaking role in the presentation.
+- The README lets someone else rebuild the project.
+- The public link works.
+- Each member's reflection is in the report.
+- One ZIP, no extra files, no keys or passwords.
