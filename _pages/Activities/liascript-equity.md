@@ -89,7 +89,7 @@ Who is in the room when something is designed shows up in the result. That is th
 
 <details><summary>Speaker notes</summary>
 
-Not one of these fixes everything. Blocks help beginners, and some students need to move on to text. Pair a tool with a support.
+None of these fixes everything. Blocks help beginners, and some students need to move on to text. Pair a tool with a support.
 
 </details>
 
