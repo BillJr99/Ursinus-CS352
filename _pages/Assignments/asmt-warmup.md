@@ -111,7 +111,7 @@ We start by getting to know each other and setting up what you will use all term
 
 ### 1. Personal survey
 
-Answer these in your Canvas submission. Blunt honesty is welcome; you may also message me privately on {{ page.info.chatname }} instead, which is optional.
+Answer these in your Canvas submission. Blunt honesty is welcome. You may also message me privately on {{ page.info.chatname }}, but that is optional.
 
 1.  Your name, your nickname (if applicable) and your preferred pronouns.
 2.  Why are you taking this course?
@@ -149,12 +149,28 @@ Read [the course syllabus]({{ site.baseurl }}) first. Then include your answers 
 9.  What is the grade reduction per day for late work?
 10. How does the flexible submission policy work?
 
-Then take the Syllabus Quiz in Canvas. It asks about late work, when assignments close, the On-Time Submissions category, and finals week, so read those parts of the syllabus first. Here are the four questions:
+Then take the Syllabus Quiz in Canvas. It covers late work, when assignments close, the On-Time Submissions category, and finals week, so read those parts of the syllabus first. You will choose your answers in Canvas. Here are the four questions and their choices:
 
-1.  How much is taken off a late deliverable per day? 5%, 15%, 20%, or 10%
-2.  When does Canvas stop accepting a deliverable? Ten days after it is due or the last class day if sooner, the next day, never, or fifteen days
-3.  How does the On-Time Submissions category affect your grade? Worth 20% and counts only misses, worth 10% with 1 point per late item, extra credit, or worth 10% with 5 points per late item
-4.  Is work accepted during finals week or after the final class meeting? Yes with the usual penalty, no, yes if you email first, or only during finals week
+1.  How much is taken off a late deliverable for each day it is late?
+    - a) 5% per day
+    - b) 15% per day
+    - c) 20% per day
+    - d) 10% per day
+2.  When does a deliverable close, so that Canvas no longer accepts it?
+    - a) 10 days after its due date, or the last class day if that comes first
+    - b) The day after it is due
+    - c) It never closes
+    - d) 15 days after its due date
+3.  How does the On-Time Submissions category affect your grade?
+    - a) It is worth 20% of the final grade and counts only missed deliverables
+    - b) It is worth 10% of the final grade, and each late item takes 1 point off it
+    - c) It is extra credit and cannot lower your grade
+    - d) It is worth 10% of the final grade, and each late item takes 5 points off it
+4.  Is work accepted during finals week or after the final class meeting?
+    - a) Yes, with the usual late penalty
+    - b) No. Nothing is accepted then, even with a late penalty or an accommodation
+    - c) Yes, if you email the instructor first
+    - d) Only during finals week, not after it
 
 ## What to Turn In
 
