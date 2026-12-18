@@ -78,13 +78,13 @@ Count the criteria in each team's rubric. If there are more than five, ask which
 
 ## Contract Grading
 
-In contract grading, students and the instructor agree on learning outcomes and expectations at the start. Elbow and Danielewicz describe a [unilateral grading contract](https://scholarworks.umass.edu/cgi/viewcontent.cgi?article=1002&context=eng_faculty_pubs) that outlines the required work for each grade. It encourages self-reflection and goal setting, and shifts the focus from points to learning. It also needs careful planning, clear communication and ongoing support.
+In contract grading, students and the instructor agree on learning outcomes and expectations at the start. Elbow and Danielewicz describe a [unilateral grading contract](https://scholarworks.umass.edu/cgi/viewcontent.cgi?article=1002&context=eng_faculty_pubs) in which students set their expectations and choose the grade they want. The contract outlines the required work and performance level for each grade. It motivated students and encouraged self-reflection and goal setting, and it shifts the focus from points to learning. It also needs careful planning, clear communication and ongoing support so students understand the expectations.
 
 **Discuss:** How might contract grading improve communication of expectations?
 
 <details><summary>Speaker notes</summary>
 
-Students often chase points. A contract lets them chase the work instead, and that is the whole argument for it.
+Ask for a show of hands: who has chosen an assignment based on its points? Then ask what a contract would change about that choice.
 
 </details>
 
@@ -99,25 +99,25 @@ Students often chase points. A contract lets them chase the work instead, and th
 - Use tiers (A, B, C) with real differences between them, not just pass or fail.
 - Ask for student feedback and revise.
 
-| Criteria | A | B | C |
-|---|---|---|---|
-| **Teamwork** | All members contribute equally; effective communication | Mostly equal contribution; minor communication issues | Unequal contribution; some communication problems |
-| **Presentation** | Clear, engaging, professional; all key points | Minor clarity issues; one key point missed | Lacks clarity; two key points missed |
-| **Documentation** | All functions documented | 90% documented | 75% documented |
-| **Code Quality** | Structured, readable, no errors | Fewer than 3 minor errors | Fewer than 5 minor errors |
-| **Innovation** | Highly innovative; creative use of technology | Some creative elements | Standard solution |
+| Criteria | A | B | C | D | F |
+|---|---|---|---|---|---|
+| **Teamwork** | All members contribute equally; effective communication | Mostly equal contribution; minor communication issues | Unequal contribution; some communication problems | Significant imbalances; poor communication | No collaboration or communication |
+| **Presentation** | Clear, engaging, professional; all key points | Minor clarity issues; one key point missed | Lacks clarity; two key points missed | Disorganized and unprofessional; three key points missed | Incomplete or incoherent; four or more key points missed |
+| **Documentation** | All functions documented | 90% documented | 75% documented | 50% documented | No or unclear documentation; under 50% |
+| **Code Quality** | Structured, readable, no errors | Fewer than 3 minor errors | Fewer than 5 minor errors | Poor structure and readability; more than 5 errors | Incoherent, incorrect or unrunnable |
+| **Innovation** | Highly innovative; creative use of technology | Some creative elements | Standard solution; limited innovation | Follows existing solutions | No innovation; copies existing solutions |
 
 **Do:** Design a grading contract for the binary encoding activity.
 
 <details><summary>Speaker notes</summary>
 
-Ask which row a student could not earn by effort alone. That row is a candidate for revision.
+Ask each team which row a student could not earn by effort alone, and what they would change about it.
 
 </details>
 
 ## TILT: Transparency in Learning and Teaching
 
-[TILT](https://tilthighered.com/), developed by Mary-Ann Winkelmes and colleagues, found that making just two assignments per term transparent led to significant gains in academic confidence, sense of belonging and persistence, especially for first-generation, low-income and underrepresented students. A transparent assignment states three things before students begin:
+[TILT](https://tilthighered.com/), developed by Mary-Ann Winkelmes and colleagues, found that making just two assignments per term transparent led to significant gains in academic confidence, sense of belonging and persistence, especially for first-generation, low-income and underrepresented students. That makes TILT an equity practice as much as an assessment practice. A transparent assignment states three things before students begin:
 
 1. **Purpose:** why you are asking, which skills and knowledge it builds, and how it connects to later work.
 2. **Task:** what to do and how, with suggested steps and common pitfalls.
@@ -127,7 +127,7 @@ Ask which row a student could not earn by effort alone. That row is a candidate 
 
 <details><summary>Speaker notes</summary>
 
-Criteria is where rubrics and contracts live. TILT adds the why and the how that novices cannot infer. The activity pages in this course follow it: goals are the purpose, models and questions are the task, and the rubrics on assignment pages are the criteria.
+Have teams place the rubric and the contract on the three-part list before they answer. Then ask what the other two parts add that a rubric alone cannot. The activity pages in this course follow TILT: goals are the purpose, questions are the task, and the rubrics on assignment pages are the criteria.
 
 </details>
 
@@ -145,7 +145,7 @@ Criteria is where rubrics and contracts live. TILT adds the why and the how that
 
 <details><summary>Speaker notes</summary>
 
-The assignment is the same and just as rigorous. The difference is who gets to know the insider details.
+Ask teams to list what the first version assumes a student already knows. Then ask who is least likely to know those things.
 
 </details>
 
