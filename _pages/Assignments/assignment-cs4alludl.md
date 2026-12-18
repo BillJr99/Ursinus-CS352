@@ -8,6 +8,7 @@ info:
   coursenum: CS352
   points: 100
   submission: "Submit this assignment according to the instructions on this page."
+  purpose: "Use UDL and CS4All to argue for the most important change that would open computing education to every learner, and show how it changes your own lesson plans."
   goals:
     - Understand the principles of Universal Design for Learning (UDL)
     - Understand the goals and strategies of Computer Science for All (CS4All)
@@ -29,7 +30,7 @@ info:
     - "What are the goals and strategies of Computer Science for All (CS4All)?"
     - "How can UDL and CS4All principles be applied to lesson planning in computer science?"
   first_draft:
-    description: A short first draft, scored 1 to 3 in each category. Submit it by its due date and use the feedback in your final draft.
+    description: A short first draft, scored 1 to 3 in each row. Submit it by its due date and use the feedback in your final report.
     rubric:
     - description: Thesis stated
       one: No thesis about the most important change.
@@ -37,103 +38,103 @@ info:
       three: A clear thesis about the most important change in the next 10 years.
     - description: UDL and CS4All summaries
       one: One or neither framework is summarized.
-      two: Both are summarized but one is thin.
-      three: Both UDL and CS4All are summarized accurately.
+      two: Both are summarized, but one is thin.
+      three: Both are summarized accurately.
     - description: Integration into lesson planning
       one: No link to lesson planning.
-      two: A link is made but with no concrete example.
+      two: A link, but no concrete example.
       three: At least one concrete example of applying both to a CS lesson.
     - description: Submitted on time
-      one: Submitted after the due date, with a penalty applied.
-      two: Submitted by the due date but in several pieces or a second try.
+      one: Submitted after the due date, so a penalty applies.
+      two: Submitted by the due date, but in pieces or on a second try.
       three: Submitted once, by the due date and time.
     - description: Documentation and sources
-      one: 'Sources are missing, or named with no way to find them. The draft needs: a title with your name and the date and a reference list with the sources you have so far.'
-      two: 'Some sources are cited in one consistent style, but at least one is incomplete or missing. The draft needs: a title with your name and the date and a reference list with the sources you have so far.'
-      three: 'Every source is cited in one consistent style, and the draft has: a title with your name and the date and a reference list with the sources you have so far.'
+      one: 'Sources are missing or cannot be found. Needed: a title with your name and the date, and a reference list.'
+      two: 'Some sources are cited in one style, but at least one is incomplete. Needed: a title with your name and the date, and a reference list.'
+      three: 'Every source is cited in one style, with a title (your name and the date) and a reference list.'
     - description: Files, organization and naming
-      one: 'A file is missing or will not open, the parts are out of order, or the file names follow no consistent convention.'
-      two: 'All files open and the parts are in a workable order, with one lapse in layout or in the file names.'
-      three: 'One file (or the files requested) with names that follow the assignment or one consistent convention, no extra or old copies, and headings in a logical order.'
+      one: 'A file is missing or will not open, the parts are out of order, or the file names follow no convention.'
+      two: 'Files open and the parts are in a workable order, with one lapse in layout or names.'
+      three: 'The requested file, named by the assignment or one consistent convention, with no extra copies and headings in a logical order.'
   rubric:
   - weight: 11
     description: Summary of UDL principles and how they enhance accessibility and engagement
-    preemerging: UDL is not summarized, or the summary is incorrect.
-    beginning: The UDL principles are listed with little detail on accessibility and engagement in CS lessons.
-    progressing: A clear summary of the UDL principles, with some insight into how they make CS lessons accessible and engaging.
-    proficient: A complete, accurate summary of the UDL framework (engagement, representation, action and expression), with specific explanations of how each helps in CS lessons.
+    preemerging: UDL is not summarized, or the summary is wrong.
+    beginning: The principles are listed with little on accessibility and engagement in CS lessons.
+    progressing: A clear summary, with some insight into how the principles make CS lessons accessible and engaging.
+    proficient: An accurate summary of all three UDL principles (engagement, representation, action and expression), with a specific explanation of how each helps in CS lessons.
   - weight: 11
     description: Summary of CS4All goals and pedagogical principles and how they promote equity
-    preemerging: CS4All goals and the 12 principles are not summarized, or the summary is incorrect.
-    beginning: The CS4All goals are stated, with little on the 12 principles of computing pedagogy or on equity.
-    progressing: A clear summary of CS4All goals and some of the 12 principles, with some insight into equity.
-    proficient: A complete, accurate summary of CS4All goals and the pedagogical principles, with specific explanations of how they promote equity in CS education.
+    preemerging: CS4All goals and the 12 principles are not summarized, or the summary is wrong.
+    beginning: The goals are stated, with little on the 12 principles or on equity.
+    progressing: A clear summary of the goals and some of the 12 principles, with some insight into equity.
+    proficient: An accurate summary of the goals and principles, with a specific explanation of how they promote equity in CS education.
   - weight: 12
     description: Integration of UDL and CS4All in lesson planning, with concrete examples
     preemerging: No discussion of how the two frameworks fit together.
-    beginning: The two frameworks are discussed separately, with no concrete example.
-    progressing: Clear discussion of how they align, with at least one concrete example from a CS lesson plan.
-    proficient: Clear, thorough discussion of how UDL and CS4All align, with several concrete examples of changes you would make to your own CS lesson plan to make it accessible, engaging and equitable.
+    beginning: The frameworks are discussed separately, with no concrete example.
+    progressing: A clear discussion of how they align, with at least one concrete example from a CS lesson plan.
+    proficient: A thorough discussion of how they align, with several concrete changes you would make to your own CS lesson plan to make it accessible, engaging and equitable.
   - weight: 11
     description: Thesis on the most important change in the next 10 years
     preemerging: No thesis, or only a list of ideas.
     beginning: A thesis is stated but is vague or is not about access to computing education.
-    progressing: A clear thesis about the most important change needed, with a reason.
-    proficient: A clear, original thesis about the most important change in the next 10 years, framed within UDL and CS4All, and followed through to the end of the report.
+    progressing: A clear thesis about the most important change, with a reason.
+    proficient: A clear, original thesis about the most important change in the next 10 years, framed within UDL and CS4All and carried through to the end of the report.
   - weight: 11
     description: Support from research literature, including Project TACTIC and UDL4CS
     preemerging: No research literature supports the thesis.
     beginning: One or two sources support the thesis, with little analysis.
-    progressing: Relevant research supports the thesis, and the TACTIC or UDL4CS material is used at least once.
-    proficient: Research literature supports every major claim, and the Project TACTIC findings and the UDL4CS table are used and cited to back specific recommendations.
+    progressing: Relevant research supports the thesis, and TACTIC or UDL4CS is used at least once.
+    proficient: Research supports every major claim, and Project TACTIC findings and the UDL4CS table back specific recommendations.
   - weight: 11
     description: Citation of at least 5 sources
-    preemerging: Fewer than 3 sources are cited, or sources are named but not cited in text.
+    preemerging: Fewer than 3 sources are cited, or sources are named but not cited in the text.
     beginning: 3 or 4 sources are cited, or 5 or more with many incomplete citations.
-    progressing: At least 5 sources on UDL and CS4All are cited, with a few citation errors.
-    proficient: At least 5 sources on UDL and CS4All are cited in text and in a reference list, in one consistent style, with every entry complete.
+    progressing: At least 5 sources are cited, with a few citation errors.
+    proficient: At least 5 sources on UDL and CS4All are cited in the text and in a reference list, in one style, with every entry complete.
   - weight: 4
     description: Submitted on time
-    preemerging: Submitted 6 to 10 days late, or only part of the work was in by then. Canvas closes the item 10 days after the due date (or on the last class day), and nothing is accepted in finals week.
-    beginning: Submitted 2 to 5 days late, so a 20 to 50 percent late penalty applies (10 percent per day).
-    progressing: Submitted 1 day late, so a 10 percent late penalty applies.
+    preemerging: Submitted 6 to 10 days late, or only part was in by then. Canvas closes the item 10 days after the due date (or on the last class day), and nothing is accepted in finals week.
+    beginning: Submitted 2 to 5 days late, so a 20 to 50 percent penalty applies (10 percent per day).
+    progressing: Submitted 1 day late, so a 10 percent penalty applies.
     proficient: Everything was submitted by the due date and time.
   - weight: 3
     description: Submission logistics
-    preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
-    beginning: 'Several problems: the work came in pieces or in more than one submission, the file type is not the one requested, or links need a permission change before they open.'
-    progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
-    proficient: Submitted once, in the place and method this page asks for (Canvas, following the instructions on this page, as one written report). Every file opens and every link works.
+    preemerging: Not submitted where this page says (for example only emailed), or the file will not open.
+    beginning: 'Several problems: pieces or repeat submissions, the wrong file type, or links that need a permission change.'
+    progressing: In the right place and format with one small problem, such as one link that needs a permission change.
+    proficient: Submitted once in Canvas as one written report. Every file opens and every link works.
   - weight: 4
-    description: Documentation
-    preemerging: 'Most of these are missing: a title with your name and date, an introduction that states your thesis, headings for each required section, in-text citations, and a reference list.'
-    beginning: 'Two or three of these are missing or incomplete: a title with your name and date, an introduction that states your thesis, headings for each required section, in-text citations, and a reference list.'
-    progressing: 'One of these is missing or unclear: a title with your name and date, an introduction that states your thesis, headings for each required section, in-text citations, and a reference list.'
-    proficient: 'All of these are present, so a reader can follow your work without asking you anything: a title with your name and date, an introduction that states your thesis, headings for each required section, in-text citations, and a reference list.'
+    description: Documented
+    preemerging: 'Most of these are missing: a title with your name and date, an introduction that states your thesis, a heading for each required section, in-text citations, and a reference list.'
+    beginning: 'Two or three of these are missing or incomplete: title, introduction with thesis, section headings, in-text citations, reference list.'
+    progressing: 'One of these is missing or unclear: title, introduction with thesis, section headings, in-text citations, reference list.'
+    proficient: 'All are present, so a reader can follow your work without asking you anything: title with your name and date, introduction with thesis, section headings, in-text citations, reference list.'
   - weight: 3
     description: All required files included
-    preemerging: 'Most required items are missing, and at most one is present: the written report with at least 5 cited sources.'
-    beginning: 'One main item is missing, empty or a placeholder. Required items: the written report with at least 5 cited sources.'
-    progressing: 'All main items are present, but one minor item is missing, such as a supplemental file or a reference list. Required items: the written report with at least 5 cited sources.'
-    proficient: 'Every required item is present and opens: the written report with at least 5 cited sources.'
+    preemerging: Most required items are missing. At most one is present.
+    beginning: The report is missing, empty or a placeholder.
+    progressing: The report is present, but the reference list or a minor piece is missing.
+    proficient: The written report, with at least 5 cited sources, is present and opens.
   - weight: 3
     description: Nothing extraneous
-    preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (a draft copy, a copy of the readings, a PDF you did not write, or system files).'
-    beginning: 'Several extra files, or an old draft submitted next to the final version.'
-    progressing: 'One extra file or leftover, such as a duplicate copy or a temporary file.'
-    proficient: 'Only the required work is submitted. None of these appear: a draft copy, a copy of the readings, a PDF you did not write, or system files.'
+    preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong.'
+    beginning: Several extra files, or an old draft submitted next to the final version.
+    progressing: One extra file or leftover, such as a duplicate or a temporary file.
+    proficient: 'Only the report is submitted. No draft copy, copy of the readings, PDF you did not write, or system files.'
   - weight: 3
-    description: Organization
-    preemerging: 'No clear order, so the reader cannot tell where one part ends and the next begins.'
-    beginning: 'Some structure, but parts are out of order or formatted inconsistently.'
-    progressing: 'Clearly organized, with a few lapses in order or formatting.'
-    proficient: 'Easy to navigate, in a logical order, with consistent formatting: an introduction and thesis, the UDL summary, the CS4All summary, the integration discussion, and a conclusion, each under its own heading.'
+    description: Well organized
+    preemerging: No clear order, so the reader cannot tell where one part ends and the next begins.
+    beginning: Some structure, but parts are out of order or formatted inconsistently.
+    progressing: Clearly organized, with a few lapses in order or formatting.
+    proficient: 'Easy to navigate, with consistent formatting: introduction and thesis, UDL summary, CS4All summary, integration, and conclusion, each under its own heading.'
   - weight: 3
-    description: Naming
-    preemerging: Names do not identify the work or its author, or ignore the names this assignment specifies.
-    beginning: Names are vague or inconsistent (for example final2 or untitled), or only some follow the names this assignment specifies.
-    progressing: Names are mostly clear and follow the assignment, with one or two lapses in the convention.
-    proficient: Files follow the names this assignment specifies, or else a reasonable naming convention of your choosing, applied consistently. No particular convention is required.
+    description: Properly named
+    preemerging: Names do not identify the work or its author.
+    beginning: Names are vague or inconsistent (for example final2 or untitled).
+    progressing: Names are mostly clear and consistent, with one or two lapses.
+    proficient: The name says whose work it is and which assignment, in the same convention as your other files for this course.
   - weight: 10
     description: Use of first-draft feedback
     preemerging: No sign that the first-draft feedback was read, and the revision does not mention it.
@@ -147,34 +148,42 @@ tags:
 
 ---
 
-## Applying UDL and CS4All to Lesson Planning
+## What to Do
 
-## Overview
-In this assignment, you will explore how the principles of Universal Design for Learning (UDL) and the Computer Science for All (CS4All) movement can be applied to make computer science education more accessible, engaging, and equitable.
+You will write a report arguing for one change. Computing education should work for *all* learners: across gender and other underrepresented groups, across other disciplines, and across grade levels. What is the most important change to make in the next 10 years? Your own experience is the baseline. What should the next generation get that you did not?
 
-Reflect on each of the 9 elements of the UDL framework, and the [12 Principles of Computing Pedagogy](https://teachcomputing.org/pedagogy).  Think about how they could be used to truly bring computing to *all* learners: across gender and other underrepresented axes, to other disciplines, and/or across all grade levels.  Your report does not need to address every one of these ideas.  Instead, you should form a thesis addressing what you believe is the most important change that needs to happen in the next 10 years to improve and facilitate access to computing education.  Support your claim with relevant research literature, and frame your ideas within these existing frameworks.  What should computing education look like for the next generation so that it represents and improvement over your own experiences?
-
-You will reflect on these principles and write a report discussing how they could be integrated into your own lesson planning.
-
-I highly encourage you to explore the [Project TACTIC](https://web.archive.org/web/20260114000340/https://ctrl.education.ufl.edu/projects/tactic/) webpage from the University of Florida, which was a multi-year project to understand the specific needs for and to develop inclusivity in computing education for students with disabilities or at risk.  You will find their recommendations highly relevant to your exploration.  I recommend that you incorporate and cite their findings in your report.  Additionally, the [CSTA UDL4CS](https://csteachers.org/improving-accessibility-in-the-classroom-with-the-udl4cs-interactive-table/) interactive table and [presentations](https://udl4cs.education.ufl.edu/interactive-table/) offer tangible suggestions about how to put these ideas into practice.
-
-## Instructions
-Read the provided materials on UDL and CS4All to understand the core principles and goals of each framework.
-
-In a written report, address the following:
-- Summary of UDL principles and how they can enhance accessibility and engagement in CS lessons.
-- Summary of CS4All goals and pedagogical principles, and how they promote equity in CS education.
-- Discussion of how UDL and CS4All principles align, and could be integrated into a CS lesson plan.
-- Concrete examples of how you could apply these principles to make your own CS lesson plan more accessible, engaging, and equitable.
-- Properly cite at least 5 sources on UDL and CS4All in your report.
+1. Read the CAST page on [UDL](https://www.cast.org/impact/universal-design-for-learning-udl), the [CS4All](https://www.csforall.org/) site, and the [12 Principles of Computing Pedagogy](https://teachcomputing.org/pedagogy).
+2. Explore [Project TACTIC](https://web.archive.org/web/20260114000340/https://ctrl.education.ufl.edu/projects/tactic/). It studied inclusion in computing for students with disabilities or at risk, and its findings fit this report well. Cite them.
+3. Use the [UDL4CS interactive table](https://csteachers.org/improving-accessibility-in-the-classroom-with-the-udl4cs-interactive-table/) and its [presentations](https://udl4cs.education.ufl.edu/interactive-table/) for concrete practices.
+4. Write one thesis: the most important change, and why. You do not need to cover every idea in the frameworks. One well-supported claim is enough.
+5. Write the report with these parts, each under its own heading:
+   - Introduction and thesis
+   - UDL: what the principles are and how they help CS lessons
+   - CS4All: its goals and principles, and how they promote equity
+   - Integration: how the two fit together, with concrete changes you would make to your own CS lesson plan
+   - Conclusion
+6. Cite at least 5 sources in the text and in a reference list.
+7. Submit a short first draft by its due date. Then revise using the feedback and add a short note on what you changed and why.
 
 ## What to Turn In
 
-Submit your work in Canvas. The first draft and the final version go to the same Canvas assignment on their own due dates.
+Both the first draft and the final report go to the same Canvas assignment, each on its own due date.
 
-1. One written report as a single PDF.
-2. Your name and the date at the top, headings for each part listed under Instructions, in-text citations, and a reference list with at least 5 sources.
+1. One written report as a single PDF, with your name and the date at the top.
+2. Headings for each part above, in-text citations, and a reference list with at least 5 sources.
+3. With the final report, a short note on how you used the first-draft feedback.
 
-Leave out notes, earlier drafts and temporary files.
+Leave out notes, earlier drafts and temporary files. Name the file so it says whose work it is and which assignment, and use the same convention for every file you hand in this course.
 
-Name your files clearly and use the same convention throughout.
+## How It Is Graded
+
+The rubric above lists every requirement. Summaries, integration and the thesis count most. The first draft has its own short rubric.
+
+## Self-Check
+
+- My thesis names one change and gives a reason.
+- Each part has its own heading.
+- At least one concrete change to my own lesson plan appears.
+- Project TACTIC or UDL4CS backs a specific recommendation.
+- I cite 5 or more sources in the text and in the list, in one style.
+- I answered the first-draft feedback.
