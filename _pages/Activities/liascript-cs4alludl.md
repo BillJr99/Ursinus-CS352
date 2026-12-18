@@ -11,7 +11,7 @@ link:   https://cdn.jsdelivr.net/gh/BillJr99/Ursinus-Boilerplate-Assets@main/css
 -->
 # CS4All: UDL for Inclusive Computing
 
-Universal Design for Learning (UDL) plans for the variety of learners in the room before anyone asks for an accommodation. Today we apply its three principles to a CS course.
+Universal Design for Learning (UDL) plans for the variety of learners in the room before anyone asks for an accommodation. Today we apply its three principles to a CS course. The goal is expert learners: purposeful and motivated, resourceful and knowledgeable, strategic and goal-directed.
 
 **By the end of today you can:**
 
@@ -21,7 +21,7 @@ Universal Design for Learning (UDL) plans for the variety of learners in the roo
 
 <details><summary>Speaker notes</summary>
 
-UDL has three principles, each tied to a question: why, what and how we learn. The checkpoints under each are a menu. You will not use all of them in one lesson, and that is fine.
+Ask teams to name the three questions (why, what, how) before the table appears. Tell them the checkpoints are a menu, so no lesson uses all of them.
 
 </details>
 
@@ -56,7 +56,7 @@ Engagement is the "why" of learning. It uses the affective networks.
 
 <details><summary>Speaker notes</summary>
 
-Choosing a project topic is the easiest choice to offer, and it often improves effort. I should say it is not the only choice. You can also let students choose how to respond.
+Listen for choices beyond the project topic. Follow up: can students also choose how they respond?
 
 </details>
 
@@ -73,7 +73,7 @@ Choosing a project topic is the easiest choice to offer, and it often improves e
 
 <details><summary>Speaker notes</summary>
 
-Mastery-oriented feedback says what the student did and what to try next. It does not compare them with the room. Think about the last comment you got that actually helped.
+Ask: what was the last comment you got that actually helped? Listen for what it said and what it left out.
 
 </details>
 
@@ -89,7 +89,7 @@ Mastery-oriented feedback says what the student did and what to try next. It doe
 
 <details><summary>Speaker notes</summary>
 
-Frustration is normal in programming. A strategy such as "explain it aloud to a teammate" is a skill, and we can teach it directly.
+Collect strategies on the board. Follow up: which of these could you teach directly in a lesson?
 
 </details>
 
@@ -109,7 +109,7 @@ Frustration is normal in programming. A strategy such as "explain it aloud to a 
 
 <details><summary>Speaker notes</summary>
 
-The ten questions on the last three slides are this model's questions. Let teams tell you which they found hardest.
+The ten questions on the last three slides are this model's questions. Ask teams which they found hardest.
 
 </details>
 
@@ -127,7 +127,7 @@ Representation is the "what" of learning. It uses the recognition networks.
 
 <details><summary>Speaker notes</summary>
 
-Setting up a customizable display costs almost nothing, and it helps students with low vision and students in a bright room alike.
+Ask who beyond students with disabilities might use a customizable display. Listen for everyday cases.
 
 </details>
 
@@ -145,7 +145,7 @@ Setting up a customizable display costs almost nothing, and it helps students wi
 
 <details><summary>Speaker notes</summary>
 
-CS words are slippery: "class," "stack," "memory," "function." A glossary is a quick win.
+Collect the words teams chose. Follow up: which would trip up a beginner who has never programmed?
 
 </details>
 
@@ -162,7 +162,7 @@ CS words are slippery: "class," "stack," "memory," "function." A glossary is a q
 
 <details><summary>Speaker notes</summary>
 
-Linking databases to spreadsheets works because most students have used a spreadsheet. What is your equivalent for the topic of your lesson?
+Ask: what familiar experience could anchor the topic of your lesson?
 
 </details>
 
@@ -182,7 +182,7 @@ Linking databases to spreadsheets works because most students have used a spread
 
 <details><summary>Speaker notes</summary>
 
-The model is a map. The checkpoint is the destination. Choose one.
+Ask for one question and one checkpoint per team. Follow up: what would you do differently on Monday?
 
 </details>
 
@@ -199,7 +199,7 @@ Action and expression is the "how" of learning. It uses the strategic networks.
 
 <details><summary>Speaker notes</summary>
 
-Keyboard-only is a cheap test and it finds real problems. Tie this back to the accessibility lesson.
+Ask what broke, and tie the answer back to the accessibility lesson.
 
 </details>
 
@@ -215,7 +215,7 @@ Keyboard-only is a cheap test and it finds real problems. Tie this back to the a
 
 <details><summary>Speaker notes</summary>
 
-Offering a second way to show the same learning is not lowering the bar. The goal stays the same. Only the format changes.
+Listen for what each submission format would and would not show. Follow up: does the goal stay the same in both?
 
 </details>
 
@@ -232,7 +232,7 @@ Offering a second way to show the same learning is not lowering the bar. The goa
 
 <details><summary>Speaker notes</summary>
 
-Executive function supports like checklists help everyone. The goal is expert learners: purposeful, motivated, resourceful, knowledgeable, strategic and goal-directed.
+Ask: who besides students who struggle with planning would use your checklist?
 
 </details>
 
@@ -252,7 +252,7 @@ Executive function supports like checklists help everyone. The goal is expert le
 
 <details><summary>Speaker notes</summary>
 
-By now you have touched all three principles. Use the next slide to turn them into specific moves for your assignment.
+Ask teams how the three models work toward the goal of expert learners. Use the next slide to turn them into specific moves for your assignment.
 
 </details>
 
@@ -269,7 +269,7 @@ By now you have touched all three principles. Use the next slide to turn them in
 
 <details><summary>Speaker notes</summary>
 
-The curb cut is the ramp in a sidewalk. It was built for wheelchairs and it helps strollers, bikes and delivery carts. Look for the CS version.
+Ask teams to explain "curb-cut effect" in their own words before they find the CS example. Listen for who else benefits.
 
 </details>
 
