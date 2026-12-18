@@ -49,13 +49,13 @@ Collect the words on the board. Notice whether they describe the teacher's work 
 
 <details><summary>Speaker notes</summary>
 
-Give this a few minutes. There are good reasons on both sides, and I want to hear them.
+Give this a few minutes. Ask for one reason on each side, and ask who benefits when the flexibility is offered to everyone.
 
 </details>
 
 ## Computer Science for All
 
-Ryoo's [Pedagogy That Supports Computer Science for All](https://doi.org/10.1145/3322210) argues that broadening participation needs strategies aligned with UDL: connecting computing to other disciplines and everyday life, addressing social issues, and valuing student voice. It also says to address the stereotypes and biases that hold students back. Three dimensions:
+Ryoo's [Pedagogy That Supports Computer Science for All](https://doi.org/10.1145/3322210) (Ryoo, 2019) argues that broadening participation needs strategies aligned with UDL: connecting computing to other disciplines and everyday life, addressing social issues, and valuing student voice. It also says to address the stereotypes and biases that hold students back. Three dimensions:
 
 1. **Flexibility in content and conveyance:** diverse materials and multiple representations, such as visualizations, videos and real-world examples.
 2. **Collaboration and respectful group work:** value every student's perspective and contribution.
