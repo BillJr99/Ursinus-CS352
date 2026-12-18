@@ -112,7 +112,7 @@ For the sorting network, one student is the comparator. They compare the first t
 
 <details><summary>Speaker notes</summary>
 
-Do not give the answers away. Students find on their own that they need sequence numbers for lost packets, acknowledgments from the receiver, and error-detecting codes for altered ones. As they retransmit and check, they are acting out core TCP ideas. Vary the loss rate. By the end they should see why TCP needs these pieces to send data reliably over an unreliable Internet.
+Listen for teams who notice a gap before you point to it. Ask: how did you know a packet was missing? What did the receiver have to say back? Add one scenario at a time (loss only, then alteration only, then both) and vary the rate. At the end, ask teams to name which classroom idea they just rebuilt from scratch.
 
 </details>
 
