@@ -45,7 +45,7 @@ Keep one real page in mind all day. Everything we learn is easier to see on some
 
 ## WCAG: Four Principles
 
-The Web Content Accessibility Guidelines (WCAG), written by the W3C, say content should be **perceivable**, **operable**, **understandable** and **robust** for everyone, including people with disabilities. The full document is at [https://www.w3.org/TR/WCAG21/](https://www.w3.org/TR/WCAG21/).
+The Web Content Accessibility Guidelines (WCAG), from the World Wide Web Consortium (W3C), say content should be **perceivable**, **operable**, **understandable** and **robust** for everyone, including people with disabilities. The full document is at [https://www.w3.org/TR/WCAG21/](https://www.w3.org/TR/WCAG21/).
 
 **Discuss:** Think of a page that was hard for you to use. Which of the four words describes the problem?
 
@@ -53,7 +53,7 @@ The Web Content Accessibility Guidelines (WCAG), written by the W3C, say content
 
 <details><summary>Speaker notes</summary>
 
-Perceivable means you can sense it. Operable means you can work it without a mouse, say. Understandable means the words and the layout make sense. Robust means it still works with a screen reader or a different browser. Most of us have hit at least one of these by accident, on a slow phone or in bright sun.
+Give the room a minute to think of a real page before anyone answers. Listen for examples that name one principle clearly. Follow up: could a page fail more than one at once?
 
 </details>
 
@@ -84,7 +84,7 @@ Label every form field:
 
 <details><summary>Speaker notes</summary>
 
-Each fix costs a few seconds. The `for` and `id` pair is what ties the label to the field, so a screen reader says "Name" when the student lands on it. Ask the room what the button's visible text would sound like if it were only an icon.
+Each fix costs a few seconds. Listen for teams that connect the `label` to its `id`. Follow up: what would a screen reader say if the button were only an icon?
 
 </details>
 
@@ -103,7 +103,7 @@ WAVE draws errors, alerts and features right on top of a page and gives a report
 
 <details><summary>Speaker notes</summary>
 
-A scan audits the artifact. It cannot tell you whether the lesson works for a student who cannot get into the activity. Hold that thought until the last slide.
+Listen for answers about what a tool can see in the markup and what it cannot judge. Keep a list on the board and return to it on the last slide.
 
 </details>
 
@@ -121,13 +121,13 @@ The EdWeek article [How to Design Computer Science for Students with Disabilitie
 
 <details><summary>Speaker notes</summary>
 
-Notice that the second option helps more students than the one it was written for. That is the argument for designing ahead of need.
+Ask who else might use the second option you just added. Listen for students beyond the one it was written for.
 
 </details>
 
 ## Persistence in CS Courses
 
-Plasman studied whether CS career and technical education courses help students with learning disabilities keep going. Strategies from the study:
+Plasman et al. studied whether CS career and technical education courses help students with learning disabilities keep going. Strategies from the study:
 
 - Give clear, consistent language support
 - Scaffold complex concepts
@@ -141,13 +141,13 @@ Reading: [Plasman, Promoting persistence](https://www.researchgate.net/publicati
 
 <details><summary>Speaker notes</summary>
 
-Consistent language matters more than it sounds. If I say "variable," "name" and "label" for the same thing in one hour, I have created three ideas.
+Listen for specific lesson examples, not general agreement. Follow up: where in your own lesson do you use two words for one idea?
 
 </details>
 
 ## Ecosystems of Belonging
 
-[Building Ecosystems of Belonging for Neurodiverse Students](https://par.nsf.gov/servlets/purl/10356929) looks at instructor practices and training needs. Practices it supports:
+[Building Ecosystems of Belonging for Neurodiverse Students: A Discussion of Instructor Practices and Training Needs](https://par.nsf.gov/servlets/purl/10356929), by Bonnette, looks at what instructors do and what training they need. Practices it supports:
 
 - Clear expectations and communication channels
 - Organized, structured materials
@@ -159,11 +159,11 @@ Consistent language matters more than it sounds. If I say "variable," "name" and
 
 <details><summary>Speaker notes</summary>
 
-Structure is not rigidity. A predictable layout frees up attention for the actual content. Flexible assessment means the same goal, more than one way to show it.
+Ask teams to name one thing they would keep fixed and one they would let students choose.
 
 </details>
 
-## Model: Promoting Accessibility
+## Model: Promoting Accessibility in Computing Education
 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
 <!-- Title -->
@@ -210,11 +210,11 @@ Structure is not rigidity. A predictable layout frees up attention for the actua
 
 <details><summary>Speaker notes</summary>
 
-These are open questions. I would rather hear a specific classroom example than a definition.
+These are open questions. Ask for a specific classroom example, not a definition. Follow up with: who would that help first?
 
 </details>
 
-## Model: Career Pathways to Computing
+## Model: Expanding Career Pathways to Computing
 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700">
 <!-- Title -->
@@ -268,7 +268,7 @@ These are open questions. I would rather hear a specific classroom example than 
 
 <details><summary>Speaker notes</summary>
 
-Same approach as the last slide. Use your service learning lesson as the example if you can.
+Ask teams to use their service learning lesson as the example if they can.
 
 </details>
 
@@ -285,7 +285,7 @@ Two resources move the work earlier:
 
 <details><summary>Speaker notes</summary>
 
-Technical accessibility and inclusive teaching are two layers of the same lesson. Neither replaces the other.
+Listen for examples where the technical check passes but the activity still shuts someone out. Follow up: which strategy would you reach for first?
 
 </details>
 
