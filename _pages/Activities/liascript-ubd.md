@@ -35,7 +35,7 @@ Most of us plan by choosing activities we like and hoping they add up to somethi
 
 <details><summary>Speaker notes</summary>
 
-Let each team answer in one sentence, then compare. The strongest answers mention understanding, not coverage.
+Let each team answer in one sentence, then compare. Listen for whether the answers describe what students do or what the teacher covers, and ask about the difference.
 
 </details>
 
@@ -51,7 +51,7 @@ Let each team answer in one sentence, then compare. The strongest answers mentio
 
 <details><summary>Speaker notes</summary>
 
-Ask what goes wrong when the assessment is written last. A common answer is that you test what you happened to teach.
+Ask teams to describe a course they took where the exam did not match the class. Ask what order the instructor probably planned in.
 
 </details>
 
