@@ -21,7 +21,7 @@ Two partner techniques show up all over CS teaching: pair programming and think-
 
 <details><summary>Speaker notes</summary>
 
-We do both of these in this course already, so you have been a student in them. Today we step back and look at them as a teacher.
+We do both of these in this course already, so you have been a student in them. Today we look at them as a teacher. Ask: when did you last do each?
 
 </details>
 
@@ -38,7 +38,7 @@ Two students share one computer.
 
 <details><summary>Speaker notes</summary>
 
-Make the swap explicit. If nobody swaps, one student ends up as a spectator, and that is the main way pair programming goes wrong. Equity lives in the swap.
+Make the swap explicit by calling it at the halfway mark. Listen for what each role felt like. Follow up: what happens to equity if nobody swaps?
 
 </details>
 
@@ -60,7 +60,7 @@ Cockburn and Williams ([The Costs and Benefits of Pair Programming](https://web.
 
 <details><summary>Speaker notes</summary>
 
-The 15 percent figure helps with the common worry that pairing halves productivity. It costs a little time and buys fewer defects. As always, read the paper for the setup before you quote it.
+Ask for one benefit per team and the audience it would persuade. Remind teams to read the paper for the setup before they quote a figure.
 
 </details>
 
@@ -72,13 +72,19 @@ TPS has three phases.
 2. **Pair:** partners discuss, test each other's assumptions and refine their answers.
 3. **Share:** pairs report to the whole class, so more perspectives are heard.
 
+Benefits:
+
+- **Enhanced engagement:** active participation and collaboration.
+- **Diverse perspectives:** pairs bring different views, which builds a richer understanding.
+- **Formative assessment:** the Share phase shows the instructor what students understand and where to clarify.
+
 **Discuss:** What does the instructor learn in the Share phase that a quiz would not show?
 
 **Do:** Try it now. Question: "What should the navigator do when the driver is stuck?" Think for one minute, pair, then share.
 
 <details><summary>Speaker notes</summary>
 
-Protect the Think phase. If people pair up before they have thought, the quicker student answers and the other nods. The Share phase is also a formative assessment: I can hear exactly where the confusion is.
+Protect the Think phase: hold the pairing until the minute is up. Afterward, ask a few pairs what they learned from the Share phase that a quiz would miss.
 
 </details>
 
@@ -97,7 +103,7 @@ Protect the Think phase. If people pair up before they have thought, the quicker
 
 <details><summary>Speaker notes</summary>
 
-Evidence that active learning beats passive lecture, even in a big CS class. Keep the claim as modest as the study: this was one course, and a quasi-experiment, not a random assignment.
+Keep the claim as modest as the study: one course, a quasi-experiment, not random assignment. Ask: what would you want to know before you trusted it?
 
 </details>
 
@@ -115,7 +121,7 @@ Problem: "Sort the given list of integers using the bubble sort algorithm."
 
 <details><summary>Speaker notes</summary>
 
-A good TPS prompt has more than one defensible answer. Bubble sort is fine, but a question like "when would you choose it over another sort?" gives the share phase more to chew on.
+Ask what makes a good TPS prompt. Follow up: how could this one be reworded to have more than one defensible answer?
 
 </details>
 
