@@ -8,6 +8,7 @@ info:
   coursenum: CS352
   points: 10
   submission: "Submit a document for your UbD structured activity.  You may include a ZIP file of any supplemental materials."
+  purpose: 'Plan one lesson backward from its goals, so you practice designing a lesson around what students should be able to do.'
   goals:
     - Understand the principles of Understanding by Design (UbD)
     - Develop a lesson plan using the UbD framework
@@ -24,101 +25,101 @@ info:
     - "How can the UbD framework be applied to a specific computing lesson concept?"
   rubric:
   - weight: 9
-    description: Topic chosen and suitable
-    preemerging: No topic is stated, or it is too broad to fit one lesson.
-    beginning: A topic is stated but it is not a computing concept or does not fit a lesson.
-    progressing: A topic (your lightning talk topic or a new one) is stated and fits a lesson, with scope left a little loose.
-    proficient: A computing topic (your lightning talk topic or a new one) is stated and is scoped to fit the lesson.
+    description: 'Topic chosen and suitable'
+    preemerging: 'No topic is stated, or it is too broad to fit one lesson.'
+    beginning: 'A topic is stated but it is not a computing concept or does not fit a lesson.'
+    progressing: 'A topic (your lightning talk topic or a new one) is stated and fits a lesson, with scope left a little loose.'
+    proficient: 'A computing topic (your lightning talk topic or a new one) is stated and is scoped to fit the lesson.'
   - weight: 10
     description: 'Stage 1: learning goals and objectives'
-    preemerging: No goals or objectives, or they do not say what students will know or do.
-    beginning: Goals are listed but are vague, or objectives are missing.
-    progressing: Clear goals and objectives that say what students will know, understand and do.
-    proficient: Established goals and measurable objectives that say what students will know, understand and be able to do, including transfer.
+    preemerging: 'No goals or objectives, or they do not say what students will know or do.'
+    beginning: 'Goals are listed but are vague, or objectives are missing.'
+    progressing: 'Clear goals and objectives that say what students will know, understand and do.'
+    proficient: 'Established goals and measurable objectives that say what students will know, understand and be able to do, including transfer.'
   - weight: 8
     description: 'Stage 1: essential questions and understandings'
-    preemerging: No essential questions.
-    beginning: Questions are listed but are closed, or no understandings are given.
-    progressing: Essential questions that invite inquiry, with understandings that match them.
+    preemerging: 'No essential questions.'
+    beginning: 'Questions are listed but are closed, or no understandings are given.'
+    progressing: 'Essential questions that invite inquiry, with understandings that match them.'
     proficient: 'Open essential questions that frame the lesson and can be answered if the goals are met, plus matching understandings.'
   - weight: 8
     description: 'Stage 1: key knowledge and skills'
-    preemerging: Knowledge and skills are not identified.
-    beginning: Knowledge or skills are named but not both.
-    progressing: Both knowledge (students will know) and skills (students will be skilled at) are identified.
-    proficient: Specific knowledge and skills are identified and linked to the goals.
+    preemerging: 'Knowledge and skills are not identified.'
+    beginning: 'Knowledge or skills are named but not both.'
+    progressing: 'Both knowledge (students will know) and skills (students will be skilled at) are identified.'
+    proficient: 'Specific knowledge and skills are identified and linked to the goals.'
   - weight: 11
     description: 'Stage 2: assessments and evidence'
-    preemerging: No assessments or evidence.
-    beginning: One assessment, with no link to the goals.
-    progressing: A performance task and other evidence, with formative and summative methods named.
-    proficient: A performance task and other evidence (formative and summative, with self-assessment or reflection) that each tie to a stated goal.
+    preemerging: 'No assessments or evidence.'
+    beginning: 'One assessment, with no link to the goals.'
+    progressing: 'A performance task and other evidence, with formative and summative methods named.'
+    proficient: 'A performance task and other evidence (formative and summative, with self-assessment or reflection) that each tie to a stated goal.'
   - weight: 6
     description: 'Stage 2: evaluation criteria'
-    preemerging: No criteria for judging student work.
-    beginning: Criteria are vague (for example good work).
-    progressing: Criteria are listed for the performance task.
-    proficient: Clear criteria describe what student work at each level looks like for each assessment.
+    preemerging: 'No criteria for judging student work.'
+    beginning: 'Criteria are vague (for example good work).'
+    progressing: 'Criteria are listed for the performance task.'
+    proficient: 'Clear criteria describe what student work at each level looks like for each assessment.'
   - weight: 11
     description: 'Stage 3: learning activities, strategies and materials'
-    preemerging: No learning activities.
-    beginning: Activities are listed with no steps, timing or materials.
-    progressing: Activities, strategies and materials are described and fit the goals, with some gaps in order or timing.
-    proficient: A sequence of activities with steps, timing, strategies and materials that lead students to meet the Stage 2 criteria.
+    preemerging: 'No learning activities.'
+    beginning: 'Activities are listed with no steps, timing or materials.'
+    progressing: 'Activities, strategies and materials are described and fit the goals, with some gaps in order or timing.'
+    proficient: 'A sequence of activities with steps, timing, strategies and materials that lead students to meet the Stage 2 criteria.'
   - weight: 5
-    description: Differentiation strategies
-    preemerging: No differentiation.
-    beginning: One general sentence about helping all learners.
-    progressing: Some specific ways to adjust for different learners.
-    proficient: Specific differentiation strategies for different needs, tied to activities in the plan.
+    description: 'Differentiation strategies'
+    preemerging: 'No differentiation.'
+    beginning: 'One general sentence about helping all learners.'
+    progressing: 'Some specific ways to adjust for different learners.'
+    proficient: 'Specific differentiation strategies for different needs, tied to activities in the plan.'
   - weight: 5
-    description: Alignment of the three stages
-    preemerging: The three stages do not connect.
-    beginning: Two stages connect and one does not.
-    progressing: All three stages are connected, with a few weak links.
-    proficient: Every activity and assessment traces back to a Stage 1 goal, showing backward design.
+    description: 'Alignment of the three stages'
+    preemerging: 'The three stages do not connect.'
+    beginning: 'Two stages connect and one does not.'
+    progressing: 'All three stages are connected, with a few weak links.'
+    proficient: 'Every activity and assessment traces back to a Stage 1 goal, showing backward design.'
   - weight: 5
-    description: Submitted on time
-    preemerging: Submitted 6 to 10 days late, or only part of the work was in by then. Canvas closes the item 10 days after the due date (or on the last class day), and nothing is accepted in finals week.
-    beginning: Submitted 2 to 5 days late, so a 20 to 50 percent late penalty applies (10 percent per day).
-    progressing: Submitted 1 day late, so a 10 percent late penalty applies.
-    proficient: Everything was submitted by the due date and time.
+    description: 'On time'
+    preemerging: '6 to 10 days late (Canvas closes the item after day 10, and nothing is accepted in finals week).'
+    beginning: '2 to 5 days late: 10 percent off per day.'
+    progressing: '1 day late: 10 percent off.'
+    proficient: 'Submitted by the due date and time.'
   - weight: 4
-    description: Submission logistics
-    preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
-    beginning: 'Several problems: the work came in pieces or in more than one submission, the file type is not the one requested, or links need a permission change before they open.'
-    progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
-    proficient: Submitted once, in the place and method this page asks for (Canvas, as one document for the UbD structured activity, with an optional ZIP of supplemental materials). Every file opens and every link works.
+    description: 'Submission logistics'
+    preemerging: 'Not submitted where this page says, or the file will not open.'
+    beginning: 'Several problems: sent in pieces, the wrong file type, or links that need permission.'
+    progressing: 'One small problem, such as one link that needs permission.'
+    proficient: 'Submitted once, as this page asks (Canvas, as one document for the UbD structured activity, with an optional ZIP of supplemental materials). Every file opens and every link works.'
   - weight: 4
-    description: Documentation
-    preemerging: 'Most of these are missing: the UbD template filled in for all three stages, any sources named, and a note on how each supplemental file is used.'
-    beginning: 'Two or three of these are missing or incomplete: the UbD template filled in for all three stages, any sources named, and a note on how each supplemental file is used.'
-    progressing: 'One of these is missing or unclear: the UbD template filled in for all three stages, any sources named, and a note on how each supplemental file is used.'
-    proficient: 'All of these are present, so a reader can follow your work without asking you anything: the UbD template filled in for all three stages, any sources named, and a note on how each supplemental file is used.'
+    description: 'Documented'
+    preemerging: 'Most items under Proficient are missing.'
+    beginning: 'Two or three of those items are missing.'
+    progressing: 'One of those items is missing or unclear.'
+    proficient: 'Every item is present, so a reader needs no help: the UbD template filled in for all three stages, any sources named, and a note on how each supplemental file is used.'
   - weight: 4
-    description: All required files included
-    preemerging: 'Most required items are missing, and at most one is present: the completed UbD lesson plan document (Stage 1, Stage 2 and Stage 3), plus any supplemental materials in a ZIP.'
-    beginning: 'One main item is missing, empty or a placeholder. Required items: the completed UbD lesson plan document (Stage 1, Stage 2 and Stage 3), plus any supplemental materials in a ZIP.'
-    progressing: 'All main items are present, but one minor item is missing, such as a supplemental file or a reference list. Required items: the completed UbD lesson plan document (Stage 1, Stage 2 and Stage 3), plus any supplemental materials in a ZIP.'
+    description: 'All required files included'
+    preemerging: 'Most required items are missing.'
+    beginning: 'One main item is missing or a placeholder.'
+    progressing: 'All main items are present, but one minor item is missing.'
     proficient: 'Every required item is present and opens: the completed UbD lesson plan document (Stage 1, Stage 2 and Stage 3), plus any supplemental materials in a ZIP.'
   - weight: 3
-    description: Nothing extraneous
-    preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (the blank template text left in, a copy of the Vanderbilt guide, unrelated lesson files, or system files).'
-    beginning: 'Several extra files, or an old draft submitted next to the final version.'
-    progressing: 'One extra file or leftover, such as a duplicate copy or a temporary file.'
+    description: 'Nothing extraneous'
+    preemerging: 'Mostly clutter, or private information that does not belong.'
+    beginning: 'Several extra files, or an old draft beside the final.'
+    progressing: 'One extra file or leftover.'
     proficient: 'Only the required work is submitted. None of these appear: the blank template text left in, a copy of the Vanderbilt guide, unrelated lesson files, or system files.'
   - weight: 4
-    description: Organization
-    preemerging: 'No clear order, so the reader cannot tell where one part ends and the next begins.'
-    beginning: 'Some structure, but parts are out of order or formatted inconsistently.'
-    progressing: 'Clearly organized, with a few lapses in order or formatting.'
+    description: 'Well organized'
+    preemerging: 'No clear order.'
+    beginning: 'Some structure, but parts are out of order.'
+    progressing: 'Clear, with a few lapses.'
     proficient: 'Easy to navigate, in a logical order, with consistent formatting: the template''s stages in order (Desired Results, Evidence and Assessment, Learning Plan), with every box filled in or marked not applicable.'
   - weight: 3
-    description: Naming
-    preemerging: Names do not identify the work or its author, or ignore the names this assignment specifies.
-    beginning: Names are vague or inconsistent (for example final2 or untitled), or only some follow the names this assignment specifies.
-    progressing: Names are mostly clear and follow the assignment, with one or two lapses in the convention.
-    proficient: Files follow the names this assignment specifies, or else a reasonable naming convention of your choosing, applied consistently. No particular convention is required.
+    description: 'Properly named'
+    preemerging: 'Names do not identify the work or its author.'
+    beginning: 'Vague or inconsistent names (for example final2 or untitled).'
+    progressing: 'Mostly clear, with one or two lapses.'
+    proficient: 'Names say whose work it is and which assignment, in one convention used for all your files in this course.'
 
 tags:
   - ubd
@@ -126,48 +127,42 @@ tags:
 
 ---
 
-In this assignment, you will create a comprehensive lesson plan using the Understanding by Design (UbD) template. The goal is to apply the principles of UbD effectively in designing a lesson plan. You may choose between using your lightning talk topic, or you are welcome a new topic for this lab.
+You will write a lesson plan with the Understanding by Design (UbD) template. You work backward: first decide what students should learn, then what evidence shows it, then what they will do. Use your lightning talk topic or a new topic that fits one lesson.
 
-## Instructions:
+## What to Do
 
-### Familiarize Yourself with UbD Principles:
-Review the principles of Understanding by Design and become familiar with the UbD template. Understand the three stages of backward design: identifying desired results, determining acceptable evidence, and designing learning experiences.
-
-### Choose a Topic:
-Select either your lightning talk topic or a new topic of your choice. Ensure that the topic is suitable for creating a lesson plan and aligns with the scope of the assignment.
-
-### Stage One: Identify Desired Results:
-1. Clearly define the learning goals and objectives for the lesson. Consider what you want students to know, understand, and be able to do by the end of the lesson.
-2. Determine the essential questions that will guide the learning process and encourage critical thinking.
-3. Identify the knowledge and skills students should master during the lesson.
-
-### Stage Two: Determine Acceptable Evidence:
-1. Decide on the assessments or evidence that will demonstrate student achievement of the desired results. Consider a variety of formative and summative assessment methods.
-2. Define the criteria for evaluating student performance and understanding.
-
-### Stage Three: Design Learning Experiences:
-1. Develop the instructional strategies, activities, and materials that will engage students and facilitate their learning.
-2. Ensure that the learning experiences are aligned with the desired results and provide opportunities for students to meet the assessment criteria.
-3. Incorporate differentiation strategies to address the diverse needs of learners.
-
-### Complete the UbD Template:
-Utilize the [Understanding by Design template](https://cft.vanderbilt.edu/wp-content/uploads/sites/59/Backward-Design-Template-with-Descriptions.docx) (shown below) to organize and structure your lesson plan. Include all the necessary components in each stage, such as learning goals, essential questions, assessments, instructional strategies, and materials.
+1. Review the [UbD template](https://cft.vanderbilt.edu/wp-content/uploads/sites/59/Backward-Design-Template-with-Descriptions.docx), shown below, and pick your topic.
+2. **Stage 1, desired results.** Write the goals and objectives (what students will know, understand and be able to do), the essential questions that guide the lesson, and the key knowledge and skills.
+3. **Stage 2, evidence.** Describe a performance task and other evidence, using both formative and summative methods. Write criteria that say what student work at each level looks like.
+4. **Stage 3, learning plan.** List the activities, strategies and materials, in order, with timing. Add differentiation strategies for different learners.
+5. Check that every activity and assessment traces back to a Stage 1 goal.
 
 ## What to Turn In
 
-Submit your completed UbD lesson plan in Canvas.
+Submit in Canvas:
 
-1. One document, as a PDF or Word file. It holds the Understanding by Design template filled in for Stage 1, Stage 2 and Stage 3, with the lesson title in the template and any sources named.
-2. Optional: one ZIP with supplemental materials, and a note in the plan that says how each file is used.
+1. One PDF or Word file with the UbD template filled in for all three stages, the lesson title and your sources.
+2. Optional: one ZIP with supplemental materials, and a note in the plan saying how each file is used.
 
-Leave out earlier drafts and system files.
-Name your files clearly and use the same convention throughout.
+Leave out drafts and system files.
+
+## How It Is Graded
+
+The rubric has a row for the topic, each part of Stages 1 and 2, the learning activities, differentiation and the alignment of the three stages. Stage 2 evidence and Stage 3 activities carry the most weight.
+
+## Self-Check
+
+- My topic is a computing concept that fits one lesson.
+- My objectives say what students will do, and I can measure them.
+- Each assessment ties to a stated goal.
+- Every activity leads students toward the Stage 2 criteria.
+- I included differentiation tied to specific activities.
 
 ## Understanding by Design Lesson / Unit Template
 
 | From [https://cft.vanderbilt.edu/guides-sub-pages/understanding-by-design/](https://cft.vanderbilt.edu/guides-sub-pages/understanding-by-design/) - used under a Creative Commons Attribution-NonCommercial 4.0 International License ([http://creativecommons.org/licenses/by-nc/4.0/](http://creativecommons.org/licenses/by-nc/4.0/)) |                                                                                                                                                                                                                                                                                                                  |                                                                                                                                                                                                                                                                                                   |            |           |                    |
 |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|-----------|--------------------|
-|                                                                                            Stage 1 – Desired Results                                                                                           |                                                                                                                                                                                                                                                                                                                  |                                                                                                                                                                                                                                                                                                   |            |           | Expected time (TE) |
+|                                                                                            Stage 1 - Desired Results                                                                                           |                                                                                                                                                                                                                                                                                                                  |                                                                                                                                                                                                                                                                                                   |            |           | Expected time (TE) |
 | ESTABLISHED   GOALS                                                                                                                                                                                            |                                                                                                                                                     Transfer                                                                                                                                                     |                                                                                                                                                                                                                                                                                                   | Normal (M) | Pess. (P) |                    |
 |                                                                                                                                                                                                                | Students will be able to independently use   their learning to…                                                                                                                                                                                                                                                  |                                                                                                                                                                                                                                                                                                   |          4 |         6 |               4.00 |
 | The   enduring understandings and learning goals of the lesson, unit, or course.                                                                                                                               | Refers to how students will transfer the   knowledge gained from the lesson, unit, or course and apply it outside of the   context of the course.                                                                                                                                                                |                                                                                                                                                                                                                                                                                                   |          5 |         9 |               5.33 |
@@ -183,7 +178,7 @@ Name your files clearly and use the same convention throughout.
 |                                                                                                                                                                                                                |                                                                                                                                                                                                                                                                                                                  |                                                                                                                                                                                                                                                                                                   |            |           |                    |
 |                                                                                                                                                                                                                | Refers to the key knowledge   students will acquire from the lesson, unit, or course.                                                                                                                                                                                                                            | Refers to the key skills   students will acquire from the lesson, unit, or course.                                                                                                                                                                                                                |            |           |                    |
 |                                                                                                                                                                                                                |                                                                                                                                                                                                                                                                                                                  |                                                                                                                                                                                                                                                                                                   |            |           |                    |
-|                                                                                        Stage 2 – Evidence and Assessment                                                                                       |                                                                                                                                                                                                                                                                                                                  |                                                                                                                                                                                                                                                                                                   |            |           |                    |
+|                                                                                        Stage 2 - Evidence and Assessment                                                                                       |                                                                                                                                                                                                                                                                                                                  |                                                                                                                                                                                                                                                                                                   |            |           |                    |
 | Evaluative   Criteria                                                                                                                                                                                          | Assessment Evidence                                                                                                                                                                                                                                                                                              |                                                                                                                                                                                                                                                                                                   |            |           |                    |
 |                                                                                                                                                                                                                | PERFORMANCE TASK(S):                                                                                                                                                                                                                                                                                             |                                                                                                                                                                                                                                                                                                   |            |           |                    |
 | Refers   to the various types of criteria that students will be evaluated on.                                                                                                                                  |                                                                                                                                                                                                                                                                                                                  |                                                                                                                                                                                                                                                                                                   |            |           |                    |
@@ -193,7 +188,7 @@ Name your files clearly and use the same convention throughout.
 |                                                                                                                                                                                                                |                                                                                                                                                                                                                                                                                                                  |                                                                                                                                                                                                                                                                                                   |            |           |                    |
 |                                                                                                                                                                                                                | Refers to other types of evidence that will   show if students have demonstrated achievement of the desired results. This   includes quizzes, tests, homework, etc. This is also a good point to consider   incorporating self-assessments and student reflections.                                              |                                                                                                                                                                                                                                                                                                   |            |           |                    |
 |                                                                                                                                                                                                                |                                                                                                                                                                                                                                                                                                                  |                                                                                                                                                                                                                                                                                                   |            |           |                    |
-|                                                                                             Stage 3 – Learning Plan                                                                                            |                                                                                                                                                                                                                                                                                                                  |                                                                                                                                                                                                                                                                                                   |            |           |                    |
+|                                                                                             Stage 3 - Learning Plan                                                                                            |                                                                                                                                                                                                                                                                                                                  |                                                                                                                                                                                                                                                                                                   |            |           |                    |
 |                                                                                 Summary of Key Learning Events and Instruction                                                                                 |                                                                                                                                                                                                                                                                                                                  |                                                                                                                                                                                                                                                                                                   |            |           |                    |
 |                                                                                                                                                                                                                |                                                                                                                                                                                                                                                                                                                  |                                                                                                                                                                                                                                                                                                   |            |           |                    |
 | This stage encompasses the individual learning   activities and instructional strategies that will be employed. This includes   lectures, discussions, problem-solving sessions, etc.                          |                                                                                                                                                                                                                                                                                                                  |                                                                                                                                                                                                                                                                                                   |            |           |                    |
