@@ -46,7 +46,6 @@ Name the activities before we talk logistics.
 
 The instructor prepares short videos with visuals and examples, supporting readings and practice, and in-class activities that invite collaboration. The student watches the video, takes notes, and reviews the supporting materials.
 
-
 **Discuss:** What makes a pre-class resource effective in a flipped classroom? Compare a recorded lecture, an interactive online textbook chapter, and a self-paced online course module.
 
 **Do:** Make a three-column table (lecture, textbook chapter, self-paced module) and give each one a strength and a weakness.
@@ -83,7 +82,7 @@ The student questions are your formative assessment of the preparation.
 
 <details><summary>Speaker notes</summary>
 
-A short quiz, a submitted question and a one-sentence reflection each collect different evidence.
+Ask teams what evidence each accountability idea would collect, and whether a student could fake it. Follow up: what would you do with the evidence in class?
 
 </details>
 
