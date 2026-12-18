@@ -81,15 +81,15 @@ Let teams pick any scenario they know, such as a group project that went badly. 
 
 <details><summary>Speaker notes</summary>
 
-Push teams to name a concrete strategy, such as rotating roles or a check-in at the start of lab, and not just say "be kind."
+Push teams past "be kind" to one concrete strategy they could run next week. Ask how they would tell whether it worked.
 
 </details>
 
 ## Example Integrations (1): Small Lessons
 
-- **Tin foil piano with a micro:bit.** Students build a piano and code different notes. Collaboration: pairs design and build. Creativity: personalize and compose melodies. Reflection: discuss challenges and how they were overcome.
-- **Binary to decimal.** Critical thinking: real scenarios such as networking. Peer teaching: pairs teach each other, which builds empathy and communication. Mindfulness: calm focus for those who find it hard.
-- **Writing and calling functions in Java.** Problem solving: break a big problem into functions together. Ethics: clean, efficient code as professional ethics. Growth mindset: praise effort and persistence.
+- **Tin foil piano with a micro:bit** (objective: build a piano and code different notes). Students build a piano and code different notes. Collaboration: pairs design and build. Creativity: personalize and compose melodies. Reflection: discuss challenges and how they were overcome.
+- **Binary to decimal** (objective: convert binary numbers to decimal). Critical thinking: real scenarios such as networking. Peer teaching: pairs teach each other, which builds empathy and communication. Mindfulness: calm focus for those who find it hard.
+- **Writing and calling functions in Java** (objective: modularity and reusability). Problem solving: break a big problem into functions together. Ethics: clean, efficient code as professional ethics. Growth mindset: praise effort and persistence.
 
 **Do:** Pick one lesson and add one more SEL move of your own.
 
@@ -101,9 +101,9 @@ None of these changes the technical objective. SEL rides along with the lesson y
 
 ## Example Integrations (2): Larger Projects
 
-- **Hackathon in groups of 4.** Team building first. Teach project management: goals, task division, time. Discuss data privacy, accessibility and social impact. Offer stress management, because hackathons are intense.
-- **Facial recognition with machine learning.** Discuss privacy, bias and misuse. Split the work (data, training, evaluation) with open communication. Explore how racial and gender bias affects different communities. Reflect on the responsibilities of technologists.
-- **Feasibility of AI in global healthcare.** Start with global healthcare disparities. Assign groups technological, ethical, economic and cultural angles. Write a feasibility report together. Reflect on positive and negative social impact.
+- **Hackathon in groups of 4** (objective: develop a software project together). Team building first. Teach project management: goals, task division, time. Discuss data privacy, accessibility and social impact. Offer stress management, because hackathons are intense.
+- **Facial recognition with machine learning** (objective: build a system and evaluate its ethics). Discuss privacy, bias and misuse. Split the work (data, training, evaluation) with open communication. Explore how racial and gender bias affects different communities. Reflect on the responsibilities of technologists.
+- **Feasibility of AI in global healthcare** (objective: weigh technological, ethical and socio-economic factors). Start with global healthcare disparities, and how AI can be both a solution and a source of further inequality. Assign groups technological, ethical, economic and cultural angles. Write a feasibility report together. Reflect on positive and negative social impact.
 
 **Discuss:** How can ethical considerations be built into the decision-making process? What practices promote resilience and reflection?
 
