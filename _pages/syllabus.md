@@ -189,7 +189,8 @@ schedule:
   - week: "0"
     date: "1"
     title: "What is Computer Science and Why CS Education?"
-    link: "./Activities/WhatIsCS"
+    link: "Activities/liascript-whatiscs.md"
+    liapage: true
     deliverables:
       - dtitle: "code.org Lightning Talk Handed Out"
         dlink: "Labs/CodeOrgLightningTalk"
@@ -206,7 +207,8 @@ schedule:
   - week: "1"
     date: "0"
     title: "Understanding by Design"
-    link: "./Activities/UBD"
+    link: "Activities/liascript-ubd.md"
+    liapage: true
     readings:
       - rtitle: "Understanding by Design"
         rlink: "https://cft.vanderbilt.edu/wp-content/uploads/sites/59/Understanding-by-Design.docx"
@@ -252,11 +254,13 @@ schedule:
   - week: "2"
     date: "1"
     title: "Assessing Learning: Bloom's Taxonomy"
-    link: "./Activities/Bloom"
+    link: "Activities/liascript-bloom.md"
+    liapage: true
   - week: "3"
     date: "0"
     title: "Assessing Learning: Rubrics and Contract Grading"
-    link: "./Activities/RubricContract"
+    link: "Activities/liascript-rubriccontract.md"
+    liapage: true
     deliverables:
       - dtitle: "Informal Writing: Framing Your Lightning Talk in UbD Handed Out"
         dlink: "Assignments/FramingLightningUBD"
@@ -299,7 +303,8 @@ schedule:
   - week: "4"
     date: "0"
     title: "Unique Challenges in CS Pedagogy"
-    link: "./Activities/UniqueChallengesCS"
+    link: "Activities/liascript-uniquechallengescs.md"
+    liapage: true
     readings:
       - rtitle: "Achieving a Differentiated Computer Science Classroom: An Approach to Promote Equity"
         rlink: "https://www.techsmart.codes/achieving-a-differentiated-computer-science-classroom-an-approach-to-promote-equity/"
@@ -310,7 +315,8 @@ schedule:
   - week: "4"
     date: "1"
     title: "Using Kinesthetics: Computer Science Unplugged"
-    link: "./Activities/CSUnplugged"
+    link: "Activities/liascript-csunplugged.md"
+    liapage: true
     deliverables:
       - dtitle: "Reflection: Lightning Talk Reflection Due"
         dlink: "Reflections/LightningTalk"
@@ -334,7 +340,8 @@ schedule:
   - week: "5"
     date: "1"
     title: "Collaboration in the CS Classroom"
-    link: "./Activities/Collaboration"
+    link: "Activities/liascript-collaboration.md"
+    liapage: true
     deliverables:
       - dtitle: "UbD Lesson Plan Due"
         dlink: "Labs/UbDLessonPlan"
@@ -358,7 +365,8 @@ schedule:
   - week: "6"
     date: "0"
     title: "Universal Design for Learning"
-    link: "./Activities/UDL"
+    link: "Activities/liascript-udl.md"
+    liapage: true
     readings:
       - rtitle: "UDL Guidelines"
         rlink: "https://udlguidelines.cast.org/"
@@ -379,7 +387,8 @@ schedule:
   - week: "7"
     date: "1"
     title: "CS4All: UDL for Inclusive Computing Pedagogy"
-    link: "./Activities/CS4All"
+    link: "Activities/liascript-cs4alludl.md"
+    liapage: true
     readings:
       - rtitle: "How Might I Proactively Differentiate my CS Instruction to Reach All Learners?"
         rlink: "https://blueprint.cs4all.nyc/resources/differentiate-instruction"
@@ -435,7 +444,8 @@ schedule:
   - week: "9"
     date: "1"
     title: "POGIL in Computer Science"
-    link: "./Activities/POGIL"
+    link: "Activities/liascript-pogil.md"
+    liapage: true
     readings:
       - rtitle: "CS-POGIL"
         rlink: "https://cspogil.org/Home"
@@ -460,7 +470,8 @@ schedule:
   - week: "10"
     date: "1"
     title: "Computer Science Unit Design"
-    link: "./Activities/CSUnitDesign"
+    link: "Activities/liascript-csunitdesign.md"
+    liapage: true
     deliverables:
       - dtitle: "POGIL Activity Handed Out"
         dlink: "Labs/POGIL"
@@ -477,7 +488,8 @@ schedule:
   - week: "11"
     date: "0"
     title: "Formative and Summative Assessment"
-    link: "./Activities/Feedback"
+    link: "Activities/liascript-feedback.md"
+    liapage: true
     readings:
       - rtitle: "Project TACTIC: Utilizing the Universal Design for Learning Framework in Computer Science Education"
         rlink: "https://ctrl.education.illinois.edu/TACTICal/udl.html"
@@ -492,7 +504,8 @@ schedule:
   - week: "11"
     date: "1"
     title: "Accessibility in CS Educational Design"
-    link: "./Activities/Accessibility"
+    link: "Activities/liascript-accessibility.md"
+    liapage: true
     deliverables:
       - dtitle: "Service Learning Classroom Project: Project First Draft Due"
         dlink: "Projects/ServiceLearning"
@@ -524,7 +537,8 @@ schedule:
   - week: "12"
     date: "0"
     title: "Social Emotional Learning (SEL)"
-    link: "./Activities/SEL"
+    link: "Activities/liascript-sel.md"
+    liapage: true
     deliverables:
       - dtitle: "Reflection: Peer Review and Assessment Handed Out"
         dlink: "Reflections/PeerReviewAssessment"
@@ -553,7 +567,8 @@ schedule:
   - week: "13"
     date: "0"
     title: "Equity Pedagogies in Computer Science"
-    link: "./Activities/Equity"
+    link: "Activities/liascript-equity.md"
+    liapage: true
     deliverables:
       - dtitle: "Reflection: Peer Review and Assessment Due"
         dlink: "Reflections/PeerReviewAssessment"
@@ -579,7 +594,8 @@ schedule:
   - week: "14"
     date: "0"
     title: "Teaching AI in K-12"
-    link: "./Activities/AIEducation"
+    link: "Activities/liascript-aieducation.md"
+    liapage: true
     deliverables:
       - dtitle: "Informal Writing: CS Across the Disciplines Due"
         dlink: "Assignments/UbiquitousCS"
@@ -594,7 +610,8 @@ schedule:
   - week: "14"
     date: "1"
     title: "Teaching Data Science"
-    link: "./Activities/DataScienceEducation"
+    link: "Activities/liascript-datascienceeducation.md"
+    liapage: true
     deliverables:
       - dtitle: "Service Learning Classroom Project: Project Due"
         dlink: "Projects/ServiceLearning"
