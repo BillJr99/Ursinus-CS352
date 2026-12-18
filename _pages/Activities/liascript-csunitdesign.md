@@ -61,7 +61,7 @@ Unit: Writing and Calling Methods in Java (adapted from the [UbD Template 2.0](h
 
 <details><summary>Speaker notes</summary>
 
-Notice that each essential question has more than one right level of answer. A first grader and a graduate student could both answer "why use a method?" differently. That is the point.
+Ask: could a first grader and a graduate student both answer "why use a method?" Listen for how the answers differ.
 
 </details>
 
@@ -113,7 +113,7 @@ Each row has three levels: Excellent (3-4 points), Good (2-3 points) and Needs I
 
 <details><summary>Speaker notes</summary>
 
-A rubric is part of the lesson, because students can use it while they work. Share it before the project, not after.
+Ask when students should see the rubric, and why. Listen for "before the project."
 
 </details>
 
@@ -130,7 +130,7 @@ A rubric is part of the lesson, because students can use it while they work. Sha
 
 <details><summary>Speaker notes</summary>
 
-The unplugged activity works for students who learn by moving. The pair activity works for those who learn by talking. The task gives everyone the same final check.
+Ask teams to match each activity to a modality and a UDL checkpoint, then say which student each helps most. Follow up: what do all four share as a final check?
 
 </details>
 
@@ -155,7 +155,7 @@ Optional extension: more specifications as homework.
 
 <details><summary>Speaker notes</summary>
 
-Notice the timings. A lesson with minutes next to each step is much easier to teach than a list. Plan for the first run to take longer.
+Ask what the minutes next to each step let a teacher do. Follow up: which step would run long the first time?
 
 </details>
 
