@@ -8,12 +8,13 @@ info:
   coursenum: CS352
   points: 10
   submission: "Submit a document that discusses the items specified on this page."
+  purpose: "Tell me how you like to contribute and where you want to grow, so I can build on your strengths and give you chances to stretch."
   rubric:
   - weight: 18
     description: Ways you contribute most comfortably
     preemerging: Not addressed.
-    beginning: A general sentence (for example I participate).
-    progressing: Specific ways you are comfortable contributing (for example written feedback on boards, chat, or answering in class), with little detail.
+    beginning: One general sentence (for example "I participate").
+    progressing: Specific ways you are comfortable contributing (such as written feedback on boards, chat, or answering in class), with little detail.
     proficient: Specific ways you are comfortable contributing (written, chat, small group, whole class), with an example of each.
   - weight: 20
     description: At least two areas you plan to emphasize
@@ -25,80 +26,92 @@ info:
     description: One area to develop with the instructor
     preemerging: No area.
     beginning: An area named, with no plan.
-    progressing: An area named and why you want to grow in it.
-    proficient: One area to develop with the instructor, how you will work on it, and what help you want.
+    progressing: An area named, and why you want to grow in it.
+    proficient: One area, how you will work on it, and what help you want.
   - weight: 17
     description: Specific, honest thinking
     preemerging: Statements are generic or copied from this page.
     beginning: Mostly general statements.
     progressing: Mostly specific, with a general statement or two.
-    proficient: Specific and honest reflection that lets the instructor emphasize your strengths and give chances to grow.
+    proficient: Specific, honest reflection that lets the instructor build on your strengths and offer chances to grow.
   - weight: 5
     description: Submitted on time
-    preemerging: Submitted 6 to 10 days late, or only part of the work was in by then. Canvas closes the item 10 days after the due date (or on the last class day), and nothing is accepted in finals week.
-    beginning: Submitted 2 to 5 days late, so a 20 to 50 percent late penalty applies (10 percent per day).
-    progressing: Submitted 1 day late, so a 10 percent late penalty applies.
+    preemerging: Submitted 6 to 10 days late, or only part was in by then. Canvas closes the item 10 days after the due date (or on the last class day), and nothing is accepted in finals week.
+    beginning: Submitted 2 to 5 days late, so a 20 to 50 percent penalty applies (10 percent per day).
+    progressing: Submitted 1 day late, so a 10 percent penalty applies.
     proficient: Everything was submitted by the due date and time.
   - weight: 4
     description: Submission logistics
-    preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
-    beginning: 'Several problems: the work came in pieces or in more than one submission, the file type is not the one requested, or links need a permission change before they open.'
-    progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
-    proficient: Submitted once, in the place and method this page asks for (Canvas, as one document that discusses the items on this page (no self-assigned grade is needed at this stage)). Every file opens and every link works.
+    preemerging: Not submitted where this page says (for example only emailed), or the file will not open.
+    beginning: 'Several problems: pieces or repeat submissions, a file type other than PDF or Word, or links that need a permission change.'
+    progressing: In the right place and format with one small problem.
+    proficient: Submitted once in Canvas as one document. Every file opens. No self-assigned grade is needed at this stage.
   - weight: 4
-    description: Documentation
-    preemerging: 'Most of these are missing: your name, the date, and clear headings for comfort, areas to emphasize, and the area to develop.'
-    beginning: 'Two or three of these are missing or incomplete: your name, the date, and clear headings for comfort, areas to emphasize, and the area to develop.'
-    progressing: 'One of these is missing or unclear: your name, the date, and clear headings for comfort, areas to emphasize, and the area to develop.'
-    proficient: 'All of these are present, so a reader can follow your work without asking you anything: your name, the date, and clear headings for comfort, areas to emphasize, and the area to develop.'
+    description: Documented
+    preemerging: 'Most of these are missing: your name, the date, and a heading for each part (comfort, areas to emphasize, area to develop).'
+    beginning: 'Two or three of these are missing or incomplete: name, date, a heading for each part.'
+    progressing: 'One of these is missing or unclear: name, date, a heading for each part.'
+    proficient: 'All are present, so a reader can follow your work without asking you anything: name, date, a heading for each part.'
   - weight: 4
     description: All required files included
-    preemerging: 'Most required items are missing, and at most one is present: one document that covers the comfort, emphasis and development items.'
-    beginning: 'One main item is missing, empty or a placeholder. Required items: one document that covers the comfort, emphasis and development items.'
-    progressing: 'All main items are present, but one minor item is missing, such as a supplemental file or a reference list. Required items: one document that covers the comfort, emphasis and development items.'
-    proficient: 'Every required item is present and opens: one document that covers the comfort, emphasis and development items.'
+    preemerging: The document is missing, or covers at most one of the three parts.
+    beginning: The document is missing one of the three parts, or a part is a placeholder.
+    progressing: All three parts are there, but one is very short.
+    proficient: One document covers comfort, emphasis and development, and it opens.
   - weight: 3
     description: Nothing extraneous
-    preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (a self-assigned grade (not required here), a copy of this page, or system files).'
-    beginning: 'Several extra files, or an old draft submitted next to the final version.'
-    progressing: 'One extra file or leftover, such as a duplicate copy or a temporary file.'
-    proficient: 'Only the required work is submitted. None of these appear: a self-assigned grade (not required here), a copy of this page, or system files.'
+    preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong.'
+    beginning: Several extra files, or an old draft submitted next to the final version.
+    progressing: One extra file or leftover, such as a duplicate or a temporary file.
+    proficient: 'Only the document is submitted. No self-assigned grade, copy of this page, or system files.'
   - weight: 4
-    description: Organization
-    preemerging: 'No clear order, so the reader cannot tell where one part ends and the next begins.'
-    beginning: 'Some structure, but parts are out of order or formatted inconsistently.'
-    progressing: 'Clearly organized, with a few lapses in order or formatting.'
-    proficient: 'Easy to navigate, in a logical order, with consistent formatting: comfort ways, then two areas to emphasize, then the area to develop with the instructor.'
+    description: Well organized
+    preemerging: No clear order, so the reader cannot tell where one part ends and the next begins.
+    beginning: Some structure, but parts are out of order or formatted inconsistently.
+    progressing: Clearly organized, with a few lapses in order or formatting.
+    proficient: 'Easy to navigate, with consistent formatting: comfort ways, then two areas to emphasize, then the area to develop.'
   - weight: 3
-    description: Naming
-    preemerging: Names do not identify the work or its author, or ignore the names this assignment specifies.
-    beginning: Names are vague or inconsistent (for example final2 or untitled), or only some follow the names this assignment specifies.
-    progressing: Names are mostly clear and follow the assignment, with one or two lapses in the convention.
-    proficient: Files follow the names this assignment specifies, or else a reasonable naming convention of your choosing, applied consistently. No particular convention is required.
+    description: Properly named
+    preemerging: Names do not identify the work or its author.
+    beginning: Names are vague or inconsistent (for example final2 or untitled).
+    progressing: Names are mostly clear and consistent, with one or two lapses.
+    proficient: The name says whose work it is and which assignment, in the same convention as your other files for this course.
 
 tags:
   - participation
   
 ---
 
-At various times during the course, you will be asked to write a brief self-assessment \[[^1]\] (one page is fine, though there is no limit) that includes a grade on your performance to date (out of the number of points given here).
+Several times this term you will write a short self-assessment \[[^1]\] with a grade for your performance so far. This first one is a pre-assessment. It asks for thoughts only. No grade is needed yet. The [Self-Assessment](./SelfAssessment) you complete later shows where this is heading.
 
-## Pre-Assessment
+## What to Do
 
-At the pre-assessment stage, you should consider and discuss the ways in which you feel most comfortable contributing to the class, and the ways in which you would like to develop new skills in collaborating with your peers.  For example, you may feel comfortable providing written feedback on message boards or on our chat forum, or answering questions in class, but less comfortable contributing directly to classroom discussions.  You should identify at least two areas in which you plan to emphasize your contributions to the classroom environment through participation, and one area that you plan to develop with me.  I'd like to know your thoughts about this so that I can better emphasize your strengths in classroom activities while also providing opportunities for you to grow outside of your comfort zone.  No self-assigned grade or assessment is required at the pre-assessment step.
+Write one page. There is no length limit. Use three headings and answer each one. Use the starters if they help.
 
-Please refer to the [Self-Assessment](./SelfAssessment) that you will complete later to get a better idea of the reflections you'll be doing.
+1. **How I like to contribute.** Name the ways you are comfortable taking part, such as written feedback on message boards or chat, answering questions in class, or working in a small group. Give an example of each. Starter: "I am most comfortable ... because ..."
+2. **Two areas I will emphasize.** Pick at least two ways you will contribute to the class, and say what you will do in each. Starter: "I will emphasize ... by ..."
+3. **One area to develop with you.** Pick one place where you want to grow, such as speaking in whole-class discussion. Say how you will work on it and what help you want. Starter: "I want to grow in ... I will try ... It would help if you ..."
+
+Be specific and honest. I use this to build on your strengths and to give you chances to grow outside your comfort zone.
 
 ## What to Turn In
 
 Submit one document in Canvas, as a PDF or Word file.
 
 1. Your name and the date at the top.
-2. Clear headings for the ways you are comfortable contributing, the areas you want to emphasize, and the area you want to develop.
-3. No grade is needed at this stage.
+2. Three headings, one for each part above.
 
-Leave out other files.
+Name the file so it says whose work it is and which assignment, and use the same convention for every file you hand in this course.
 
-Name your files clearly and use the same convention throughout.
+## How It Is Graded
+
+The rubric above lists every requirement. Specific examples and a real plan for each area count most.
+
+## Self-Check
+
+- Each of the three headings has an answer.
+- I gave an example of how I like to contribute.
+- I named at least two areas to emphasize, and what I will do in each.
+- I named one area to develop, and what help I want.
 
 [^1]: This evaluation is adapted heavily from materials provided courtesy of Dr. Abby Kluchin
