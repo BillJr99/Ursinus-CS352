@@ -21,7 +21,7 @@ AI is part of every K-12 student's day, from recommendations to voice assistants
 
 <details><summary>Speaker notes</summary>
 
-This page is transparent in the TILT sense we saw with rubrics and contract grading: the purpose is to prepare you to design an AI lesson, the task is the activities today, and the criteria are the three goals above.
+This page is transparent in the TILT sense we saw with [rubrics and contract grading](liascript-rubriccontract.md): the purpose is to prepare you to design an AI lesson, the task is the activities today, and the criteria are the three goals above. Ask: where do you see each of the three on this slide?
 
 </details>
 
@@ -50,6 +50,7 @@ The [AI4K12 initiative](https://ai4k12.org/) (AAAI and CSTA) gives national guid
 <div align="center">
 <iframe title="AI4K12 Five Big Ideas in AI poster (PDF)" src="https://ai4k12.org/wp-content/uploads/AI4K12_Five_Big_Ideas_Poster_v2.pdf" width="100%" height="500px"></iframe>
 <br>
+<a href="https://ai4k12.org/wp-content/uploads/AI4K12_Five_Big_Ideas_Poster_v2.pdf">Open the poster as a PDF</a><br>
 The AI4K12 initiative organizes all of K-12 AI education around Five Big Ideas: (1) Perception, (2) Representation and Reasoning, (3) Learning, (4) Natural Interaction, and (5) Societal Impact.
 </div>
 
@@ -68,7 +69,7 @@ The AI4K12 initiative organizes all of K-12 AI education around Five Big Ideas: 
 
 <details><summary>Speaker notes</summary>
 
-Use this at unit-planning time, where Understanding by Design puts Stage 1. The Big Ideas are your established goals, and the chart tells you what is developmentally reasonable. Before writing a lesson, print your band's chart, highlight the one or two cells you will teach, and write essential questions from them.
+Connect this to Understanding by Design Stage 1: ask which part of the framework the Big Ideas play. Listen for "established goals." Follow up: what would you highlight on the chart before writing a lesson?
 
 </details>
 
@@ -84,7 +85,7 @@ Use this at unit-planning time, where Understanding by Design puts Stage 1. The 
 
 <details><summary>Speaker notes</summary>
 
-I want a position on the ethics question, not a summary. Weaving it through every lesson versus a standalone lesson is a real design choice, and both have costs.
+Ask for a position on the ethics question, not a summary. Follow up: what does each choice cost?
 
 </details>
 
@@ -105,7 +106,7 @@ Train your own model - no programming experience required! Follow this flow with
 
 <details><summary>Speaker notes</summary>
 
-In class, run this as a whole-class activity first, then let pairs build a Scratch character that responds to the classifier, such as a pet that smiles at compliments. That walks students through Big Ideas 3 and 4 in one lesson.
+Run this as a whole-class activity first (about 15 minutes). Ask teams which Big Ideas they touched. If time allows, ask what a pair could build in Scratch with the trained model.
 
 </details>
 
@@ -117,12 +118,13 @@ In class, run this as a whole-class activity first, then let pairs build a Scrat
 - How do the size and diversity of your training data affect the model? How would you help a 5th grader discover this without telling them?
 - This activity follows a discovery arc much like POGIL: explore a model, answer guided questions, construct the concept. Which POGIL roles would you assign, and what would each do?
 - What data privacy considerations should a teacher address before students supply training examples in class?
+- How is teaching a machine learning lesson different from teaching a traditional programming lesson? What misconceptions might students bring to each?
 
 **Do:** Assign the four POGIL roles to the four steps on the last slide.
 
 <details><summary>Speaker notes</summary>
 
-How is teaching a machine learning lesson different from teaching a traditional programming lesson? What misconceptions might students bring to each? Hold that question here, because the model that fails confidently is exactly where those misconceptions show up.
+Listen for misconceptions teams name. Follow up: where did your confidently wrong model make one visible?
 
 </details>
 
@@ -134,11 +136,13 @@ It is an on-ramp to Big Idea 2 (Representation) before machine learning. Student
 
 **Discuss:** If a lossy image still looks fine to you, could an AI trained on compressed images make mistakes a human would not notice?
 
+**Discuss:** Which of the Five Big Ideas could you teach without a computer at all?
+
 **Do:** Sketch an unplugged activity for one of the Five Big Ideas, with no computer.
 
 <details><summary>Speaker notes</summary>
 
-Which of the Five Big Ideas could you teach without a computer at all? That is the question to answer here. The compression question bridges representation to model behavior and bias, which sets up the societal impact conversation.
+Allow about 5 minutes for sketches. Ask a few teams to share. Follow up: what changes if the same activity runs with a computer?
 
 </details>
 
@@ -157,7 +161,7 @@ Review each with the lens from earlier this semester: goals against Bloom, scaff
 
 <details><summary>Speaker notes</summary>
 
-Use the ISTE projects when you want a fully worked project. Borrow the MIT "ethical matrix" (stakeholders against values) as a 15-minute closer for any AI lesson. Use the slide deck as the "multiple means of representation" part of a first lesson, paired with a hands-on activity so it is not lecture alone. The literacy materials pair well with a text classifier: how does word choice change the model?
+Ask each team which resource they picked and why. Prompts: which fits a fully worked project? Which suits a short ethics closer (the MIT ethical matrix compares stakeholders against values)? Which gives a first lesson multiple means of representation? How could the literacy materials pair with a text classifier?
 
 </details>
 
@@ -171,7 +175,7 @@ Teacher preparation must now cover three things: teaching AI content, using AI t
 
 <details><summary>Speaker notes</summary>
 
-I do want to hear the suggestions. This course is a candidate for changes too.
+Collect the suggestions. This course is a candidate for changes too.
 
 </details>
 
