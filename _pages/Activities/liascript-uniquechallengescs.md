@@ -34,7 +34,7 @@ Differentiated instruction tailors pace, materials and assessment to individual 
 
 <details><summary>Speaker notes</summary>
 
-A wrong answer in an essay can still earn partial credit. A missing semicolon earns a wall of red text. That is why the entry point matters.
+Ask teams to compare a wrong answer in an essay with a wrong line of code. Ask what each earns, and what that means for a beginner's first attempt.
 
 </details>
 
@@ -49,7 +49,7 @@ A wrong answer in an essay can still earn partial credit. A missing semicolon ea
 
 <details><summary>Speaker notes</summary>
 
-Some ideas for the other topics. For algorithms: flowchart templates with steps filled in, or beads and tiles for sequence and repetition. For programming: drag-and-drop snippets, or pair programming where partners explain code to each other. For data structures: diagrams first, or a library shelf as an analogy.
+Give teams a few minutes per topic. Ask whether their novice entry point needs a computer at all, and what the advanced student does while the others catch up.
 
 </details>
 
@@ -63,7 +63,7 @@ At Scaffolding Level 1, students get starter code with detailed comments. Combin
 
 <details><summary>Speaker notes</summary>
 
-The goal is the same concept for everyone, with the typing taken off the plate for those who need it.
+Ask what the student is practicing at Level 1 if the syntax is already typed for them.
 
 </details>
 
@@ -75,7 +75,7 @@ Scaffolding is temporary support that lets students do what they could not do al
 
 <details><summary>Speaker notes</summary>
 
-The fading is the point. A scaffold that never comes off is a crutch.
+Ask what signal told the support to come off, and who decided.
 
 </details>
 
@@ -135,7 +135,7 @@ def quicksort(arr, low, high):
 
 <details><summary>Speaker notes</summary>
 
-Other supports for sorting: pseudocode to translate, a flow chart, one step at a time (merge two sorted lists before the full recursive sort), a worked trace on a small input, a program with bugs to fix, pairing, and code review at check-ins. Give just enough to get started.
+Ask teams what else, besides code with TODOs, could carry a first-time group through a sort. Then ask how they would take the support away over the term.
 
 </details>
 
