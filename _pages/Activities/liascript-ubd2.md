@@ -21,7 +21,7 @@ Here is a complete UbD plan for one topic. Read it as a model for your own.
 
 <details><summary>Speaker notes</summary>
 
-This is a worked example, so read it before you criticize it. Then we ask what you would change.
+Read the example before you criticize it. Then ask what you would change.
 
 </details>
 
@@ -33,7 +33,7 @@ This is a worked example, so read it before you criticize it. Then we ask what y
 
 <details><summary>Speaker notes</summary>
 
-Keep the middle school audience in mind. A plan for college students would look different.
+Ask how the plan would change for college students.
 
 </details>
 
@@ -61,7 +61,7 @@ Keep the middle school audience in mind. A plan for college students would look 
 
 <details><summary>Speaker notes</summary>
 
-Understandings are ideas that last. Skills are things students can do. Both belong in Stage 1.
+Ask a team to defend its choice of one "understanding" and one "be able to," and ask the others whether they agree.
 
 </details>
 
@@ -78,7 +78,7 @@ Understandings are ideas that last. Skills are things students can do. Both belo
 
 <details><summary>Speaker notes</summary>
 
-Check each task against Stage 1. If a task does not show a Stage 1 goal, it does not belong here.
+Ask teams to match each task to a Stage 1 goal, and say what happens to a task that matches none.
 
 </details>
 
@@ -93,10 +93,12 @@ Check each task against Stage 1. If a task does not show a Stage 1 goal, it does
 
 <details><summary>Speaker notes</summary>
 
-Trace each step back to a Stage 2 task. Then compare your own lesson against this list.
+Ask teams to trace each step back to a Stage 2 task before they design their own activities.
 
 </details>
 
 ## Reading
 
 - Understanding by Design (UbD): https://cft.vanderbilt.edu/guides-sub-pages/understanding-by-design/
+
+Back: [Understanding by Design](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS352/gh-pages/_pages/Activities/liascript-ubd.md).
