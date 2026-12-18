@@ -8,6 +8,7 @@ info:
   coursenum: CS352
   points: 100
   submission: "Submit a ZIP file of the materials specified on this page."
+  purpose: "Plan backward from what you want your audience to learn, then use that plan to revise your lightning talk and explain what changed."
   goals:
     - Understand the principles of Understanding by Design (UbD) and Backward Design
     - Apply UbD principles to the design of a lightning talk
@@ -23,117 +24,117 @@ info:
     - "How can UbD principles be applied to the design of a lightning talk in computer science?"
     - "What insights did you gain from the video by Grant Wiggins, and how do they apply to computer science education?"
   first_draft:
-    description: A short first draft, scored 1 to 3 in each category. Submit it by its due date and use the feedback in your final draft.
+    description: A short first draft, scored 1 to 3 in each row. Submit it by its due date and use the feedback in your final report.
     rubric:
     - description: UbD principles named and explained
       one: No UbD principles are named, or they are described incorrectly.
       two: Some principles are named, but the explanation is thin.
       three: The key principles of UbD and Backward Design are named and explained accurately.
     - description: Application to the lightning talk
-      one: The principles are not tied to your lightning talk.
+      one: The principles are not tied to your talk.
       two: Some principles are tied to the talk, but the end goal is vague.
-      three: The draft applies the principles to your talk and states an end goal.
+      three: The principles are applied to your talk, and an end goal is stated.
     - description: Video reflection started
       one: No reflection on the Wiggins video.
-      two: A summary of the video with little link to your own experience.
-      three: A reflection on the video that links it to your own learning or teaching ideals.
+      two: A summary of the video, with little link to your own experience.
+      three: A reflection that links the video to your own learning or teaching ideals.
     - description: Submitted on time
-      one: Submitted after the due date, with a penalty applied.
-      two: Submitted by the due date but in several pieces or a second try.
+      one: Submitted after the due date, so a penalty applies.
+      two: Submitted by the due date, but in pieces or on a second try.
       three: Submitted once, by the due date and time.
     - description: Documentation and sources
-      one: 'Sources are missing, or named with no way to find them. The draft needs: a title with your name and the date, and a citation for each source you used.'
-      two: 'Some sources are cited in one consistent style, but at least one is incomplete or missing. The draft needs: a title with your name and the date, and a citation for each source you used.'
-      three: 'Every source is cited in one consistent style, and the draft has: a title with your name and the date, and a citation for each source you used.'
+      one: 'Sources are missing or cannot be found. Needed: a title with your name and the date, and a citation for each source.'
+      two: 'Some sources are cited in one style, but at least one is incomplete. Needed: a title with your name and the date, and a citation for each source.'
+      three: 'Every source is cited in one style, with a title (your name and the date).'
     - description: Files, organization and naming
-      one: 'A file is missing or will not open, the parts are out of order, or the file names follow no consistent convention.'
-      two: 'All files open and the parts are in a workable order, with one lapse in layout or in the file names.'
-      three: 'One file (or the files requested) with names that follow the assignment or one consistent convention, no extra or old copies, and headings in a logical order.'
+      one: 'A file is missing or will not open, the parts are out of order, or the file names follow no convention.'
+      two: 'Files open and the parts are in a workable order, with one lapse in layout or names.'
+      three: 'The requested files, named by the assignment or one consistent convention, with no extra copies and headings in a logical order.'
   rubric:
   - weight: 10
     description: Key UbD principles enumerated
     preemerging: The principles of UbD and Backward Design are not listed.
-    beginning: One or two principles are named, with no explanation, or one is described incorrectly.
-    progressing: The three stages of Backward Design and the main principles are named and described, but not tied to the sources.
-    proficient: The key principles of UbD and Backward Design are listed and explained accurately, with a source such as the Vanderbilt guide cited for them.
+    beginning: One or two principles are named with no explanation, or one is described incorrectly.
+    progressing: The three stages of Backward Design and the main principles are described, but not tied to a source.
+    proficient: The key principles are listed and explained accurately, with a source such as the Vanderbilt guide cited.
   - weight: 12
     description: Application of UbD principles to the lightning talk
-    preemerging: The principles are not applied to the lightning talk.
-    beginning: 'You try to apply some principles, but the ideas do not match the framework.'
-    progressing: At least some principles are applied to the lightning talk, with a clear alignment to the end goal and some evidence of competency.
-    proficient: Principles are applied throughout the lightning talk, with a clear alignment to the end goal and evidence of competency at each step.
+    preemerging: The principles are not applied to the talk.
+    beginning: You apply some principles, but the ideas do not match the framework.
+    progressing: Some principles are applied to the talk, aligned with the end goal, with some evidence of competency.
+    proficient: Principles are applied throughout the talk, aligned with the end goal, with evidence of competency at each step.
   - weight: 8
     description: Explicit end goal and evidence of competency
-    preemerging: 'The report states no end goal for the talk and adds none.'
-    beginning: An end goal is stated but the take-home problem is not connected to it.
-    progressing: 'You write an end goal and connect the take-home problem to evidence of competency, but the link is loosely argued.'
-    proficient: The report states the end goal (or goals) explicitly and shows how the take-home problem gives evidence of competency toward it.
+    preemerging: The report states no end goal and adds none.
+    beginning: An end goal is stated, but the take-home problem is not connected to it.
+    progressing: You connect the take-home problem to evidence of competency, but the link is loosely argued.
+    proficient: The report states the end goal (or goals) and shows how the take-home problem gives evidence of competency toward it.
   - weight: 9
     description: Reflection on the Wiggins video
-    preemerging: Little or no reflection on the Grant Wiggins video (Part 1 and Part 2).
-    beginning: A basic summary of the video, with no link to your own learning experience.
-    progressing: A reflection that connects the video to your own learning experience or teaching ideals, with some gaps in depth.
-    proficient: 'A reflection that names specific ideas from the video, ties them to a teacher you remember (or would have wanted), and states what they mean for computer science education.'
+    preemerging: Little or no reflection on the Wiggins video (Part 1 and Part 2).
+    beginning: A basic summary of the video, with no link to your own learning.
+    progressing: A reflection that connects the video to your own learning or teaching ideals, with some gaps in depth.
+    proficient: 'A reflection that names specific ideas from the video, ties them to a teacher you remember (or would have wanted), and says what they mean for computer science education.'
   - weight: 10
     description: Revision of the lightning talk and description of the change
     preemerging: No revision of the talk, and the report does not describe one.
-    beginning: A small revision with little explanation of how structure or content changed.
+    beginning: A small revision, with little explanation of what changed.
     progressing: The revised talk is described, with the main changes in structure and content and some reasons.
-    proficient: The revised lightning talk materials are included, and the report explains how your perspective on presentation changed and how the structure and content differ, and why.
+    proficient: The revised talk materials are included, and the report explains how your view of presenting changed, how structure and content differ, and why.
   - weight: 9
     description: Quality of writing and report structure
-    preemerging: Disorganized and hard to follow, with many grammar errors; the discussion and reflections are not combined into one report.
+    preemerging: Disorganized and hard to follow, with many grammar errors. Discussion and reflections are not combined into one report.
     beginning: Somewhat organized, with grammar errors that slow the reader.
     progressing: Well organized and mostly clear, with a few grammar or consistency errors.
-    proficient: Clear, well organized, and free of grammar errors, with the discussion and reflections combined into one report.
+    proficient: Clear, well organized and free of grammar errors, with discussion and reflections combined into one report.
   - weight: 9
     description: Sources cited
     preemerging: No sources are cited, including the Wiggins video and the UbD guide.
-    beginning: Sources are named but without enough detail to find them.
-    progressing: Sources are cited in one style with one or two incomplete entries.
-    proficient: The Wiggins video and the UbD guide, plus any other source, are cited in one consistent style.
+    beginning: Sources are named without enough detail to find them.
+    progressing: Sources are cited in one style, with one or two incomplete entries.
+    proficient: The Wiggins video, the UbD guide and any other source are cited in one consistent style.
   - weight: 4
     description: Submitted on time
-    preemerging: Submitted 6 to 10 days late, or only part of the work was in by then. Canvas closes the item 10 days after the due date (or on the last class day), and nothing is accepted in finals week.
-    beginning: Submitted 2 to 5 days late, so a 20 to 50 percent late penalty applies (10 percent per day).
-    progressing: Submitted 1 day late, so a 10 percent late penalty applies.
+    preemerging: Submitted 6 to 10 days late, or only part was in by then. Canvas closes the item 10 days after the due date (or on the last class day), and nothing is accepted in finals week.
+    beginning: Submitted 2 to 5 days late, so a 20 to 50 percent penalty applies (10 percent per day).
+    progressing: Submitted 1 day late, so a 10 percent penalty applies.
     proficient: Everything was submitted by the due date and time.
   - weight: 3
     description: Submission logistics
-    preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
-    beginning: 'Several problems: the work came in pieces or in more than one submission, the file type is not the one requested, or links need a permission change before they open.'
-    progressing: In the right place and format with one small problem, such as one link that needs a permission change or one extra submission to fix a mistake.
-    proficient: Submitted once, in the place and method this page asks for (Canvas, as one ZIP file of the materials this page lists). Every file opens and every link works.
+    preemerging: Not submitted where this page says (for example only emailed), or the file will not open.
+    beginning: 'Several problems: pieces or repeat submissions, a file type other than ZIP, or links that need a permission change.'
+    progressing: In the right place and format with one small problem, such as one link that needs a permission change.
+    proficient: Submitted once in Canvas as one ZIP file. Every file opens and every link works.
   - weight: 4
-    description: Documentation
+    description: Documented
     preemerging: 'Most of these are missing: a title with your name and date, the written report, a citation list in one style, and a short note on how to open each file in the ZIP.'
-    beginning: 'Two or three of these are missing or incomplete: a title with your name and date, the written report, a citation list in one style, and a short note on how to open each file in the ZIP.'
-    progressing: 'One of these is missing or unclear: a title with your name and date, the written report, a citation list in one style, and a short note on how to open each file in the ZIP.'
-    proficient: 'All of these are present, so a reader can follow your work without asking you anything: a title with your name and date, the written report, a citation list in one style, and a short note on how to open each file in the ZIP.'
+    beginning: 'Two or three of these are missing or incomplete: title, report, citation list, note on opening the files.'
+    progressing: 'One of these is missing or unclear: title, report, citation list, note on opening the files.'
+    proficient: 'All are present, so a reader can follow your work without asking you anything: title with your name and date, report, citation list in one style, note on opening each file.'
   - weight: 3
     description: All required files included
-    preemerging: 'Most required items are missing, and at most one is present: the written report and the revised lightning talk materials.'
-    beginning: 'One main item is missing, empty or a placeholder. Required items: the written report and the revised lightning talk materials.'
-    progressing: 'All main items are present, but one minor item is missing, such as a supplemental file or a reference list. Required items: the written report and the revised lightning talk materials.'
-    proficient: 'Every required item is present and opens: the written report and the revised lightning talk materials.'
+    preemerging: Most required items are missing. At most one is present.
+    beginning: The report or the talk materials are missing, empty or a placeholder.
+    progressing: Both main items are present, but a minor piece is missing, such as the note on opening the files.
+    proficient: The written report and the revised talk materials are present and open.
   - weight: 3
     description: Nothing extraneous
-    preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong (an old version of the lightning talk, a duplicate of the report, notes, video downloads, or system files such as .DS_Store).'
-    beginning: 'Several extra files, or an old draft submitted next to the final version.'
-    progressing: 'One extra file or leftover, such as a duplicate copy or a temporary file.'
-    proficient: 'Only the required work is submitted. None of these appear: an old version of the lightning talk, a duplicate of the report, notes, video downloads, or system files such as .DS_Store.'
+    preemerging: 'Mostly clutter: many unrelated, duplicate or old files, or private information that does not belong.'
+    beginning: Several extra files, or an old draft submitted next to the final version.
+    progressing: One extra file or leftover, such as a duplicate or a temporary file.
+    proficient: 'Only the required work is submitted. No old talk version, duplicate report, notes, video downloads or system files such as .DS_Store.'
   - weight: 3
-    description: Organization
-    preemerging: 'No clear order, so the reader cannot tell where one part ends and the next begins.'
-    beginning: 'Some structure, but parts are out of order or formatted inconsistently.'
-    progressing: 'Clearly organized, with a few lapses in order or formatting.'
-    proficient: 'Easy to navigate, in a logical order, with consistent formatting: report sections in a logical order (UbD principles, application, video reflection, revision), the report and the talk materials in clearly labeled places in the ZIP.'
+    description: Well organized
+    preemerging: No clear order, so the reader cannot tell where one part ends and the next begins.
+    beginning: Some structure, but parts are out of order or formatted inconsistently.
+    progressing: Clearly organized, with a few lapses in order or formatting.
+    proficient: 'Easy to navigate, with consistent formatting: report sections in order (UbD principles, application, video reflection, revision), and the report and talk materials in clearly labeled places in the ZIP.'
   - weight: 3
-    description: Naming
-    preemerging: Names do not identify the work or its author, or ignore the names this assignment specifies.
-    beginning: Names are vague or inconsistent (for example final2 or untitled), or only some follow the names this assignment specifies.
-    progressing: Names are mostly clear and follow the assignment, with one or two lapses in the convention.
-    proficient: Files follow the names this assignment specifies, or else a reasonable naming convention of your choosing, applied consistently. No particular convention is required.
+    description: Properly named
+    preemerging: Names do not identify the work or its author.
+    beginning: Names are vague or inconsistent (for example final2 or untitled).
+    progressing: Names are mostly clear and consistent, with one or two lapses.
+    proficient: Each name says whose work it is and which assignment, in the same convention as your other files for this course.
   - weight: 10
     description: Use of first-draft feedback
     preemerging: No sign that the first-draft feedback was read, and the revision does not mention it.
@@ -146,35 +147,40 @@ tags:
 
 ---
 
-In this written report assignment, you will discuss in detail how to apply the principles of Understanding by Design (UbD), and in particular, Backward Design, to the lightning talk you gave previously. You will also reflect on the video by Grant Wiggins: [Part 1](https://www.youtube.com/watch?v=4isSHf3SBuQ) and [Part 2](https://www.youtube.com/watch?v=vgNODvvsgxM).
+## What to Do
 
-Begin by watching the video by Grant Wiggins on the Understanding by Design guide page.  Reflect on his commentary on education in general.  A few items he raises that catch my attention are:
+Backward design starts from where you want learners to end up. Here you apply it to the lightning talk you already gave, then give a revised talk and write a report on what changed.
 
-- "It's your job to know where you want to end up."
-- The need to teach critical and creative thinking over compliance
-- Teaching as "value added:" Not relying on enrolling "smart students" as a measure of graduating successful ones
-
-You do not need to comment on these per se, but you should reflect upon his guidance for teachers in the context of your own learning experiences.  Can you recall a time when a teacher (grade school or higher education) applied the ideals for which Wiggins advocates?  If not, recall a time when you feel your learning would have been enhanced by them, and how.  
-
-With these ideas in mind, reflect upon your lightning talk(s).  Revise them according to these principles of Understanding by Design: that is, with an eye toward the end goal.  How does your talk differ given that your content is driven entirely by progress toward your goals for your learners (and your audience)?  
-
-You will give your revised lightning talk, but in this report, you will describe how your perspective on presentiation has changed, and how the structure and content of your lightning talk has changed.  In particular, if your lightning talk didn't have an end goal, you should explicitly craft one (or more).  In addition, if you did not have ways of connecting the "take-home problem" to evidence of competency toward that goal, you should make this explicit as well.
-
-## Instructions
-- **Watch the Video**: Watch the video by Grant Wiggins on the Understanding by Design guide page.
-- **Review Your Lightning Talk**: Review the lightning talk you gave previously.
-- **Apply UbD Principles**: Discuss how you can apply the principles of UbD and Backward Design to enhance your lightning talk.
-- **Reflect on the Video**: Reflect on the insights and implications of the video by Grant Wiggins for computer science education.
-- **Write the Report**: Compile your discussion and reflections into a comprehensive written report.  In addition, revise and submit your lightning talk materials.
+1. Watch Grant Wiggins, [Part 1](https://www.youtube.com/watch?v=4isSHf3SBuQ) and [Part 2](https://www.youtube.com/watch?v=vgNODvvsgxM). Three lines to listen for:
+   - "It's your job to know where you want to end up."
+   - Teach critical and creative thinking over compliance.
+   - Teaching is "value added." Enrolling "smart students" is not a measure of success.
+2. Read the [Vanderbilt UbD guide](https://web.archive.org/web/20240404231525/https://cft.vanderbilt.edu/guides-sub-pages/understanding-by-design/). List the key principles of UbD and Backward Design in your own words.
+3. Reflect on the video. Can you remember a teacher who did what Wiggins asks for? If not, when would it have helped your learning, and how?
+4. Review your lightning talk. Write its end goal. If it had none, write one or more now. Say how the take-home problem shows evidence of competency toward that goal. If it did not, say how it could.
+5. Revise the talk so that every part moves learners toward the end goal. How does your talk differ when your goals for your audience drive all of the content?
+6. Write one report with these parts: UbD principles, how you applied them, your video reflection, and how your view of presenting and the talk's structure and content changed.
+7. Submit a short first draft by its due date. Then revise with the feedback and add a short note on what you changed.
 
 ## What to Turn In
 
-Submit one ZIP file in Canvas. The first draft and the final version go to the same Canvas assignment on their own due dates.
+Submit one ZIP file in Canvas. The first draft and the final version go to the same Canvas assignment, each on its own due date.
 
-1. The written report as a PDF, with a title, your name and the date, and your citations in one style.
-2. Your revised lightning talk materials, such as the slides and your outline.
-3. A short note (a `README.txt` or a paragraph in the report) that says how to open each file in the ZIP.
+1. The written report as a PDF, with a title, your name, the date, and citations in one style.
+2. Your revised lightning talk materials, such as slides and an outline.
+3. A short note, in the ZIP or at the end of the report, saying how to open each file.
+4. With the final version, a short note on how you used the first-draft feedback.
 
-Leave out earlier drafts, temporary files and system files.
+Leave out earlier drafts, temporary files and system files. Name each file so it says whose work it is and which assignment, and use the same convention for every file you hand in this course.
 
-Name your files clearly and use the same convention throughout.
+## How It Is Graded
+
+The rubric above lists every requirement. The application to your talk, the revision and the use of feedback count most. The first draft has its own short rubric.
+
+## Self-Check
+
+- The report names the key UbD principles and cites a source.
+- My talk has a stated end goal and a take-home problem tied to it.
+- I tied the Wiggins video to my own experience.
+- The revised talk and the report are both in the ZIP.
+- I said what changed after the first-draft feedback.
