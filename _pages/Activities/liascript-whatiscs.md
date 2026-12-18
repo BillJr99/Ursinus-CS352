@@ -94,7 +94,7 @@ The examples use Python, but any language works. Push teams past "write a progra
 
 <details><summary>Speaker notes</summary>
 
-Global Impact is the one most often skipped in a programming course. Ask how you would keep it from being a lecture.
+Ask which of the three is hardest to fit into a programming course, and how a team would keep it from becoming a lecture.
 
 </details>
 
@@ -131,7 +131,7 @@ CS education prepares students for a changing technological world. Guzdial and E
 
 <details><summary>Speaker notes</summary>
 
-There is no right answer. Ask each team to back their choice with one student they can picture.
+Ask each team to back its choice with one student it can picture.
 
 </details>
 
