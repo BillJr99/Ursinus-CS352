@@ -19,6 +19,7 @@ info:
   contract:
     a: 
     - "Each item required for a grade of B is included"
+    - "You present your part of the project in person."
     - "The project is disseminated on a public forum such as a website, GitHub, article, paper submission, podcast, or other appropriate medium"
     - "The group consists of at least 2 and no more than 3 members"
     - "The project submitted was substantially consistent with the project proposed to and approved by the Professor"
@@ -67,7 +68,7 @@ info:
     progressing: Some evidence of testing, with limited cases.
     proficient: Evidence of testing, with results (a demonstration, data or screenshots), and design choices explained.
   - weight: 10
-    description: Presentation teaches the design and implementation
+    description: "Presentation teaches the design and implementation. If you present virtually, your overall project grade cannot exceed a B. If you do not present, it cannot exceed a C."
     preemerging: No presentation.
     beginning: A presentation that shows the project without teaching how it was made.
     progressing: A presentation that teaches how it was made, with a part that is unclear to learners.
