@@ -59,7 +59,7 @@ Watch for teams that give the same student the same role. Ask: what would you le
 
 ## The Model: Pixel Pandemonium
 
-Refer to the class activity [Pixel Pandemonium](https://www.billmongan.com/Ursinus-CS173/DrawingCanvas), developed by Jeffrey L. Popyack and William M. Mongan. Take your roles and use the role cards below. Discuss and answer the questions on the next slide, and prepare to share them with the class.
+Refer to the class activity [Pixel Pandemonium](https://www.billmongan.com/Ursinus-CS170/DrawingCanvas), developed by Jeffrey L. Popyack and William M. Mongan. Take your roles and use the role cards below. Discuss and answer the questions on the next slide, and prepare to share them with the class.
 
 <iframe src="https://web.archive.org/web/20240813015155/https://www.pogil.org/uploads/attachments/cj54ar2v7005flbx4u5cngrsm-pogillaminatedrolecards-final.pdf" width="100%" height="500px"></iframe>
 

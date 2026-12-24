@@ -27,7 +27,7 @@ We start by doing computer science, then name what we did. Sources for today: th
 
 ## Warm-Up: Pixel Pandemonium
 
-Visit [Pixel Pandemonium](https://www.billmongan.com/Ursinus-CS173/DrawingCanvas) and follow the instructions to create an image.
+Visit [Pixel Pandemonium](https://www.billmongan.com/Ursinus-CS170/DrawingCanvas) and follow the instructions to create an image.
 
 **Discuss:**
 
