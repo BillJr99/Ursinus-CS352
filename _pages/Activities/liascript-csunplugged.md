@@ -87,8 +87,8 @@ Think about the room and the students. A strategy that works with twelve student
 | Routing and deadlock | Model a network with string and wooden blocks |
 | Error detection | Send messages across the room and add parity bits |
 | Image representation | Use grids of squares to explore color depth and compression |
-| Encryption | The ["Kid Crypto"](https://classic.csunplugged.org/activities/public-key-encryption/) activity in the [CS Unplugged Book](https://classic.csunplugged.org/documents/books/english/CSUnplugged_OS_2015_v3.1.pdf) |
-| Finite automata | The ["Treasure Hunt"](https://classic.csunplugged.org/documents/activities/finite-state-automata/unplugged-11-finite_state_automata-original.pdf) activity: draw a path to treasure with states and transitions |
+| Encryption | The ["Kid Crypto"](https://raw.githubusercontent.com/uccser/cs-unplugged-classic/90578e4130f6ee9e53e20d551dec7512ad48296b/static/documents/activities/public-key-encryption/unplugged-18-public_key_encryption_0.pdf) activity in the [CS Unplugged Book](https://raw.githubusercontent.com/uccser/cs-unplugged-classic/90578e4130f6ee9e53e20d551dec7512ad48296b/static/documents/books/english/CSUnplugged_OS_2015_v3.1.pdf) |
+| Finite automata | The ["Treasure Hunt"](https://raw.githubusercontent.com/uccser/cs-unplugged-classic/90578e4130f6ee9e53e20d551dec7512ad48296b/static/documents/activities/finite-state-automata/unplugged-11-finite_state_automata-original.pdf) activity: draw a path to treasure with states and transitions |
 
 **Discuss:** Which of these have you already seen in a class? Which concept would you add?
 
@@ -130,5 +130,5 @@ Keep the plan to one page. If it takes more than a page to explain, simplify it.
 
 ## Further Reading
 
-- [CS Unplugged Book](https://classic.csunplugged.org/documents/books/english/CSUnplugged_OS_2015_v3.1.pdf)
+- [CS Unplugged Book](https://raw.githubusercontent.com/uccser/cs-unplugged-classic/90578e4130f6ee9e53e20d551dec7512ad48296b/static/documents/books/english/CSUnplugged_OS_2015_v3.1.pdf)
 - [CS Unplugged Activities from NCWIT](https://ncwit.org/resource/unplugged/)
