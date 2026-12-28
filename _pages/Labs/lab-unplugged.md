@@ -14,7 +14,7 @@ info:
     - Design a lesson plan incorporating CS Unplugged activities
     - Reflect on the importance of hands-on, kinesthetic learning in computer science education
   readings:
-    - rlink: "https://www.csunplugged.org/en/"
+    - rlink: "https://raw.githubusercontent.com/uccser/cs-unplugged-classic/90578e4130f6ee9e53e20d551dec7512ad48296b/static/documents/books/english/CSUnplugged_OS_2015_v3.1.pdf"
       rtitle: "Computer Science Unplugged"
     - rlink: "https://code.org/curriculum/unplugged"
       rtitle: "CS Fundamentals Unplugged"
@@ -125,7 +125,7 @@ tags:
 
 ---
 
-You will design a 10 to 15 minute unplugged activity that teaches one computing concept through movement and hands-on work. Use the lesson you have been developing this semester if you can. [CS Unplugged](https://csunplugged.org/en/) is a good source of ideas.
+You will design a 10 to 15 minute unplugged activity that teaches one computing concept through movement and hands-on work. Use the lesson you have been developing this semester if you can. [CS Unplugged](https://raw.githubusercontent.com/uccser/cs-unplugged-classic/90578e4130f6ee9e53e20d551dec7512ad48296b/static/documents/books/english/CSUnplugged_OS_2015_v3.1.pdf) is a good source of ideas.
 
 ## What to Do
 
