@@ -12,7 +12,7 @@ title: "CS352"
 description: "Computer Science Pedagogy"
 
 url                      : https://BillJr99.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-baseurl                  : "/Ursinus-CS352-Fall2025" # the subpath of your site, e.g. "/blog"
+baseurl                  : "/Ursinus-CS352" # the subpath of your site, e.g. "/blog"
 
 # Reading Files
 include:
