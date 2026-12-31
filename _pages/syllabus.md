@@ -113,6 +113,12 @@ textbooks:
   link: false
   isrequired: true 
   freelyavailable: false
+- title: "Guide to Teaching Computer Science: An Activity-Based Approach"
+  authors: "O. Hazzan, N. Ragonis, T. Lapidot"
+  edition: "3rd Edition (2020)"
+  link: "https://doi.org/10.1007/978-3-030-39360-1"
+  isrequired: false
+  freelyavailable: false
 
 objectives:
 - objective: "To develop lessons in computing that engage learners according to pedagogical best practices"
