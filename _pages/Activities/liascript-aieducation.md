@@ -130,7 +130,7 @@ Listen for misconceptions teams name. Follow up: where did your confidently wron
 
 ## Unplugged: Image Compression
 
-This [folder of image compression materials](https://drive.google.com/drive/folders/1KhJsf9mWc-33scob4hzFV_9pUQ7EW2G-) supports a hands-on activity. Students encode, compress and rebuild an image by hand. See also our [Pixel Pandemonium POGIL activity](POGIL).
+This [folder of image compression materials](https://drive.google.com/drive/folders/1KhJsf9mWc-33scob4hzFV_9pUQ7EW2G-) supports a hands-on activity. Students encode, compress and rebuild an image by hand. See also our [Pixel Pandemonium POGIL activity](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS352/gh-pages/_pages/Activities/liascript-pogil.md).
 
 It is an on-ramp to Big Idea 2 (Representation) before machine learning. Students cannot reason about what a model "sees" until they know an image is numbers, and that representations can lose information.
 

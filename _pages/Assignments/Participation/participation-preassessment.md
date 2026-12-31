@@ -5,6 +5,9 @@ title: "CS352: Computer Science Pedagogy - Participation Pre Assessment"
 
 
 info:
+  goals:
+    - Identify a way you already contribute to discussions.
+    - Choose one participation skill to practice this semester.
   coursenum: CS352
   points: 10
   submission: "Submit a document that discusses the items specified on this page."
