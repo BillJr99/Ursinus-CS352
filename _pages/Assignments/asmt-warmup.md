@@ -5,6 +5,9 @@ title: "CS352: Computer Science Pedagogy - Warmup"
 
 
 info:
+  goals:
+    - Find the resources you need for the first week.
+    - Use the syllabus to explain when work is due and how late work affects your grade.
   coursenum: CS352
   officehourspoll: "https://www.when2meet.com/?31831358-PMSVe"
   class_notebook: "https://ursinuscollege365-my.sharepoint.com/personal/wmongan_ursinus_edu/Documents/Class%20Notebooks/CS352%20Fall%202025"

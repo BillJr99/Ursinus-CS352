@@ -5,6 +5,9 @@ title: "CS352: Computer Science Pedagogy - Participation Self Assessment"
 
 
 info:
+  goals:
+    - Support your assessment with specific examples from class.
+    - Identify a change you could make in a future discussion.
   coursenum: CS352
   points: 10
   submission: "Submit a document that discusses the items specified on this page."
