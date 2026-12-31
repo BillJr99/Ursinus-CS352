@@ -1,7 +1,7 @@
 {
  "course": "cs352",
  "site": "https://billjr99.github.io/Ursinus-CS352",
- "built": "2026-12-31 15:45",
+ "built": "2026-12-31 16:39",
  "examples": [
   {
    "id": "cs352-activity-csunitdesign-1",
@@ -9,7 +9,7 @@
    "lang": "python",
    "page": "_pages/Activities/liascript-csunitdesign.md",
    "line": 189,
-   "page_url": "https://billjr99.github.io/Ursinus-CS352/Activities/liascript-csunitdesign",
+   "page_url": "https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS352/gh-pages/_pages/Activities/liascript-csunitdesign.md",
    "error": null,
    "steps": 14,
    "modes": [
