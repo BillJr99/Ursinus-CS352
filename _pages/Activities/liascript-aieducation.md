@@ -21,7 +21,7 @@ AI is part of every K-12 student's day, from recommendations to voice assistants
 
 <details><summary>Speaker notes</summary>
 
-This page is transparent in the TILT sense we saw with [rubrics and contract grading](liascript-rubriccontract.md): the purpose is to prepare you to design an AI lesson, the task is the activities today, and the criteria are the three goals above. Ask: where do you see each of the three on this slide?
+This page is transparent in the TILT sense we saw with [rubrics and contract grading](https://www.billmongan.com/LiaScript/?https://raw.githubusercontent.com/BillJr99/Ursinus-CS352/gh-pages/_pages/Activities/liascript-rubriccontract.md): the purpose is to prepare you to design an AI lesson, the task is the activities today, and the criteria are the three goals above. Ask: where do you see each of the three on this slide?
 
 </details>
 
