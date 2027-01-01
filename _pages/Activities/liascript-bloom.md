@@ -116,6 +116,8 @@ Ask teams to defend one position on mixing levels. Listen for reasons that name 
 | State | Compare | Construct | Break down | Evaluate | Compose |
 | | | | | Validate | Synthesize |
 
+**Arguable: depends on the task.** `Compare` appears under both Understand and Analyze, and `Construct` under both Apply and Create; either level can be right, so read the task before you place them.
+
 **Discuss:** Why might learning goals that say students will "understand" be less effective than these verbs? What are good alternatives, and why?
 
 **Do:** Do not use this table yet. Cover it, and go on to the next slide.
