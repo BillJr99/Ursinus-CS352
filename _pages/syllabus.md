@@ -588,7 +588,7 @@ schedule:
         rubricpath: "_pages/Reflections/reflection-linqpartnership.md"
     readings:
       - rtitle: "Engaging Equity Pedagogies in Computer Science Learning Environments (Madkins, Howard, and Freed)"
-        rlink: "https://pdfs.semanticscholar.org/a791/7bf4da958c3968ed95e79fdc602503eddbf6.pdf"
+        rlink: "https://www.semanticscholar.org/paper/Engaging-Equity-Pedagogies-in-Computer-Science-Madkins-Howard/ab958a9a1094936ec0ba4901840e038a97df3621"
       - rtitle: "CS Education Chapters 7 through 9"
         rlink: false
       - rtitle: "Big Book of Pedagogy - Culturally Relevant Pedagogy"
