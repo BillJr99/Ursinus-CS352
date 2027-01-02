@@ -32,6 +32,7 @@ info:
     <li>How can we bridge computing across K-12 disciplines through the lens of human-centric design thinking?</li>
     </ul>    
   welcome_message: "Welcome to CS352!"
+  issspecifictutoring: https://web.archive.org/web/20220517164212/https://ursinus.edu/offices/institute-for-student-success/tutoring-services/computer-science-group-tutoring/
   class_meets_days:
     isM: false
     isT: true
