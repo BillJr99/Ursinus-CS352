@@ -297,11 +297,6 @@ schedule:
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Labs/lab-ubdlessonplan.md"
-      - dtitle: "Written Assignment: Framing Your Lightning Talk in UbD First Draft Due"
-        dlink: "Assignments/FramingLightningUBD"
-        points: 18
-        rubricpath: "_pages/Assignments/assignment-framinglightningubd.md"
-        rubricsection: first_draft
     readings:
       - rtitle: "A Unilateral Grading Contract to Improve Learning and Teaching by Elbow and Danielewicz"
         rlink: "https://scholarworks.umass.edu/cgi/viewcontent.cgi?article=1002&context=eng_faculty_pubs"
@@ -312,6 +307,12 @@ schedule:
     title: "Unique Challenges in CS Pedagogy"
     link: "Activities/liascript-uniquechallengescs.md"
     liapage: true
+    deliverables:
+      - dtitle: "Written Assignment: Framing Your Lightning Talk in UbD First Draft Due"
+        dlink: "Assignments/FramingLightningUBD"
+        points: 18
+        rubricpath: "_pages/Assignments/assignment-framinglightningubd.md"
+        rubricsection: first_draft
     readings:
       - rtitle: "Achieving a Differentiated Computer Science Classroom: An Approach to Promote Equity"
         rlink: "https://www.techsmart.codes/achieving-a-differentiated-computer-science-classroom-an-approach-to-promote-equity/"
