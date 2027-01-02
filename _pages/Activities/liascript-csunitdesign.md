@@ -105,7 +105,7 @@ Stage 2 comes before Stage 3. We decide what counts as evidence, then we choose 
 | Code style | 10% | Indentation, naming and readability |
 | Documentation | 10% | Comments and JavaDoc state each method's purpose |
 
-Each row has three levels: Excellent (4 points), Good (2-3 points) and Needs Improvement (0-1 points).
+Each row has three levels: Excellent (3-4 points), Good (2-3 points) and Needs Improvement (0-1 points).
 
 **Discuss:** Which row would you weight more heavily for a first lesson on methods? Which would you drop?
 
