@@ -215,4 +215,3 @@ Ask for a defended answer for the first and last lesson of a real unit. Follow u
 
 - [Bloom's Taxonomy](https://cft.vanderbilt.edu/guides-sub-pages/blooms-taxonomy/)
 - [Feedback in Practice - Research for Teachers](https://web.archive.org/web/20230603081710/https://tanginstitute.andover.edu/files/Feedback-in-Practice.pdf)
-- [Feedback in Practice - Research for Teachers](https://web.archive.org/web/20230603081710/https://tanginstitute.andover.edu/files/Feedback-in-Practice.pdf)
