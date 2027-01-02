@@ -53,7 +53,7 @@ info:
     preemerging: Zero or one of the five is correct or answered.
     beginning: Two or three of the five are correct.
     progressing: Four of the five are correct.
-    proficient: 'All five are correct: the help room location, the office hours time and place, the tutoring sign-up link, the late reduction per day, and how the flexible submission policy works.'
+    proficient: 'All five are correct: the help room location, the office hours time and place, the tutoring sign-up link, the late reduction per day, and when a late assignment closes.'
   - weight: 18
     description: Syllabus Quiz completed in Canvas
     preemerging: 'You did not take the quiz, or you left it blank.'
@@ -150,7 +150,7 @@ Read [the course syllabus]({{ site.baseurl }}) first. Then include your answers 
 7.  When and where are my office hours?
 8.  What is the link to sign up for tutoring with the Institute for Student Success?
 9.  What is the grade reduction per day for late work?
-10. How does the flexible submission policy work?
+10. When does a late assignment close, and does an accommodation move that closing date?
 
 Then take the Syllabus Quiz in Canvas. It covers late work, when assignments close, the On-Time Submissions category, and finals week, so read those parts of the syllabus first. You will choose your answers in Canvas. Here are the four questions and their choices:
 
