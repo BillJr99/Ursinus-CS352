@@ -43,7 +43,7 @@ Collect the words on the board. Notice whether they describe the teacher's work 
 
 ## The Guidelines
 
-<iframe src="https://udlguidelines.cast.org/binaries/content/assets/udlguidelines/udlg-v2-2/udlg_graphicorganizer_v2-2_numbers-yes.pdf" width="100%" height="500px"></iframe>
+<iframe title="UDL Guidelines graphic organizer (PDF)" src="https://udlguidelines.cast.org/binaries/content/assets/udlguidelines/udlg-v2-2/udlg_graphicorganizer_v2-2_numbers-yes.pdf" width="100%" height="500px"></iframe>
 
 **Discuss:** In what ways do student accommodations appear within the UDL framework? Is it a good idea to offer the flexibility of accommodation to all students, regardless of accommodation status?
 
