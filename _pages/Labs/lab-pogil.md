@@ -74,11 +74,11 @@ info:
     progressing: 'A reflection of the right length that covers most prompts (why this concept, POGIL principles, the pedagogy principle and where you revised, challenges, improvements, value of collaborative inquiry).'
     proficient: 'A reflection of 300 to 500 words that covers every prompt, including where and why you revised for the pedagogy principle, with specific examples.'
   - weight: 5
-    description: 'On time'
-    preemerging: '6 to 10 days late (Canvas closes the item after day 10, and nothing is accepted in finals week).'
-    beginning: '2 to 5 days late: 10 percent off per day.'
-    progressing: '1 day late: 10 percent off.'
-    proficient: 'Submitted by the due date and time.'
+    description: 'Submitted on time'
+    preemerging: 'Not submitted before it closes, 10 days after the due date.'
+    beginning: 'Submitted two or more days late, before it closes. The 10% per day late penalty also applies.'
+    progressing: 'Submitted up to one day late. The 10% late penalty also applies.'
+    proficient: 'Submitted on or before the due date and time.'
   - weight: 4
     description: 'Submission logistics'
     preemerging: 'Not submitted where this page says, or the file will not open.'

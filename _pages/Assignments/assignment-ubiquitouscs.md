@@ -32,9 +32,9 @@ info:
       two: Only opportunities or only risks are discussed.
       three: Both are outlined, with a start on mitigation.
     - description: Submitted on time
-      one: Submitted after the due date, so a penalty applies.
-      two: Submitted by the due date, but in pieces or on a second try.
-      three: Submitted once, by the due date and time.
+      one: Submitted two or more days late, or not at all.
+      two: Submitted up to one day late.
+      three: Submitted on or before the due date and time.
     - description: Documentation and sources
       one: 'Sources are missing or cannot be found. Needed: a title with your name and the date, and a reference list that includes Pollock.'
       two: 'Some sources are cited in one style, but at least one is incomplete. Needed: a title with your name and the date, and a reference list that includes Pollock.'
@@ -80,18 +80,18 @@ info:
     beginning: A setting is named but not developed.
     progressing: One setting is developed, with some detail on what would be taught.
     proficient: One setting is expanded in depth, with concrete ways computing would be taught there and how inclusive pedagogy makes it accessible to all learners.
-  - weight: 11
+  - weight: 10
     description: References and citation format
     preemerging: References are not appropriate or are not cited in the article.
     beginning: The references are appropriate, but the citations are incomplete or in the wrong form.
     progressing: References are relevant, with few errors in one citation standard.
     proficient: References are relevant and enough to support the theme, in one citation standard (such as APA or MLA) the whole way.
-  - weight: 4
+  - weight: 5
     description: Submitted on time
-    preemerging: Submitted 6 to 10 days late, or only part was in by then. Canvas closes the item 10 days after the due date (or on the last class day), and nothing is accepted in finals week.
-    beginning: Submitted 2 to 5 days late, so a 20 to 50 percent penalty applies (10 percent per day).
-    progressing: Submitted 1 day late, so a 10 percent penalty applies.
-    proficient: Everything was submitted by the due date and time.
+    preemerging: Not submitted before it closes, 10 days after the due date.
+    beginning: Submitted two or more days late, before it closes. The 10% per day late penalty also applies.
+    progressing: Submitted up to one day late. The 10% late penalty also applies.
+    proficient: Submitted on or before the due date and time.
   - weight: 3
     description: Submission logistics
     preemerging: Not submitted where this page says (for example only emailed), or the file will not open.
