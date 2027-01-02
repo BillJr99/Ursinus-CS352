@@ -101,9 +101,11 @@ WAVE draws errors, alerts and features right on top of a page and gives a report
 
 **Do:** Scan your chosen page and fix one error.
 
+A full worked audit of a small page, with every finding and its fix and a recheck, is in the [worked accessibility audit tutorial](https://www.billmongan.com/Ursinus-CS352/Tutorials/A11yAudit).
+
 <details><summary>Speaker notes</summary>
 
-Listen for answers about what a tool can see in the markup and what it cannot judge. Keep a list on the board and return to it on the last slide.
+Listen for answers about what a tool can see in the markup and what it cannot judge. Keep a list on the board and return to it on the last slide. The worked tutorial runs the same loop on a made-up club page, so a team that wants the steps can follow along at home.
 
 </details>
 
