@@ -65,11 +65,11 @@ info:
     progressing: 'The class takes part in one activity.'
     proficient: 'The class actively takes part (a question, activity or discussion) so they have a reason to remember the talk.'
   - weight: 5
-    description: 'On time'
-    preemerging: '6 to 10 days late (Canvas closes the item after day 10, and nothing is accepted in finals week).'
-    beginning: '2 to 5 days late: 10 percent off per day.'
-    progressing: '1 day late: 10 percent off.'
-    proficient: 'Submitted by the due date and time. For the talk itself, the group presents on its assigned day.'
+    description: 'Submitted on time'
+    preemerging: 'Not submitted before it closes, 10 days after the due date.'
+    beginning: 'Submitted two or more days late, before it closes. The 10% per day late penalty also applies.'
+    progressing: 'Submitted up to one day late. The 10% late penalty also applies.'
+    proficient: 'Submitted on or before the due date and time.'
   - weight: 4
     description: 'Submission logistics'
     preemerging: 'Not submitted where this page says, or the file will not open.'

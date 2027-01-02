@@ -61,11 +61,11 @@ info:
     progressing: 'You took the quiz and got two or three of the four questions right.'
     proficient: 'You took the quiz in Canvas and got all four questions right (late penalty per day, when a deliverable closes, the On-Time Submissions category, and finals week).'
   - weight: 5
-    description: On time
-    preemerging: Submitted 6 to 10 days late, or only part of the work was in by then. Canvas closes the item 10 days after the due date (or on the last class day), and nothing is accepted in finals week.
-    beginning: Submitted 2 to 5 days late, so a 20 to 50 percent late penalty applies (10 percent per day).
-    progressing: Submitted 1 day late, so a 10 percent late penalty applies.
-    proficient: Everything was submitted by the due date and time.
+    description: Submitted on time
+    preemerging: Not submitted before it closes, 10 days after the due date.
+    beginning: Submitted two or more days late, before it closes. The 10% per day late penalty also applies.
+    progressing: Submitted up to one day late. The 10% late penalty also applies.
+    proficient: Submitted on or before the due date and time.
   - weight: 4
     description: Submission logistics
     preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.

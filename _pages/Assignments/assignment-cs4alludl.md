@@ -45,9 +45,9 @@ info:
       two: A link, but no concrete example.
       three: At least one concrete example of applying both to a CS lesson.
     - description: Submitted on time
-      one: Submitted after the due date, so a penalty applies.
-      two: Submitted by the due date, but in pieces or on a second try.
-      three: Submitted once, by the due date and time.
+      one: Submitted two or more days late, or not at all.
+      two: Submitted up to one day late.
+      three: Submitted on or before the due date and time.
     - description: Documentation and sources
       one: 'Sources are missing or cannot be found. Needed: a title with your name and the date, and a reference list.'
       two: 'Some sources are cited in one style, but at least one is incomplete. Needed: a title with your name and the date, and a reference list.'
@@ -69,7 +69,7 @@ info:
     beginning: The goals are stated, with little on the 12 principles or on equity.
     progressing: A clear summary of the goals and some of the 12 principles, with some insight into equity.
     proficient: An accurate summary of the goals and principles, with a specific explanation of how they promote equity in CS education.
-  - weight: 12
+  - weight: 11
     description: Integration of UDL and CS4All in lesson planning, with concrete examples
     preemerging: No discussion of how the two frameworks fit together.
     beginning: The frameworks are discussed separately, with no concrete example.
@@ -93,12 +93,12 @@ info:
     beginning: 3 or 4 sources are cited, or 5 or more with many incomplete citations.
     progressing: At least 5 sources are cited, with a few citation errors.
     proficient: At least 5 sources on UDL and CS4All are cited in the text and in a reference list, in one style, with every entry complete.
-  - weight: 4
+  - weight: 5
     description: Submitted on time
-    preemerging: Submitted 6 to 10 days late, or only part was in by then. Canvas closes the item 10 days after the due date (or on the last class day), and nothing is accepted in finals week.
-    beginning: Submitted 2 to 5 days late, so a 20 to 50 percent penalty applies (10 percent per day).
-    progressing: Submitted 1 day late, so a 10 percent penalty applies.
-    proficient: Everything was submitted by the due date and time.
+    preemerging: Not submitted before it closes, 10 days after the due date.
+    beginning: Submitted two or more days late, before it closes. The 10% per day late penalty also applies.
+    progressing: Submitted up to one day late. The 10% late penalty also applies.
+    proficient: Submitted on or before the due date and time.
   - weight: 3
     description: Submission logistics
     preemerging: Not submitted where this page says (for example only emailed), or the file will not open.

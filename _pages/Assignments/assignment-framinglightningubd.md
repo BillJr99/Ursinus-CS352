@@ -39,9 +39,9 @@ info:
       two: A summary of the video, with little link to your own experience.
       three: A reflection that links the video to your own learning or teaching ideals.
     - description: Submitted on time
-      one: Submitted after the due date, so a penalty applies.
-      two: Submitted by the due date, but in pieces or on a second try.
-      three: Submitted once, by the due date and time.
+      one: Submitted two or more days late, or not at all.
+      two: Submitted up to one day late.
+      three: Submitted on or before the due date and time.
     - description: Documentation and sources
       one: 'Sources are missing or cannot be found. Needed: a title with your name and the date, and a citation for each source.'
       two: 'Some sources are cited in one style, but at least one is incomplete. Needed: a title with your name and the date, and a citation for each source.'
@@ -57,7 +57,7 @@ info:
     beginning: One or two principles are named with no explanation, or one is described incorrectly.
     progressing: The three stages of Backward Design and the main principles are described, but not tied to a source.
     proficient: The key principles are listed and explained accurately, with a source such as the Vanderbilt guide cited.
-  - weight: 12
+  - weight: 11
     description: Application of UbD principles to the lightning talk
     preemerging: The principles are not applied to the talk.
     beginning: You apply some principles, but the ideas do not match the framework.
@@ -93,12 +93,12 @@ info:
     beginning: Sources are named without enough detail to find them.
     progressing: Sources are cited in one style, with one or two incomplete entries.
     proficient: The Wiggins video, the UbD guide and any other source are cited in one consistent style.
-  - weight: 4
+  - weight: 5
     description: Submitted on time
-    preemerging: Submitted 6 to 10 days late, or only part was in by then. Canvas closes the item 10 days after the due date (or on the last class day), and nothing is accepted in finals week.
-    beginning: Submitted 2 to 5 days late, so a 20 to 50 percent penalty applies (10 percent per day).
-    progressing: Submitted 1 day late, so a 10 percent penalty applies.
-    proficient: Everything was submitted by the due date and time.
+    preemerging: Not submitted before it closes, 10 days after the due date.
+    beginning: Submitted two or more days late, before it closes. The 10% per day late penalty also applies.
+    progressing: Submitted up to one day late. The 10% late penalty also applies.
+    proficient: Submitted on or before the due date and time.
   - weight: 3
     description: Submission logistics
     preemerging: Not submitted where this page says (for example only emailed), or the file will not open.

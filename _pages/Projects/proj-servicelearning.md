@@ -55,9 +55,9 @@ info:
       two: Some lessons or assessments are drafted.
       three: Draft lessons and assessments are present with the 12 principles named.
     - description: Submitted on time
-      one: Submitted after the due date, with a penalty applied.
-      two: Submitted by the due date but in several pieces or a second try.
-      three: Submitted once, by the due date and time.
+      one: Submitted two or more days late, or not at all.
+      two: Submitted up to one day late.
+      three: Submitted on or before the due date and time.
     - description: Documentation and sources
       one: 'Sources are missing, or named with no way to find them. The draft needs: a title with every member''s name, a reference list, and a list of the standards you plan to use.'
       two: 'Some sources are cited in one consistent style, but at least one is incomplete or missing. The draft needs: a title with every member''s name, a reference list, and a list of the standards you plan to use.'
@@ -151,12 +151,12 @@ info:
     beginning: A plan to share, but no link.
     progressing: Shared in a place that is hard to find.
     proficient: The project is shared on a public forum (such as a website, GitHub, article, podcast or other medium) with a working link.
-  - weight: 4
-    description: On time
-    preemerging: Submitted 6 to 10 days late, or only part of the work was in by then. Canvas closes the item 10 days after the due date (or on the last class day), and nothing is accepted in finals week.
-    beginning: Submitted 2 to 5 days late, so a 20 to 50 percent late penalty applies (10 percent per day).
-    progressing: Submitted 1 day late, so a 10 percent late penalty applies.
-    proficient: Everything was submitted by the due date and time.
+  - weight: 5
+    description: Submitted on time
+    preemerging: Not submitted before it closes, 10 days after the due date.
+    beginning: Submitted two or more days late, before it closes. The 10% per day late penalty also applies.
+    progressing: Submitted up to one day late. The 10% late penalty also applies.
+    proficient: Submitted on or before the due date and time.
   - weight: 3
     description: Submission logistics
     preemerging: Not submitted where this page says (for example only sent by email), or the file cannot be opened.
@@ -193,7 +193,7 @@ info:
     beginning: Names are vague or inconsistent (for example final2 or untitled), or only some follow the names this assignment specifies.
     progressing: Names are mostly clear and follow the assignment, with one or two lapses in the convention.
     proficient: Files follow the names this assignment specifies, or else a reasonable naming convention of your choosing, applied consistently. No particular convention is required.
-  - weight: 10
+  - weight: 9
     description: Use of first-draft feedback
     preemerging: No sign that the first-draft feedback was read, and the revision does not mention it.
     beginning: The feedback is mentioned, but the revision changes little.

@@ -298,7 +298,7 @@ schedule:
         rubricpath: "_pages/Labs/lab-ubdlessonplan.md"
       - dtitle: "Written Assignment: Framing Your Lightning Talk in UbD First Draft Due"
         dlink: "Assignments/FramingLightningUBD"
-        points: 9
+        points: 18
         rubricpath: "_pages/Assignments/assignment-framinglightningubd.md"
         rubricsection: first_draft
     readings:
@@ -444,7 +444,7 @@ schedule:
         rubricpath: "_pages/Labs/lab-unplugged.md"
       - dtitle: "Written Assignment: CS4All and UDL First Draft Due"
         dlink: "Assignments/CS4AllUDL"
-        points: 9
+        points: 18
         rubricpath: "_pages/Assignments/assignment-cs4alludl.md"
         rubricsection: first_draft
   - week: "9"
@@ -515,7 +515,7 @@ schedule:
     deliverables:
       - dtitle: "Service Learning Classroom Project: Project First Draft Due"
         dlink: "Projects/ServiceLearning"
-        points: 100
+        points: 18
         submission_types: "written"
         rubricpath: "_pages/Projects/proj-servicelearning.md"
         rubricsection: first_draft
@@ -526,7 +526,7 @@ schedule:
         rubricpath: "_pages/Labs/lab-pogil.md"
       - dtitle: "Written Assignment: CS Across the Disciplines First Draft Due"
         dlink: "Assignments/UbiquitousCS"
-        points: 9
+        points: 18
         rubricpath: "_pages/Assignments/assignment-ubiquitouscs.md"
         rubricsection: first_draft
     readings:
