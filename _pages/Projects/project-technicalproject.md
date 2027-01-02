@@ -36,6 +36,33 @@ info:
     - "A presentation is included with the submission"
     d:
     - "Each member of the group makes meaningful contributions to the implementation of the project"
+  first_draft:
+    description: A short first draft, scored 1 to 3 in each category. Submit it by its due date and use the feedback in your final draft.
+    rubric:
+    - description: Team and roles
+      one: No team is named, or the roles are missing.
+      two: A team is named, with roles that are unclear or uneven.
+      three: A team of 2 or 3 is named with each member's role and responsibilities.
+    - description: "Proposal: goals, design and implementation plan"
+      one: The proposal is missing or has no goals.
+      two: Goals are stated, with the design or the plan thin.
+      three: The proposal gives goals, a design and an implementation plan, and names the device or software.
+    - description: Implementation started
+      one: Nothing is built or chosen yet.
+      two: A device or technology is chosen, with a first piece started.
+      three: A first working piece runs, and the team can show it.
+    - description: Presentation plan
+      one: There is no plan for the teaching presentation.
+      two: A topic is chosen, but the parts and speaking roles are unclear.
+      three: The presentation outlines what it will teach, with a speaking role for every member.
+    - description: Submitted on time
+      one: Submitted two or more days late, or not at all.
+      two: Submitted up to one day late.
+      three: Submitted on or before the due date and time.
+    - description: Files, organization and naming
+      one: Files are missing, out of order, or named so a reader cannot tell whose work they are.
+      two: The main files are present and open, with one lapse in order or naming.
+      three: The draft files are present, open, and named in one consistent convention.
   rubric:
   - weight: 4
     description: Team of 2 or 3 formed
@@ -43,7 +70,7 @@ info:
     beginning: Team members are named but the roles are unclear.
     progressing: A team of 2 or 3 is named with roles.
     proficient: A team of 2 or 3 with named roles and each member's responsibilities.
-  - weight: 7
+  - weight: 6
     description: Proposal with goals, design and implementation plan
     preemerging: No proposal.
     beginning: A proposal with goals only.
@@ -55,19 +82,19 @@ info:
     beginning: The project differs from the proposal in a major way, with no discussion.
     progressing: The project differs in a minor way, and the change is explained.
     proficient: The project is consistent with the proposal that the instructor approved.
-  - weight: 13
+  - weight: 12
     description: Implementation included and working (hardware or software)
     preemerging: No implementation is included.
     beginning: An implementation is included but it does not run or does not do what was proposed.
     progressing: The implementation works for the main case, with a feature missing or a bug.
     proficient: The implementation (such as an Arduino or micro:bit project, code or data analysis) is included, runs, and does what the proposal said.
-  - weight: 8
+  - weight: 7
     description: Evidence of testing and design quality
     preemerging: No testing or evidence.
     beginning: A claim that it works, with no evidence.
     progressing: Some evidence of testing, with limited cases.
     proficient: Evidence of testing, with results (a demonstration, data or screenshots), and design choices explained.
-  - weight: 10
+  - weight: 9
     description: "Presentation teaches the design and implementation. If you present virtually, your overall project grade cannot exceed a B. If you do not present, it cannot exceed a C."
     preemerging: No presentation.
     beginning: A presentation that shows the project without teaching how it was made.
@@ -79,19 +106,19 @@ info:
     beginning: Some members speak briefly.
     progressing: Every member speaks, with uneven parts.
     proficient: Every member of the group has a speaking role in the class presentation.
-  - weight: 5
+  - weight: 4
     description: Teamwork and project management
     preemerging: No evidence of planning or sharing of work.
     beginning: Some planning, with uneven contributions.
     progressing: A plan and notes on who did what, with some gaps.
     proficient: 'Evidence of planning, milestones and what each member contributed.'
-  - weight: 5
+  - weight: 4
     description: Goals, rationale and development approach discussed
     preemerging: Not discussed.
     beginning: Goals only.
     progressing: Goals and rationale, with the approach thin.
     proficient: 'A full discussion of the goals, rationale and development approach.'
-  - weight: 6
+  - weight: 5
     description: Explanation for use and extension by others
     preemerging: No explanation.
     beginning: A brief note without enough to reuse the project.
@@ -121,13 +148,13 @@ info:
     beginning: 'Several problems: the work came in pieces, the file type is not the one requested, or links need a permission change before they open.'
     progressing: In the right place and format with one small problem, such as one link that needs a permission change.
     proficient: Submitted once in Canvas, with the implementation, presentation and report named on this page (confirm the exact file list on Canvas, because this page names no format). Every file opens, every link works, and team members are listed.
-  - weight: 4
+  - weight: 3
     description: Documented
     preemerging: 'Most of these are missing: a README with setup, how to build and run, parts and wiring or install steps, and credits for outside resources.'
     beginning: 'Two or three of these are missing or incomplete: a README with setup, how to build and run, parts and wiring or install steps, and credits for outside resources.'
     progressing: 'One of these is missing or unclear: a README with setup, how to build and run, parts and wiring or install steps, and credits for outside resources.'
     proficient: 'All are present, so a reader can follow your work without asking you anything: a README with setup, how to build and run, parts and wiring or install steps, and credits for outside resources.'
-  - weight: 4
+  - weight: 3
     description: All required files included
     preemerging: 'Most required items are missing: the implementation (code, wiring or data), the presentation, the report with the proposal and reflection, and the link to where you shared the project.'
     beginning: 'One main item is missing, empty or a placeholder. Required: the implementation (code, wiring or data), the presentation, the report with the proposal and reflection, and the link to where you shared the project.'
@@ -139,7 +166,7 @@ info:
     beginning: Several extra files, or an old draft submitted next to the final version.
     progressing: One extra file or leftover, such as a duplicate copy or a temporary file.
     proficient: 'Only the required work is submitted. None of these appear: build output, compiled files, IDE or OS files, large data or video not needed, virtual environments, keys or passwords.'
-  - weight: 4
+  - weight: 3
     description: Well organized
     preemerging: No clear order, so the reader cannot tell where one part ends and the next begins.
     beginning: Some structure, but parts are out of order or formatted inconsistently.
@@ -151,6 +178,12 @@ info:
     beginning: Names are vague or inconsistent (for example final2 or untitled).
     progressing: Names are mostly clear and consistent, with one or two lapses.
     proficient: Each name says whose work it is and which assignment it is, and follows the same convention as your other files for the course. No particular convention is required.
+  - weight: 10
+    description: Use of first-draft feedback
+    preemerging: No sign that the first-draft feedback was read, and the revision does not mention it.
+    beginning: The feedback is mentioned, but the revision changes little.
+    progressing: The revision changes things in response to the feedback, and a short note says what changed and why.
+    proficient: The revision responds to the feedback throughout, and a short reflection says what changed, what did not, and why.
 
 tags:
   - project
@@ -185,6 +218,10 @@ Pick one of these or propose your own. Whichever you choose, aim for a "hardware
 7. Present to the class.
 8. Share the project publicly, such as on a website or GitHub, and keep the link.
 9. Write your own reflection. How did this project enhance your understanding of computing and pedagogy? What were the challenges, and how did you overcome them? What insights did you gain about teamwork and project management? What would you do differently next time, and how can you use these lessons in your own classroom?
+
+## First Draft
+
+Submit a first draft of the project report by its due date. It goes to the same Canvas assignment as the final project, so say in your README that it is the draft. The draft names your team and roles, gives the proposal with its goals, design and implementation plan, shows the implementation you have started, and outlines the presentation with a speaking role for every member. Bring your questions for feedback.
 
 ## What to Turn In
 

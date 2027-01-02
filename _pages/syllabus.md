@@ -414,11 +414,12 @@ schedule:
     date: "0"
     title: "CS4All and UDL: Multiple Means of Representation"
     deliverables:
-      - dtitle: "Technical Project and Presentation: Project Handed Out"
+      - dtitle: "Technical Project and Presentation: First Draft Handed Out"
         dlink: "Projects/TechnicalProject"
-        points: 100
+        points: 18
         submission_types: "written"
         rubricpath: "_pages/Projects/project-technicalproject.md"
+        rubricsection: first_draft
       - dtitle: "Written Assignment: CS4All and UDL Handed Out"
         dlink: "Assignments/CS4AllUDL"
         points: 100
@@ -484,6 +485,17 @@ schedule:
         points: 10
         submission_types: "written"
         rubricpath: "_pages/Labs/lab-pogil.md"
+      - dtitle: "Technical Project and Presentation: First Draft Due"
+        dlink: "Projects/TechnicalProject"
+        points: 18
+        submission_types: "written"
+        rubricpath: "_pages/Projects/project-technicalproject.md"
+        rubricsection: first_draft
+      - dtitle: "Technical Project and Presentation: Project Handed Out"
+        dlink: "Projects/TechnicalProject"
+        points: 100
+        submission_types: "written"
+        rubricpath: "_pages/Projects/project-technicalproject.md"
     readings:
       - rtitle: "Learning and Teaching - a Philosophy, a Guideline, a Discussion"
         rlink: "http://ispython.com/pedagogy/"
